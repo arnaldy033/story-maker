@@ -1,0 +1,580 @@
+{
+  "id": "chapter-008",
+  "number": 8,
+  "title": "Peta yang Tidak Tertinggal",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-19",
+    "day_label": "Selasa",
+    "time_start": "05:30",
+    "time_end": "19:00",
+    "location": "Jalur Latihan Lapangan dan Asrama Ardamerta",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Latihan lapangan sehari penuh membawa Kamar 7 ke jalur di pinggiran Ardamerta. Bima yang pernah meninggalkan peta justru menjadi orang yang menentukan arah, sementara Raka dan Arga menemukan irama berjalan yang tidak perlu diisi percakapan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pukul 05.30, empat ransel sudah berdiri di depan Kamar 7 untuk diperiksa. Isinya hampir sama: air, peta rute yang dibagikan semalam, jas hujan tipis, dan bekal dari mess yang dibungkus kertas."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Peta di tangan aku. Semua boleh lihat, tidak ada yang boleh mengambil.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu syarat yang tidak pernah diminta siapa pun.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Syarat terbaik selalu lahir dari pengalaman.",
+      "tone": "bangga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Langit pagi cerah, tetapi musim hujan belum pergi; embun masih menempel di rumput pinggiran jalan. Di lapangan, seorang sersan latihan menjelaskan rute: sekitar delapan kilometer menyusuri jalan desa, dua pos pemeriksaan, kembali sebelum matahari terbenam."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Peta dibaca bersama. Kalau arahnya salah, yang memegang bukan satu-satunya yang disalahkan.",
+      "tone": "instruksi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dengar itu. Risiko bersama.",
+      "tone": "lega"
+    },
+    {
+      "type": "paragraph",
+      "text": "Barisan bergerak saat matahari naik. Jalan setapak meninggalkan kawasan pendidikan dan memasuki pinggiran Ardamerta yang masih hijau: parit kecil, pagar bambu, dan sawah yang airnya memantulkan langit seperti cermin yang tidak sempurna."
+    },
+    {
+      "type": "paragraph",
+      "text": "Minggu pertama, kaki mereka protes setiap kali menambah langkah. Hari ini ransel sudah tidak terasa seperti barang asing di punggung; bahu mereka menopang beban dengan cara yang perlahan menjadi kebiasaan. Bahkan Damar, yang dua minggu lalu masih mengeluh setiap kali membungkuk, hanya meminta tambahan air dua kali."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kakimu bagaimana?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Sudah tidak protes. Dia hanya mengingatkan.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga berjalan di sebelah Raka dengan irama yang sama sejak kilometer pertama. Ketika jalan sedikit menanjak, ia tidak mempercepat langkah dan tidak memperlambatnya—seolah mereka berdua sudah menyetujui kecepatan itu tanpa pernah membicarakannya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sawahnya seperti di rumah.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Solo juga persawahan?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pinggirannya. Tengahnya kota.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Berarti kamu kangen sawahnya, bukan kotanya.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bisa jadi.",
+      "tone": "berpikir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di pos pertama, sersan latihan menandai lembar rute mereka dan memperbolehkan istirahat dua belas menit. Bima duduk paling dekat dengan papan pos, seolah takut peta itu akan kabur kalau ditinggal."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Keduanya masih utuh?",
+      "tone": "memeriksa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Utuh. Termasuk orangnya, Sersan.",
+      "tone": "lantang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Bagus. Jaga.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu menjawab seperti laporan harian.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Laporan harian yang jujur.",
+      "tone": "bangga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat istirahat, Arga kembali membawa dua botol air—kebiasaan yang sudah tidak perlu ditanyakan sejak kopi dua gelas minggu lalu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu memang selalu bawa dua.",
+      "tone": "menggoda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Satu untuk yang telat menyusul.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak telat. Aku memastikan.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya. Memastikan dengan cara yang lambat.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menyerahkan botol airnya yang kedua seperti biasa, kali ini ke arah Damar yang duduk agak jauh dari kelompok. Damar menerimanya tanpa komentar, hanya mengangguk sekali."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Terima kasih.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Jangan disimpan. Minum sekarang.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu ikut mengatur sekarang?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Hanya yang punya air.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Arga sudah punya banyak peran baru minggu ini.",
+      "tone": "mengomentari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Peran apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Pembawa air, pemegang ritme, dan orang yang paling sedikit bicara di jalan menanjak.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu bukan peran. Itu kebiasaan.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dari luar, keduanya terlihat sama.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dua belas menit terasa pendek. Ketika peluit berbunyi, mereka berdiri dengan gerakan yang sudah lebih ringan dibanding minggu pertama, dan barisan kembali menyusuri jalan desa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah istirahat, jalan bercabang. Dua arah tampak sama-sama masuk akal: yang satu menanjak menuju deretan pohon, yang satu membelok melewati gudang tua. Semua orang berhenti dan menoleh ke Bima."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima membuka peta dengan dua tangan. Ia menemukan posisi mereka dengan jari telunjuk, mengikuti garis rute sejauh beberapa sentimeter, lalu menunjuk ke kiri. Gerakannya lambat dan yakin—tidak seperti orang yang sedang menebak."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Yakin?",
+      "tone": "memastikan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Peta tidak pernah bohong. Yang dulu tertinggal itu aku, bukan peta.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalimat itu layak dicatat.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jurnalku tidak menerima tamu hari ini.",
+      "tone": "menolak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka berbelok ke kiri. Dua puluh menit kemudian pos kedua muncul di tikungan, persis seperti yang tertulis di peta. Bima menutup lembar itu tanpa menunggu pujian, tetapi Damar tetap memberinya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tepat.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tentu.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lembar rute ditandai lagi di pos kedua. Bima menyimpan peta di kantong yang sama, lalu memeriksanya dua kali—bukan karena ragu, tapi karena kebiasaan yang sudah terbentuk."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pos kedua. Tinggal pulang.",
+      "tone": "lega"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tinggal sisa rute. Aku hampir bilang delapan kilometer lagi.",
+      "tone": "koreksi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu menghitung dengan suara keras.",
+      "tone": "mengomentari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Supaya tidak ada yang salah dengar.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Arga, kira-kira berapa lama lagi?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sama seperti tadi. Kita berjalan dengan kecepatan yang sama sejak awal.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tahu dari mana?",
+      "tone": "penasaran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dari kamu yang tidak pernah menyusul dan tidak pernah tertinggal.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu pujian paling panjang yang pernah diucapkan di rute ini.",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan pujian. Catatan.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menjelang siang matahari naik tanpa ampun. Beberapa orang dari kelompok lain duduk di bawah naungan sementara Kamar 7 melintas dengan langkah yang sudah tidak lagi seragam, tetapi tidak ada yang tertinggal. Raka menyadari itu ketika ia menoleh ke belakang: semua orang masih ada di garis yang sama."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kenapa menoleh?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Memastikan tidak ada yang tertinggal.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu tugasku. Kamu hanya meminjam.",
+      "tone": "mengklaim"
+    },
+    {
+      "type": "paragraph",
+      "text": "Perjalanan pulang diisi dengan percakapan yang semakin jarang, tetapi tidak ada yang merasa perlu mengisinya. Suara langkah, gesekan rumput di pinggir jalan, dan sesekali candaan pendek dari arah depan sudah cukup."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Berapa kilometer lagi?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidak ada patokan di sini.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka tanyakan pada peta.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Peta bilang tinggal sedikit.",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Peta tidak pernah berbohong, tapi peta tidak punya selera humor.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau begitu kita jalan sampai rumah. Itu patokan yang pasti.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Patokan terbaik malam ini.",
+      "tone": "setuju"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka kembali ke asrama saat matahari mulai rendah. Empat orang berjalan melewati gerbang dengan kaki yang berat dan rasa lega yang tidak bisa dijelaskan hanya dengan kata selesai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidak ada yang tertinggal sepanjang rute.",
+      "tone": "mencatat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tidak ada. Termasuk peta.",
+      "tone": "menambahkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Termasuk kita.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Termasuk kita.",
+      "tone": "mengulang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Empat ransel turun ke lantai kamar dengan bunyi yang sama seperti pagi—hanya kali ini tidak ada yang memeriksa lagi, dan tidak ada yang merasa perlu memeriksa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku berhasil jalan delapan kilometer.",
+      "tone": "dari ranjang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu dibantu peta.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dan peta dibantu aku. Itu namanya kerja sama.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kerja sama yang menyelamatkan kita dari jalan menanjak.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita berhutang budi pada peta itu.",
+      "tone": "setuju"
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah makan malam dan ganti pakaian, ruangan kembali seperti biasa. Damar membuka buku kecilnya dan menulis beberapa baris sambil sesekali melirik ke luar jendela."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Hari ini aku tidak mengeluh.",
+      "tone": "menulis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu berita besar.",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Makanya dicatat.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka merebahkan diri sebelum yang lain. Tubuhnya terasa panjang dan berat dengan cara yang memuaskan, seperti orang yang sudah menyelesaikan sesuatu yang sejak awal tidak ia tahu bisa ia lakukan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Damar... kalau besok ada lari lagi... kabari saya dari malam sebelumnya...",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidur.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar mematikan lampu, dan Bima tidak sempat menyelesaikan kalimatnya."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Kaki berat tapi sehat; tubuh mulai terbiasa dengan beban ransel",
+        "emotional": "Bangga bisa mengikuti rute; nyaman berjalan berdampingan dengan Arga",
+        "knowledge": [
+          "Arga kangen suasana sawah pinggiran, bukan hanya kotanya",
+          "Bima dapat diandalkan membaca peta rute"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Istirahat cukup; langkah stabil sepanjang rute",
+        "emotional": "Tenang; menikmati perjalanan tanpa terburu-buru",
+        "knowledge": [
+          "Raka selalu menoleh memastikan rekan tidak tertinggal",
+          "Istirahat pertama berhasil tanpa insiden"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Lelah tapi bangga; tidak jatuh seperti dikhawatirkannya",
+        "emotional": "Percaya diri setelah menentukan arah dengan benar",
+        "knowledge": [
+          "Rute delapan kilometer selesai tanpa kekeliruan arah",
+          "Peta rute tidak tertinggal"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Kakinya kuat sepanjang rute; hanya butuh tambahan air dua kali",
+        "emotional": "Bangga karena tidak mengeluh; mulai menulis jurnal lagi",
+        "knowledge": [
+          "Bima bisa diandalkan membaca peta",
+          "Kelompok berjalan tanpa tertinggal"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Rute latihan delapan kilometer dengan dua pos pemeriksaan",
+      "Pinggiran Ardamerta berupa kawasan agraris dengan persawahan",
+      "Bima menentukan arah dengan benar di percabangan jalan",
+      "Arga kangen suasana sawah seperti di pinggiran rumahnya"
+    ],
+    "unresolved_threads": [
+      "Kapan surat Raka dan Arga akan dibalas?",
+      "Bagaimana hasil pemeriksaan dicatat di papan pengumuman?",
+      "Apakah Bima akan terus memegang peran pembaca peta?"
+    ],
+    "changes": [
+      "Kamar 7 menyelesaikan latihan lapangan sebagai satu regu",
+      "Bima mendapat peran baru sebagai pembaca peta",
+      "Raka dan Arga menemukan irama berjalan yang nyaman tanpa banyak bicara"
+    ]
+  },
+  "end_note": null,
+  "word_count": 952,
+  "created_at": "2026-12-15T09:45:00+07:00",
+  "updated_at": "2026-12-15T09:45:00+07:00"
+}

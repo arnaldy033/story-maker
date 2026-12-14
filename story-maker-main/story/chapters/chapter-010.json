@@ -1,0 +1,630 @@
+{
+  "id": "chapter-010",
+  "number": 10,
+  "title": "Surat Balasan",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-21",
+    "day_label": "Kamis",
+    "time_start": "06:30",
+    "time_end": "21:00",
+    "location": "Asrama Ardamerta, Kamar 7 dan Koperasi",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Paket dari Yogyakarta tiba di Kamar 7: roti lagi dan surat balasan dari ibu Raka. Sementara Arga menunggu surat ayahnya yang katanya sedang ditulis ulang, Raka mencoba kembali menulis jurnal dengan pemanasan berupa surat.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Kamis pagi, seorang petugas pos menyebut nomor Kamar 7 di depan mess, dan Bima adalah orang pertama yang berdiri."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamar tujuh! Sedang menunggu!",
+      "tone": "lantang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Paketnya untuk Raka.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tetap saja yang disebut itu kamar kami. Kita semua ikut menunggu.",
+      "tone": "membela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kardus kecil itu diantar ke kamar tidak lama kemudian. Tulisan tangannya sama seperti yang tertempel di map dokumen sekolah dulu—rapi, sedikit miring ke kanan, dan terlalu hati-hati untuk sekadar menulis alamat. Raka mengenali lipatan selotipnya sebelum ia membuka kardus."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Cokelat tiga, keju tiga.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku ambil yang cokelat.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jangan terbalik.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak akan salah. Aku membaca labelnya sejak hari pertama.",
+      "tone": "yakin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tidak ada yang perlu diminta kali ini. Enam bungkus berpindah tangan lebih cepat daripada hari pertama; bahkan Arga mengambil satu tanpa menyebut soal cuci tangan, dan Bima langsung memperhatikannya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu akhirnya makan juga.",
+      "tone": "mengomentari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tangan sudah bersih. Sudah kuperiksa.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Semua orang di kamar ini sekarang memeriksa dua kali. Aku yang harus khawatir.",
+      "tone": "keluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di atas roti ada selembar kertas terlipat. Raka membacanya di dekat jendela sementara yang lain sibuk dengan bagian masing-masing—Bima menata sisa bungkus, Damar menyalakan kipas, Arga menarik kursi ke tempat biasanya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ibunya menulis singkat: paket dikirim hari Selasa setelah suratnya diterima, ayah masih duduk di kursi yang sama membaca suratnya untuk ketiga kalinya, dan masing-masing anggota keluarga sudah membaca satu salinan isi yang sama. Di akhir ada satu baris yang tidak pernah muncul di pesan pendeknya: jangan lupa makan yang teratur, dan jangan menulis yang berat-berat terus."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Suratnya baik?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Baik. Ibuku menulis seperti memeriksa daftar.",
+      "tone": "tertawa kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Daftar apa?",
+      "tone": "penasaran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Makan, tidur, jangan boros, dan satu kalimat penghiburan di akhir supaya tidak terasa seperti daftar.",
+      "tone": "membaca ulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bentuk kasih sayang yang terstruktur.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibuku kasih sayangnya lewat suara. Dua puluh menit penuh.",
+      "tone": "membandingkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ayahku lewat amplop yang tidak pernah cukup tebal.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima menanyakan Yogyakarta tiga kali sebelum makan siang—satu kali tentang jarak, satu kali tentang cuaca, dan satu kali tentang apakah roti di sana sama seperti yang datang ke kamar ini."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jaraknya berapa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jauh. Lebih jauh dari Semarang.",
+      "tone": "menjawab"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Berarti ongkos kirinya mahal.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ibu bilang ongkosnya tidak dihitung.",
+      "tone": "mengulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu jawaban klasik ibu-ibu.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau tidak dihitung, berarti dikirim lebih sering.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jangan berharap terlalu banyak.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak berharap. Aku merencanakan.",
+      "tone": "membela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka tertawa sebentar, lalu suasana kembali ke rutinitas pagi. Setelah kelas dan latihan ringan, Raka kembali menemukan Arga duduk di kursi kayu dengan ponsel di tangan, memeriksa sesuatu yang sudah ia periksa sejak pagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Belum ada?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Belum. Koperasi bilang surat dari luar kota biasanya dua hari.",
+      "tone": "sabar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ayahmu sudah mulai menulisnya?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Katanya sudah mulai dua kali dan membuang dua kali.",
+      "tone": "membaca pesan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tahu dari mana?",
+      "tone": "heran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dari cara ia bertanya kapan pos berangkat. Orang yang sedang menulis tidak bertanya hal itu dua kali tanpa alasan.",
+      "tone": "menganalisis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalian satu keluarga yang membaca dua kali.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak. Dia yang mengajari.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dari balik rak, Bima mengangkat kepala."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau suratnya sudah jadi, apa yang akan ditulis?",
+      "tone": "penasaran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak tahu.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Orang yang tidak tahu biasanya menulis lama.",
+      "tone": "menganalisis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu sekarang menganalisis orang dari kecepatan suratnya?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku menganalisis dari dua kali membuang draf.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua kali itu bukan analisis. Itu dugaan.",
+      "tone": "mengoreksi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dugaan yang akurat.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia akan minta aku makan teratur. Itu pasti.",
+      "tone": "menduga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kedua keluarga kita ternyata satu suara.",
+      "tone": "mengomentari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bedanya, ibumu menulisnya. Ayahku mengucapkannya sekali, lalu berulang di kepalanya.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dia sudah berhenti menunggu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Untuk hari ini.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bagus. Orang yang menunggu tidak makan dengan tenang.",
+      "tone": "menyimpulkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menutup ponselnya dan menaruhnya di meja, bukan di sakunya—tanda bahwa ia sudah selesai menunggu untuk hari itu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu, setelah latihan dan makan, Raka menemukan Damar menulis di jurnalnya dan berhenti di sampingnya lebih lama dari biasanya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku mau coba jurnal lagi.",
+      "tone": "mengumumkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tiga hari?",
+      "tone": "menguji"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kali ini aku punya pemanasan. Aku sudah bisa menulis dua halaman untuk ibuku tanpa berhenti.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Surat dan jurnal itu beda.",
+      "tone": "mengajar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bedanya apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jurnal tidak mengirim roti balik.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau begitu jurnalnya kurang motivasi.",
+      "tone": "membalas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malamnya, bungkus terakhir dibagi empat. Bima memotong roti dengan garpu dan penggaris miliknya, berusaha membuat potongan yang sama besar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Potongannya harus sama. Ini soal keadilan.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu mengukur kalorinya juga?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bukan kalori. Keadilan.",
+      "tone": "mengulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Potonganmu paling besar, Bima.",
+      "tone": "mengawasi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu sisa pengukuran. Bukan kesengajaan.",
+      "tone": "tertangkap"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enam potong roti habis sebelum percakapan berakhir. Bima menyimpan dua bungkus kosong ke dalam kantong sampah sambil menghitung ulang—bukan karena lupa, tapi karena menghitung adalah cara ia merasa dunia masih teratur."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Rakumu bagaimana? Sama besar?",
+      "tone": "memeriksa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sama. Kamu ukur dua kali, kan?",
+      "tone": "mengakui"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga kali. Sekali untuk memastikan, dua kali untuk keadilan.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan yang paling kecil itu untuk siapa?",
+      "tone": "menunjuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Untuk yang paling cepat habis. Itu pengaturan, bukan diskriminasi.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Siapa yang paling cepat habis?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu. Karena kamu diam dan makan terus.",
+      "tone": "menunjuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu strategi.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Strategi yang efisien.",
+      "tone": "setuju"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum lampu benar-benar dimatikan, Raka menyelipkan surat ibunya ke dalam map dokumennya, di antara kertas-kertas yang tidak pernah ia baca ulang. Surat itu, ia tahu, akan ia baca ulang."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lalu ia menyulakan lampu meja kecil selama beberapa menit dan membuka buku catatan yang sudah lama tidak ia sentuh—halaman pertamanya masih kosong."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tiga hari, ingat.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Hari pertama biasanya paling pendek.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Hari pertama juga yang paling penting.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tulis juga kalau ada yang kurang... supaya besok tinggal tambah...",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu nasihat yang bagus, Bima.",
+      "tone": "berterima kasih"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tahu. Aku yang memberi.",
+      "tone": "setengah tidur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Satu kalimat dulu.",
+      "tone": "membuka"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Satu kalimat apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Yang hari ini benar-benar terjadi.",
+      "tone": "menjawab"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kalau besok tidak ada yang terjadi?",
+      "tone": "menguji"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka besok tidak perlu ditulis.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu aturan yang longgar.",
+      "tone": "menilai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aturan pertama harus longgar. Nanti diperketat.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menulis satu kalimat pertama: hari ini paket dari Yogyakarta sampai, dan semua orang makan sebelum rotinya dingin. Ia menutup buku itu sebelum ada yang bertanya isinya, lalu mematikan lampu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu tidak ada pengumuman, tidak ada pemeriksaan, tidak ada rute yang harus dihafal. Hanya empat orang, sisa roti, dan dua surat yang sudah menemukan tujuannya—menunggu balasan yang sedang ditulis di dua rumah yang berbeda."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; pola makan mulai teratur seperti pesan ibunya",
+        "emotional": "Hangat; memutuskan mencoba menulis jurnal lagi",
+        "knowledge": [
+          "Ibu dan ayahnya menerima paket dan membaca suratnya",
+          "Arga sedang menunggu surat balasan ayahnya"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; menunggu surat tanpa gelisah berlebihan",
+        "emotional": "Tenang; ayahnya ternyata menulis ulang surat balasan",
+        "knowledge": [
+          "Ayah Arga membuang draf surat dua kali sebelum yakin",
+          "Raka akan mencoba menulis jurnal"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; makan roti dari paket Yogyakarta",
+        "emotional": "Bangga ikut menyambut paket dan membagi rata rotinya",
+        "knowledge": [
+          "Ibu Raka mengirim paket roti lagi",
+          "Semua orang kini memeriksa sesuatu dua kali"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Kondisi baik; tetap menulis jurnal setiap malam",
+        "emotional": "Nyaman; senang melihat Raka ingin menulis lagi",
+        "knowledge": [
+          "Raka berniat mencoba jurnal lagi",
+          "Ayah Arga sedang menulis surat balasan"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Paket roti kedua dari ibu Raka tiba Kamis pagi",
+      "Ayah Arga menulis surat balasan dan membuang dua draf pertama",
+      "Surat ibu Raka disimpan Raka di dalam map dokumennya",
+      "Raka memutuskan mencoba menulis jurnal lagi"
+    ],
+    "unresolved_threads": [
+      "Apakah surat balasan ayah Arga sampai ke Ardamerta?",
+      "Apakah Raka konsisten menulis jurnal lebih dari tiga hari?",
+      "Kegiatan apa yang menanti Kamar 7 di akhir pekan?"
+    ],
+    "changes": [
+      "Paket dari rumah menjadi rutinitas baru Kamar 7",
+      "Arga menerima kenyataan bahwa ayahnya menulis dengan hati-hati",
+      "Raka kembali membuka kemungkinan menulis untuk dirinya sendiri"
+    ]
+  },
+  "end_note": null,
+  "word_count": 912,
+  "created_at": "2026-12-15T10:15:00+07:00",
+  "updated_at": "2026-12-15T10:15:00+07:00"
+}

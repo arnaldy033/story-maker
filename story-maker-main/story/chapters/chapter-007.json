@@ -1,0 +1,555 @@
+{
+  "id": "chapter-007",
+  "number": 7,
+  "title": "Sebelum Pukul Tujuh",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-18",
+    "day_label": "Senin",
+    "time_start": "04:45",
+    "time_end": "21:30",
+    "location": "Asrama Ardamerta, Halaman dan Kamar 7",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Peluit pagi kembali berbunyi dan Bima sudah bangun sejak gelap. Kamar 7 mengantar dua amplop ke kotak pos sebelum pemeriksaan pukul tujuh, melewati pemeriksaan pertama dengan catatan baik, lalu menghadapi pengumuman latihan lapangan untuk hari berikutnya.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Peluit pagi berbunyi tepat pukul 05.00. Raka terbangun bukan karena suara itu, melainkan karena Bima sudah duduk tegak di ranjangnya sejak gelap belum sepenuhnya pergi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Empat puluh lima lewat. Sarapan dulu, atau langsung bersiap?",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Sarapan dulu. Pengasuh tidak memeriksa perut kosong.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tapi kotak pos buka sebelum kegiatan.",
+      "tone": "membantah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kotak posnya tidak lari.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga sudah berdiri di sisi jendela, mengikat tali sepatu. Ia bangun tanpa suara seperti biasa, sementara Damar berjalan ke kamar mandi dengan mata yang masih setengah terpejam."
+    },
+    {
+      "type": "paragraph",
+      "text": "Apel pagi selesai pukul 06.30. Udara masih dingin ketika empat orang dari Kamar 7 menyusuri halaman menuju ujung lapangan, tempat kotak pos kuning berdiri di samping koperasi kecil yang buka jam enam."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka memegang dua amplop di tangannya. Yang untuk ibunya sudah ia periksa semalam; sekarang ia memeriksanya lagi sebelum jarak antara ia dan kotak pos menyusut menjadi dua langkah."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sudah tiga kali?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dua kali semalam. Ini sesi yang berbeda.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Alasan yang rapi.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga melepas amplopnya lebih dulu. Benda itu jatuh ke dalam kotak dengan bunyi pelan yang menurut Raka terlalu kecil untuk perjalanan sejauh itu. Ia menyusulnya tidak lama kemudian."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua amplop, dua detik. Kita sudah kehabisan waktu untuk berpamitan.",
+      "tone": "buru-buru"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Surat tidak butuh perpisahan. Dia butuh perangko.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu filosofi yang mahal untuk seorang pengantar surat.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima memimpin jalan pulang dengan langkah pendek tercepatnya. Pukul 06.55 mereka sudah berdiri di depan Kamar 7, dan Bima menepuk daun pintu dua kali sebelum membukanya sendiri."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengasuh datang tepat pukul 07.00 dengan lembar pemeriksaan di tangan. Ia masuk tanpa menyapa panjang dan berhenti di ambang, membiarkan mata mereka menemaninya menyusuri ruangan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Mulai dari sebelah kiri. Bicara seperlunya.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kasur, sepatu, lemari, dokumen, urutan pemeriksaan.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu urutan daftarmu, bukan urutan pemeriksaan.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Urutannya sama. Aku yang menyusunnya.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kasur Raka diperiksa tanpa komentar. Lemari Damar membuka dengan ringan, dan bahkan tag bajunya menghadap ke depan. Di lemari Arga, semua berdiri dengan jarak yang sama, seolah diukur dengan penggaris yang tidak ada di kamar ini."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lalu pengasuh berhenti di ranjang Bima. Bantal leher berbentuk ikan masih tergeletak di atas bantal biasa, seolah tidak tahu bahwa hari ini adalah hari pemeriksaan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Bantalnya?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Milik pribadi. Siap disimpan.",
+      "tone": "cepat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima menyelipkan bantal itu ke dalam lemari. Lemari yang sejak tadi sudah penuh menolak dengan sopan; pintunya miring dua sentimeter sebelum Damar menekan sisi yang benar. Pengasuh mengetuk pintu itu satu kali, merasakan tekanannya, lalu melanjutkan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di meja dekat jendela, tiga map dokumen berdiri berjajar, masing-masing berlabel besar dengan tulisan tangan Bima. Pengasuh memandangnya beberapa saat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Label ini dari siapa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Saya, Pengasuh.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Pertahankan.",
+      "tone": "singkat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengasuh pergi tanpa menambah kalimat lain. Ruangan sunyi sesaat, lalu Bima menepuk kedua pahanya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tadi kamu hampir bilang siap disimpan untuk peta juga.",
+      "tone": "mengingat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku mempertimbangkan.",
+      "tone": "mengakui"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Untung pengasuh tidak bertanya soal peta.",
+      "tone": "lega"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau bertanya, jawabannya sudah siap: milik pribadi, siap disimpan.",
+      "tone": "siap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu menyimpan jawaban untuk semua kemungkinan.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu gunanya daftar.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Daftar yang belum diuji bukan daftar. Itu harapan.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Hari ini sudah diuji. Lolos.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Selesai.",
+      "tone": "lega"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Rayakan setelah pintunya benar-benar tertutup.",
+      "tone": "hati-hati"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pintu lemari itu memantul terbuka setengah, dan bantal ikan menekan keluar dari dalam seolah ingin ikut merayakan. Arga menutupnya kembali dengan satu dorongan, tanpa mengubah ekspresinya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pertahankan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu kutipan yang tidak adil.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hasil pemeriksaan dipasang di papan pengumuman sebelum makan siang. Kamar 7 tercatat tanpa catatan, satu dari tiga kamar yang namanya bersih di kolom sebelah kiri."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tidak ada catatan.",
+      "tone": "membaca ulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kita juga tidak mendapat pujian.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tidak ada catatan itu pujian tertinggi. Pujian tinggi terlalu sering diucapkan sampai tidak ada harganya lagi.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Siapa yang bilang begitu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku. Baru saja. Dan kalian boleh mengutipnya.",
+      "tone": "bangga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu pengarahan singkat menyebutkan jadwal hari berikutnya: latihan lapangan sejak pagi, rute keliling kawasan pendidikan, tanpa jadwal kelas sampai matahari terbenam."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Berapa lama?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sehari penuh. Itu yang tertulis.",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku boleh bawa peta?",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Semua orang menoleh. Bima berdiri sedikit lebih tegap dari seharusnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Peta tidak akan tertinggal.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Map atau peta, dua-duanya jangan ketinggalan.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Sudah kupastikan semalam. Tiga kali.",
+      "tone": "membela diri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu pegang petanya. Kami pegang kamu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu tawaran yang hangat.",
+      "tone": "mengomentari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Satu-satunya yang kami punya.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah pengarahan, mereka membuka ransel masing-masing di lantai kamar. Bima menarik selembar kertas dari sakunya dan menempelnya di dinding dengan selotip."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Satu: air. Dua: jas hujan. Tiga: peta rute—di tangan aku.",
+      "tone": "menyusun"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Empat: jangan sampai jatuh di tengah jalan.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu bukan daftar. Itu harapan.",
+      "tone": "membantah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sekarang daftarnya jadi empat.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau begitu lima: pulang sebelum gelap.",
+      "tone": "menambahkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Terima kasih. Daftar yang baik tidak pernah menolak usulan.",
+      "tone": "menerima"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Sudah pukul berapa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga kali memeriksa. Kita aman.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Peta, air, jas hujan. Sisanya urusan kaki.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka menata ulang isi ransel dua kali—Bima karena terbiasa, yang lain karena mengawasi Bima. Peta rute diselipkan ke kantong luar yang bisa dijangkau tanpa berhenti berjalan, dan Bima memeriksanya sekali lagi sebelum menutup ritsleting."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita tidur dulu sebelum kaki protes.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Setuju. Besok kita semua jadi orang yang berjalan.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malamnya, untuk pertama kalinya sejak hari pertama, tidak ada yang menelepon rumah. Bima bilang ia menunggu giliran minggu depan; Damar sudah menelepon hari Minggu; Arga dan Raka menganggap surat yang masuk kotak pos siang tadi sudah cukup untuk hari ini."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka berbaring lebih awal. Di kepalanya, dua amplop sedang berjalan—satu ke Yogyakarta, satu ke Solo—dan besok tubuhnya akan berjalan pula mengikuti rute yang belum diketahui."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ranselnya sudah siap?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah. Diperiksa Bima dua kali, kamu sekali.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bagus. Berarti hanya satu yang perlu khawatir.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Siapa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu. Karena kamu masih bangun.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau besok aku jatuh di tengah jalan, jangan dipanggil dulu.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kenapa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Biar aku berdiri sendiri. Ada harga diri di situ.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidur, Bima.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di rak, peta rute besok sudah berdiri di antara map-map berlabel sejak sore. Besok benda itu akan keluar dari kamar untuk pertama kalinya, dan empat orang dari Kamar 7 akan berjalan mengikutinya."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Istirahat cukup setelah minggu pertama; siap untuk latihan lapangan",
+        "emotional": "Tenang; surat sudah dikirim, pemeriksaan lulus tanpa catatan",
+        "knowledge": [
+          "Kamar 7 tercatat tanpa catatan pada pemeriksaan pertama",
+          "Besok latihan lapangan sehari penuh"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; bangun lebih dulu dan menyiapkan diri tanpa suara",
+        "emotional": "Santai; mulai meniru kebiasaan memeriksa Raka dengan humor",
+        "knowledge": [
+          "Amplopnya sudah masuk kotak pos",
+          "Bima akan memegang peta rute"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Bangun sejak pukul 04.45, penuh energi",
+        "emotional": "Bangga karena daftarnya berhasil dan kamar tanpa catatan",
+        "knowledge": [
+          "Urutan pemeriksaan dan posisi dokumen",
+          "Bantal ikan harus disimpan saat pemeriksaan"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Kaki sudah pulih; tidur lebih nyenyak",
+        "emotional": "Tenang; mengawasi Bima tanpa menggurui",
+        "knowledge": [
+          "Hasil pemeriksaan dipasang di papan pengumuman",
+          "Jadwal latihan lapangan besok"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Kotak pos di ujung halaman buka jam enam, dekat koperasi",
+      "Kamar 7 lulus pemeriksaan pertama tanpa catatan",
+      "Bantal ikan harus disimpan ke lemari saat pemeriksaan",
+      "Latihan lapangan sehari penuh dijadwalkan untuk Selasa",
+      "Minggu malam pertama tanpa panggilan telepon ke rumah"
+    ],
+    "unresolved_threads": [
+      "Bagaimana Kamar 7 menghadapi latihan lapangan sehari penuh?",
+      "Kapan surat Raka dan Arga akan dibalas?",
+      "Apakah bantal ikan tetap aman di lemari yang penuh?"
+    ],
+    "changes": [
+      "Dua amplop resmi meninggalkan Ardamerta",
+      "Bima mendapat kepercayaan memegang peta rute",
+      "Kamar 7 memasuki pekerjaan dengan sistem yang sudah teruji"
+    ]
+  },
+  "end_note": null,
+  "word_count": 907,
+  "created_at": "2026-12-15T09:30:00+07:00",
+  "updated_at": "2026-12-15T09:30:00+07:00"
+}

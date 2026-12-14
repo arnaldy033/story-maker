@@ -6,6 +6,11 @@
     {"id":"chapter-002","number":2,"title":"Waktu Istirahat dan Kafein","file":"chapter-002.json","status":"draft"},
     {"id":"chapter-003","number":3,"title":"Gerakan dan Kebiasaan","file":"chapter-003.json","status":"draft"},
     {"id":"chapter-004","number":4,"title":"Hujan di Lapangan","file":"chapter-004.json","status":"draft"},
-    {"id":"chapter-005","number":5,"title":"Surat yang Belum Selesai","file":"chapter-005.json","status":"draft"}
+    {"id":"chapter-005","number":5,"title":"Surat yang Belum Selesai","file":"chapter-005.json","status":"draft"},
+    {"id":"chapter-006","number":6,"title":"Surat untuk Besok","file":"chapter-006.json","status":"draft"},
+    {"id":"chapter-007","number":7,"title":"Sebelum Pukul Tujuh","file":"chapter-007.json","status":"draft"},
+    {"id":"chapter-008","number":8,"title":"Peta yang Tidak Tertinggal","file":"chapter-008.json","status":"draft"},
+    {"id":"chapter-009","number":9,"title":"Suara dari Rumah","file":"chapter-009.json","status":"draft"},
+    {"id":"chapter-010","number":10,"title":"Surat Balasan","file":"chapter-010.json","status":"draft"}
   ]
 }
