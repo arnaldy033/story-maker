@@ -1,0 +1,426 @@
+{
+  "id": "chapter-015",
+  "number": 15,
+  "title": "Hari Terakhir Tingkat Satu",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-01",
+    "day_label": "Minggu",
+    "time_start": "05:30",
+    "time_end": "22:00",
+    "location": "Asrama Ardamerta, lapangan, dan Kamar 7",
+    "elapsed_since_previous": "Lima bulan kemudian"
+  },
+  "pov": "Raka",
+  "summary": "Lima bulan setelah insiden penilaian lari, tingkat satu berakhir. Kamar 7 bertahan tanpa catatan baru, jurnal Raka kini penuh, dan hubungan Raka-Arga telah menjadi sesuatu yang tidak lagi perlu disangkal. Di hari terakhir sebelum kenaikan ke tingkat dua, Raka akhirnya memperlihatkan kalimat yang ia tulis malam itu, sementara pengumuman kenaikan membuka babak berikutnya.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Lima bulan berlalu sejak malam Arga membuka surat ayahnya. Lima bulan yang tidak diceritakan siapa pun, karena tidak ada yang perlu: papan pengumuman terus berganti, pergelangan kanan Raka pulih sampai lupa pernah cedera, dan Kamar 7 tidak pernah menambah satu baris catatan pun setelah baris Januari itu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Minggu, 1 Agustus 2027—hari terakhir sebelum kenaikan ke tingkat dua. Halaman Ardamerta terasa berbeda di akhir pekan terakhir: latihan pagi berjalan tanpa pengarahan penutup, dan para taruna berjalan dengan langkah yang tidak lagi dihitung siapa pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Besok kita bukan tingkat satu lagi.",
+      "tone": "bangun dari kasur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Besok kita masih orang yang sama. Hanya nomor kamarnya yang bertahan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Nomor kamar kita tujuh. Tujuh itu angka yang sudah lama menemani.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Angka tidak menemani. Kita yang memakai angka itu setiap hari.",
+      "tone": "bangun"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu tidak pernah membiarkan satu pun metafora berjalan tenang, ya?",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Metafora yang tenang tidak pernah sampai ke tujuan.",
+      "tone": "sikat gigi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga sudah di lapangan sebelum yang lain, seperti biasa—kebiasaan yang tidak berubah selama lima bulan, hanya posturnya yang kini sedikit berbeda: bahu yang lebih tebal dari Januari, lengan yang terbentuk oleh lima bulan latihan tanpa jeda, dan tinggi badan yang tampak bertambah beberapa sentimeter di balik seragam yang sepertinya mulai kekecilan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Sepatu Arga sudah dua kali diganti. Kakinya bertambah.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sepatunya yang kekecilan. Kakinya tetap.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan bahunya bertambah. Lima bulan itu kelihatan dari jarak tiga meter.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalian berdua mengukur orang seperti papan pengumuman.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Papan pengumuman tidak pernah bohong. Itu kualitasnya.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pagi itu latihan terakhir dijalani tanpa formasi penilaian—hanya empat orang berlari di jalur yang sama, irama yang sama, dan Bima yang masih menghitung napasnya sendiri meski tidak ada lagi yang mengukur. Setelah latihan, mereka berempat berdiri di depan papan pengumuman kenaikan tingkat yang baru dipasang."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Naik tingkat! Empat-empatnya! Kamar 7 bertahan!",
+      "tone": "lantang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jangan berteriak. Papan itu tidak bisa menutup telinga.",
+      "tone": "menahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Biarkan aku berteriak sekali. Lima bulan tanpa catatan itu prestasi yang jarang dibicarakan.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Satu catatan, Bima. Januari masih tercatat.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Yang lalu biar berlalu. Yang penting Januari tidak beranak.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kalimat itu tidak akan kucatat di mana pun.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu kamar dikemas sebagian—bukan pindah, melainkan penyegaran: lemari dibersihkan, kasur dibereskan ulang, dan buku catatan Raka kini setebal setengah jari, penuh halaman yang tidak lagi pernah kosong. Ia menulis setiap malam sejak Februari, kadang satu kalimat, kadang satu paragraf, dan tidak pernah lagi tiga hari berturut-turut tanpa satu huruf pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Lima bulan tanpa bolong. Buku itu akan lebih tebal dari buku pegangan akademinya.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Buku pegangan akademiku juga penuh. Bedanya, yang satu tidak bisa kubaca ulang tanpa malu.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Boleh aku lihat satu halaman?",
+      "tone": "berharap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Setengah halaman?",
+      "tone": "merendah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu sama saja dengan satu halaman.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu pelit dengan kata-katamu sendiri. Itu tanda orang yang menulis terlalu jujur.",
+      "tone": "sindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bima baru saja mengatakan sesuatu yang benar dengan tidak sengaja. Catat itu.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu, satu paket kecil dari Yogyakarta tiba di Kamar 7—roti dari ibu Raka, yang sejak Maret mengirimnya sebulan sekali dengan catatan dua baris yang selalu sama."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibu kamu menulis catatan setiap bulan?",
+      "tone": "membaca catatan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dua baris. Selalu dua baris.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua baris yang cukup membuat seseorang makan teratur?",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua baris yang cukup membuat seseorang di kamar ini menulis setiap malam.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalian berdua. Satu paket roti saja tidak seharusnya menghasilkan dua penyidik.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kenapa pujianmu selalu terdengar seperti diagnosis?",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu, setelah Bima dan Damar padam, Arga duduk di tepi jendela—tempat yang kini kembali menjadi miliknya sepenuhnya, dan tempat yang sejak lima bulan lalu tidak pernah benar-benar kosong karena Raka selalu menyisakan ruang di sebelahnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Buku itu. Halaman ketiganya.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu masih mengingatnya?",
+      "tone": "terkejut kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Malam itu kamu menulis satu kalimat setelah dua hari gagal, lalu menutup bukunya sebelum aku sempat membaca. Lima bulan aku tidak bertanya.",
+      "tone": "sabar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan malam ini?",
+      "tone": "membuka"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Malam ini besok sudah bukan tingkat satu. Kalimat yang kutunggu tidak lewat waktu.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka membuka buku itu di halaman ketiga—satu-satunya halaman yang ia hafal di luar kepala. Tulisannya waktu itu masih ragu, tinta yang lebih gelap di tengah kalimat seperti orang yang menekan pena terlalu kuat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "“Aku tidak ingin kembali ke hari-hari di mana kita saling diam di kamar yang sama.”",
+      "tone": "membaca"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga membacanya dua kali—kebiasaan keluarganya, yang tidak pernah hilang. Lalu ia menatap jendela, dan bahunya yang lebih lebar dari Januari itu tidak bergerak selama beberapa detik."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalimat itu tidak pernah terjadi lagi.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu. Itu sebabnya aku menulisnya—supaya ada yang mengingatkan.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Besok tingkat dua dimulai. Aturannya akan lebih ketat, latihannya lebih panjang, dan waktu tidur kita akan semakin sedikit.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kau menyebutnya seperti daftar tugas.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Karena itu daftar yang harus kita bawa. Kita naik bersama, kita dijaga aturan yang sama, dan kita tidak akan pernah diminta berjalan berdua di luar jam yang sudah ditentukan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu bukan keluhan. Itu pengumuman.",
+      "tone": "mengenali"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu pengakuan. Aturannya tidak berubah—kita yang berubah, dan aturan itu akan mengikuti kita dengan tenang sampai kita lulus.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lalu kita ikuti dulu. Jujur, dan di sini.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Jujur, dan di sini.",
+      "tone": "ulang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di gelap, dari arah kasur dekat pintu, suara Bima terdengar dengan nada yang gagal total menyamar sebagai orang yang sudah tidur."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku sudah tidur. Tapi kalau kalian perlu saksi untuk kalimat itu, aku punya buku.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bukumu penuh dengan hasil pemeriksaan yang tidak pernah dibaca ulang siapa pun.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka sekarang ada gunanya. Buku yang tidak dibaca harusnya menampung sesuatu yang layak.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menyerahkan botolnya kepada Raka—setengah penuh, kebiasaan yang sudah kembali utuh sejak malam Februari itu—dan Raka meneguknya sebelum menaruhnya kembali di rak. Kebiasaan yang sama, giliran yang sama, tidak ada yang perlu dijelaskan kepada siapa pun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum tidur, Raka menatap buku catatannya yang setebal setengah jari itu. Besok halaman baru dimulai, tingkat baru dimulai, dan aturan yang lebih ketat menunggu di depan—tapi malam ini kamar tujuh penuh dengan orang-orang yang tidak lagi saling diam, dan untuk pertama kalinya Raka tidak menutup bukunya sebelum orang lain sempat membaca. Kamar ini terlalu jujur untuk menyembunyikan siapa pun, dan mulai malam ini, kejujurannya dipilih bersama."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; pergelangan pulih total; badan lebih terlatih setelah lima bulan",
+        "emotional": "Tenang dan mantap; sudah menulis jurnal rutin lima bulan tanpa bolong; siap menyambut tingkat dua",
+        "knowledge": [
+          "Kamar 7 naik tingkat dua bersama; tidak ada catatan baru sejak Januari",
+          "Arga mengingat kalimat halaman ketiga dan menunggunya lima bulan"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Bahu lebih lebar, lengan terbentuk, postur lebih tegap; sepatu ganti ukuran",
+        "emotional": "Terbuka pada Raka; mengakui aturan akan mengikuti mereka; tidak lagi menahan sendirian",
+        "knowledge": [
+          "Kalimat jurnal Raka: tidak ingin kembali ke hari saling diam",
+          "Ia menyampaikan surat ayahnya sejak Februari dan sudah membalas"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; tumbuh selama lima bulan",
+        "emotional": "Bangga dengan rekor kamar; tetap menjadi penyangga komedi",
+        "knowledge": [
+          "Kamar 7 naik tingkat empat-empatnya dan bertahan",
+          "Raka menulis jurnal rutin dan menolak memperlihatkannya"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; mengawasi tanpa mendesak, sekarang lebih banyak mengomentari Bima",
+        "knowledge": [
+          "Raka menulis jurnal lima bulan tanpa bolong",
+          "Raka dan Arga tidak lagi menyembunyikan kedekatan mereka"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Lima bulan berlalu: 1 Agustus 2027, hari terakhir tingkat satu",
+      "Hasil kenaikan: seluruh Kamar 7 naik ke tingkat dua dan kamar dipertahankan",
+      "Kamar 7 tidak menambah catatan baru setelah catatan Januari 2027",
+      "Jurnal Raka kini setebal setengah jari, ditulis rutin lima bulan tanpa bolong",
+      "Arga dan Raka mengakui perubahan mereka dan memilih tetap jujur di bawah aturan yang ada",
+      "Arga sudah membalas surat ayahnya"
+    ],
+    "unresolved_threads": [
+      "Bagaimana kehidupan di tingkat dua dengan aturan yang lebih ketat?",
+      "Sejauh mana romansa Raka-Arga berkembang di bawah tekanan norma tingkat tiga-empat?",
+      "Bagaimana reaksi institusi dan keluarga terhadap kedekatan mereka?",
+      "Ke mana mereka ditempatkan setelah lulus akademi?"
+    ],
+    "changes": [
+      "Lompatan waktu pertama: lima bulan (Januari → Agustus 2027)",
+      "Semua thread Januari ditutup: catatan, jurnal, surat, konflik Raka-Arga",
+      "Fase fondasi berakhir; pembuka babak tingkat dua dan romansa intens",
+      "Fisik Arga mulai menunjukkan perubahan sesuai jadwal bagian 6.2 (masih tahap awal)"
+    ]
+  },
+  "end_note": null,
+  "word_count": 933,
+  "created_at": "2026-12-15T13:45:00+07:00",
+  "updated_at": "2026-12-15T13:45:00+07:00"
+}

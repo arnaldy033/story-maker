@@ -1,0 +1,512 @@
+{
+  "id": "chapter-013",
+  "number": 13,
+  "title": "Jarak Setengah Langkah",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-01-24",
+    "day_label": "Minggu",
+    "time_start": "05:30",
+    "time_end": "21:30",
+    "location": "Asrama Ardamerta, mess, dan Kamar 7",
+    "elapsed_since_previous": "Kemarin"
+  },
+  "pov": "Raka",
+  "summary": "Minggu pertama akhir pekan berjalan dingin di Kamar 7 tanpa latihan. Raka menjalani satu hari penuh dengan Arga berjarak setengah langkah—hadir di setiap ruang tapi tidak pernah cukup dekat untuk bicara. Raka menyadari ketidakhadiran Arga terasa berbeda dari ketidakhadiran siapa pun, kesadaran pertama yang ia pungkiri sendiri, sementara jurnalnya tetap kosong.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Minggu adalah satu-satunya hari tanpa peluit. Kamar 7 bangun dengan cahaya yang masuk perlahan lewat jendela, dan untuk pertama kalinya sejak minggu pertama, tidak ada satu pun suara perintah di halaman."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ini... hari libur sungguhan?",
+      "tone": "tidak percaya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Minggu. Tanpa latihan, tanpa pengarahan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak percaya sampai kakiku menyentuh lantai dan tidak ada suara.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kakimu yang terakhir tahu kabar baik, ternyata.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga sudah bangun sebelum yang lain, seperti biasa. Bedanya, pagi ini ia tidak berdiri di dekat pintu menunggu siapa pun—ia duduk di kasurnya membaca ulang satu lembar kertas yang sudah hafal di luarnya, surat ayahnya, tanpa membuka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Mau ke mess?",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalian duluan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sarapan habis kalau Bima duluan.",
+      "tone": "menggoda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu fitnah. Aku makan teratur, bukan cepat.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Teratur dan cepat bukan hal yang sama, memang.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pergilah. Aku menyusul.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia tidak menyusul. Piring Arga di mess tetap kosong sampai Bima menaruhnya kembali di rak dengan komentar bahwa satu piring kosong di kamar empat orang adalah angka yang tidak sedap dipandang."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dia makan di kamar? Apa ini pemberontakan?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ini jarak. Bedanya jauh.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jarak yang seperti apa?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jarak yang masih makan nasi dari piring yang sama besok, kalau mau.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menghabiskan sarapan dengan menatap pintu mess yang tidak pernah terbuka oleh Arga."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Mau aku ambulkan piringnya? Sekalian aku pastikan dia baik-baik saja.",
+      "tone": "suka rela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jangan.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kenapa cepat sekali?",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Karena dia akan bilang baik-baik saja, dan besok piringnya tetap kosong.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu analisis orang yang sudah melihat empat kali dalam sepuluh menit.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalian berdua.",
+      "tone": "mengeluh kecil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pagi hingga siang berjalan tanpa insiden. Raka memijat pergelangannya sendiri di tepi kasur, Bima membaca ulang hasil pemeriksaan yang sudah ia hafal, dan Damar menulis surat kepada ibunya—satu-satunya kegiatan yang tidak pernah diburu siapa pun. Arga berada di kamar untuk semuanya, dan tidak ada di tengah satupun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Raka, kamu sudah melihat dia empat kali dalam sepuluh menit.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku melihat ke mana pun mataku jatuh. Itu bukan pilihan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Matanya jatuh ke arah yang sama terus.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu mengawasi terlalu tajam untuk orang yang katanya ingin libur.",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku mengawasi demi kamar. Kamar tanpa catatan, tanpa drama.",
+      "tone": "membela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu Raka pergi ke koperasi sendirian—bukan untuk membeli apa pun, hanya untuk berjalan di jalan setapak yang basah oleh hujan tipis tadi pagi. Ia berdiri di bawah pohon tempat Arga membaca surat itu kemarin, dan menyadari bahwa ia berdiri di sisi yang sama tempat ia tidak ikut mendekat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau nanti mau cerita, aku ada di kamar.",
+      "tone": "pada diri sendiri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu bukan jawaban ya atau tidak.",
+      "tone": "pada diri sendiri"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kalimat itu milik Arga, dan Raka mengembalikannya ke mulutnya sendiri dengan rasa yang berbeda—lebih berat, seperti barang yang salah diambil dari rak orang lain. Ia berjalan kembali ke asrama tanpa membeli apa pun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di kamar, Bima menyambutnya seperti penyidik yang kehabisan saksi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kau pergi ke mana?",
+      "tone": "mengintip"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ke koperasi.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Apa yang dibeli?",
+      "tone": "mendesak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak ada.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Perjalanan tanpa hasil. Aku sangat memahami perasaan itu.",
+      "tone": "mengangguk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Memahami bagian yang mana?",
+      "tone": "mencurigai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bagian berjalan-jalan supaya tidak ada yang sempat bertanya.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bima, berhenti membaca orang hari ini. Hari libur.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak membaca. Aku menebak. Bedanya, tebakanku sering benar.",
+      "tone": "membela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam Minggu, kamar berkumpul tanpa agenda. Bima merekomendasikan tidur lebih awal, Damar menolak dengan alasan suratnya belum selesai, dan Arga berbaring sejak lampu bebas dibuka—posisi yang sama seperti dua malam lalu, hanya kali ini matanya terpejam lebih dulu dari yang lain."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau besok ada lari lagi, siapa yang duluan berhenti?",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Besok Senin. Tidak ada lari.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku bertanya untuk latihan mental. Jawabannya tetap saja menenangkan.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bima.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ya?",
+      "tone": "siaga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kemarin... terima kasih sudah menghitung dari pinggir lapangan.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu pekerjaanku. Satu-satunya pekerjaan yang tidak membuatku berkeringat.",
+      "tone": "bangga kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kau juga tidak berhenti bicara selama tiga kilometer. Itu prestasi terpisah.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tawa itu datang dan pergi dengan cepat, dan kamar kembali sunyi. Raka memandang langit-langit. Di seberang kamar, pernapasan Arga sudah panjang dan teratur—atau pura-pura teratur, dan Raka tidak bisa membedakan sejak kemarin. Itu masalahnya: sejak kemarin Raka berusaha membedakan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima mengulang informasi yang sudah tiga kali ia peroleh dari petugas yang lewat: hasil penilaian dan status kamar akan dipasang di papan pengumuman Senin pagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Senin pagi. Papan akan bicara.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu mengulang informasi yang sama dengan harapan isinya berubah.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu strategi tertua di dunia.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan paling jarang berhasil.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tapi tidak pernah berhenti dicoba. Itu nilai plusnya.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau kamar kita dapat catatan... karena aku jatuh.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Karena formasi pecah. Bukan karena kau jatuh.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Benar! Jatuh itu alam. Yang berhenti itu manusiawi.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kau sedang menenangkan atau membingungkan?",
+      "tone": "mencelupkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua-duanya. Itu namanya libur.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketidakhadiran Arga pagi tadi tidak terasa seperti ketidakhadiran siapa pun. Bima yang tidak ada di mess hanyalah Bima yang telat; Damar yang pergi adalah Damar yang punya urusan. Tapi Arga yang tidak berdiri di dekat pintu, Arga yang piringnya kosong, Arga yang berbaring tanpa membuka ponsel—semuanya meninggalkan ruang yang tidak bisa diisi orang lain, dan Raka duduk di ruang itu sepanjang hari tanpa tahu harus berbuat apa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dia tidak kemana-mana. Dia di sini.",
+      "tone": "pada diri sendiri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka kenapa kamar ini terasa kehilangan?",
+      "tone": "pada diri sendiri"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pertanyaan itu tidak dijawab, dan Raka tidak mencari jawabannya. Ia menganggapnya sebagai rasa tidak enak atas kemarin—uang yang belum lunas, keputusan yang belum selesai. Besok Senin ada pengarahan, dan pengarahan menyelesaikan banyak hal."
+    },
+    {
+      "type": "paragraph",
+      "text": "Buku catatannya terbuka di kasur. Halaman ketiga masih kosong. Raka memandangnya lama, menutupnya kembali, dan menyelipkannya di bawah bantal—bukan di bawah kasur seperti surat yang disimpan orang lain, tapi cukup dekat untuk terasa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Hari ketiga lewat.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku tidak mengawasi. Aku hanya mencatat.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu sama saja dengan mengawasi.",
+      "tone": "mengeluh kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidak. Mengawasi ingin kau berubah. Aku hanya ingin tahu apa yang terjadi.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum lampu padam, Raka menoleh ke ranjang dekat jendela untuk keempat kalinya hari itu. Arga membalik badan membelakanginya—satu setengah langkah jarak di antara dua ranjang yang biasanya terasa tidak berarti, dan malam itu selebar ruang yang tidak bisa dijembatani satu pertanyaan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mematikan lampu bawahnya sendiri, lebih awal dari biasanya. Kamar ini terlalu jujur untuk menyembunyikan siapa pun yang sedang berjarak, dan terlalu sepi untuk menyembunyikan siapa pun yang mulai sadar bahwa jarak itu terasa."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Pergelangan kanan masih dibalut; mulai membaik, bisa berjalan normal",
+        "emotional": "Menyadari ketidakhadiran Arga terasa berbeda—kesadaran pertama yang ia pungkiri sebagai rasa tidak enak kemarin",
+        "knowledge": [
+          "Arga tidak makan di mess dan tidak menyusul sepanjang Minggu",
+          "Jurnalnya gagal hari ketiga; halaman kosong diselipkan di bawah bantal"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; membaca ulang surat ayahnya tanpa membuka",
+        "emotional": "Menjaga jarak dengan semua orang; menolak menyesal tapi tertekan",
+        "knowledge": [
+          "Raka memperhatikannya sepanjang hari",
+          "Kamar dalam keadaan tenang, tanpa yang menuntutnya"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; libur tanpa latihan",
+        "emotional": "Senang libur; mulai peka pada jarak antara Raka dan Arga",
+        "knowledge": [
+          "Arga tidak makan di mess",
+          "Raka melihat ke arah Arga berulang kali"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat; menulis surat untuk ibunya",
+        "emotional": "Tenang; membedakan mengawasi dan mencatat, tidak mendesak siapa pun",
+        "knowledge": [
+          "Raka gagal menulis jurnal hari ketiga",
+          "Jarak Raka–Arga adalah jarak yang masih bisa kembali"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Minggu 24 Jan tanpa latihan—hari libur pertama Kamar 7",
+      "Arga tidak makan di mess sepanjang hari dan menjaga jarak dengan kamar",
+      "Raka berdiri di bawah pohon tempat Arga membaca surat, sendirian",
+      "Jurnal Raka gagal hari ketiga; buku diselipkan di bawah bantal",
+      "Raka menyadari ketidakhadiran Arga terasa berbeda dari ketidakhadiran siapa pun"
+    ],
+    "unresolved_threads": [
+      "Apakah insiden Sabtu menjadi catatan pertama Kamar 7?",
+      "Apakah Raka dan Arga bicara sebelum Senin?",
+      "Bagaimana jurnal Raka dilanjutkan setelah kegagalan tiga hari?",
+      "Apa isi surat ayah Arga yang masih belum dibuka?"
+    ],
+    "changes": [
+      "Kesadaran pertama Raka: jarak Arga terasa—ia pungkiri sebagai akibat kemarin",
+      "Kamar 7 dingin tapi tidak pecah; komedi Bima-Damar tetap jadi penyangga",
+      "Thread jurnal menggantung: tiga hari, dua tulis, satu gagal"
+    ]
+  },
+  "end_note": null,
+  "word_count": 946,
+  "created_at": "2026-12-15T12:40:00+07:00",
+  "updated_at": "2026-12-15T12:40:00+07:00"
+}

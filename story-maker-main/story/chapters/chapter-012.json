@@ -1,0 +1,542 @@
+{
+  "id": "chapter-012",
+  "number": 12,
+  "title": "Di Luar Formasi",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-01-23",
+    "day_label": "Sabtu",
+    "time_start": "05:00",
+    "time_end": "21:30",
+    "location": "Asrama Ardamerta, jalur lari, pos penilaian, dan Kamar 7",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Penilaian lari tiga kilometer dijalani Kamar 7 dalam kabut subuh. Pergelangan kaki Raka terkilir di tikungan basah, dan Arga melanggar instruksi pengasuh untuk berhenti menolongnya. Nilai lari Arga gugur dan Kamar 7 terancam mendapat catatan pertama. Malamnya konflik meledak antara Raka yang merasa dibebani dan Arga yang menolak menyesal atas keputusannya sendiri.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Sabtu pukul lima, halaman Ardamerta dibangunkan oleh peluit, bukan oleh siapa pun di dalam kamar. Empat ranjang bangun dalam diam—kebiasaan tiga minggu sudah mengajarkan bahwa subuh tidak perlu dibahas."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ini bukan alarm. Alarm tidak memilih hari.",
+      "tone": "serak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Alarm juga tidak mengukur tiga kilometer.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka ini hukuman.",
+      "tone": "menyerah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bangun, Bima. Sebelum peluit kedua.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku sudah bangun. Yang belum bangun adalah kakiku.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga sudah berdiri di dekat pintu, sepatu terikat, seperti orang yang menunggu sejak peluit pertama. Raka mengenali posisi bahunya yang tidak bergerak—tegang sejak kemarin malam, sejak surat yang dibacanya sekali itu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah lama?",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sejak peluit pertama.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tidak tidur.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku tidur. Formasiku yang tidak.",
+      "tone": "singkat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di lapangan, pengasuh berdiri di depan empat barisan dengan lembar jadwal tergulung di tangan. Kabut masih rendah, dan jalur setapak di tepi lapangan basah oleh embun yang belum sempat menguap."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Tiga kilometer, satu putaran jalur. Berurutan, tanpa salip di tikungan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Kalau ada yang jatuh, yang lewat melapor ke pos. Bukan berhenti.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bahkan kalau temannya terkapar di jalur?",
+      "tone": "berani"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Pos ada di garis finis. Teman yang terkapar tetap di jalur sampai dijemput petugas.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan jawaban yang menenangkan siapa pun.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Bukan tugas saya menenangkan. Tugas saya mengukur.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluit kedua bunyi, dan empat orang berlari masuk ke jalur kabut. Kilometer pertama berjalan seperti biasa—irama Arga di sebelah Raka, dua botol air di tangan masing-masing, Bima menghitung napasnya sendiri dengan suara yang semakin keras setiap kali panik."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Satu kilometer! Aku masih hidup!",
+      "tone": "terengah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Hitungannya masih tiga kilometer.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Beri aku satu kilometer tanpa kabar buruk.",
+      "tone": "memohon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tikungan kedua menjauh dari lapangan, setapak menurun menuju pos air, dan embun di rumput membuat batu-batu kecil di tepi jalur mengkilap. Raka mengambil tikungan itu seperti biasa—satu langkah di dalam, satu langkah di luar—dan kaki kanannya menekan permukaan yang lebih licin dari yang terlihat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pergelangan itu tersentak ke luar. Raka jatuh menyamping, telapak tangan menabrak batu, dan untuk satu detik yang panjang dunia berhenti pada suara napasnya sendiri."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lanjut. Aku menyusul.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kakinya?",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lanjut, Arga. Itu perintah.",
+      "tone": "tajam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga tidak lanjut. Ia berlutut di samping Raka, memeriksa pergelangan itu dengan dua jari yang cepat dan yakin, lalu menarik lengan Raka ke atas pundaknya. Di belakang, suara Bima terdengar memecah kabut."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Hei! Itu formasi!",
+      "tone": "teriak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Arga! Pos!",
+      "tone": "teriak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga tidak menoleh. Ia menuntun Raka keluar dari jalur, dua langkah di luar garis, menuju pos penilaian yang terlihat di ujung lapangan. Raka berjalan menahan bobot di kaki kiri, dan setiap langkah terasa seperti perdebatan yang kalah."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku bisa jalan sendiri.",
+      "tone": "geram"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku tahu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka lepas.",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan sekarang.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di pos, pengasuh baru saja menyelesaikan hitungan finis ketika dua bayangan muncul dari jalur kabut. Ia menatap Arga yang tidak lagi berada di formasinya, lalu pergelangan yang membengkak di tangan Raka, tanpa terburu-buru mengambil keputusan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Kamu berhenti.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Saya berhenti, Pak.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dia menolong saya. Kakinya terkilir di tikungan basah, dan saya yang menyuruhnya lanjut.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Saya melihat. Saya juga melihat formasi kalian pecah, dan instruksinya jelas: melapor, bukan berhenti.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Saya yang melanggar. Catat nama saya.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Nama kamu sudah tercatat. Nilai lari kamu tidak dihitung hari ini.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga kilometer untuk satu pergelangan?",
+      "tone": "tidak percaya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Untuk satu keputusan, Bima. Bedanya lebar.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Kamar 7 selama ini tercatat tanpa catatan. Jaga itu.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kami jaga, Pak. Kami jaga erat-erat.",
+      "tone": "cepat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengasuh pergi tanpa mengangguk, dan lembar jadwalnya tetap tergulung di tangan—lebih berat dari sebelumnya karena belum dibuka. Raka duduk di tepi pos, kaki kanan disangga, sementara Arga berdiri di sebelahnya tanpa duduk, memandang jalur kabut tempat formasi mereka hilang dari penglihatan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku bilang lanjut.",
+      "tone": "diam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku dengar.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lalu kenapa kamu berhenti?",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kau jatuh. Aku berhenti.",
+      "tone": "sederhana"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu tidak logis.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak ada aturan yang logis saat kau sudah di tanah.",
+      "tone": "keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Nilaimu hilang karena aku.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Nilai tidak jatuh seperti kau.",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak mau jadi beban.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kau bukan beban.",
+      "tone": "keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lihat buktinya. Kamar kami terancam catatan pertama, dan semuanya dimulai dari aku yang terpeleset.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan dari kau. Dari keputusanku. Bedanya besar, Raka.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bagiku tidak.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu kamar 7 menerima dua kabar: pergelangan Raka hanya terkilir, dibalut kain penahan, dan hasil lari Arga resmi tidak dihitung. Bima menaruh dua botol air di meja dengan upacara kecil yang gagal total."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Air! Untuk yang jatuh dan untuk yang berhenti!",
+      "tone": "lantang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua botol untuk dua orang yang sama sekali tidak minum.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka aku minum satu. Kamar tetap menghabiskan dua.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu pencurian berkedok logistik.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Namanya berbagi beban.",
+      "tone": "membela"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga tidak ikut tertawa. Ia duduk di kasurnya memandang sepatu yang masih terikat, tidak dilepas sejak pagi, seperti orang yang menunggu diizinkan berlari lagi untuk menebus satu keputusan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Laporanku sudah masuk. Aku melapor sebelum melewati pos, sesuai aturan.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu melapor dengan benar.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Arga memilih tidak. Itu keputusannya, dan dia memikulnya sendiri sejak jam enam pagi.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kami semua memikulnya.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kami memikul akibatnya. Bedanya dengan memikul kesalahannya.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu Raka membuka buku catatannya. Halaman ketiga menatapnya kosong, dan untuk pertama kalinya kalimatnya tidak datang—bukan karena tidak ada yang ditulis, melainkan karena semua yang ingin ia tulis tentang hari ini belum selesai dipikirkannya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Raka... kalau besok kau jatuh lagi, boleh aku berhenti?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Besok tidak ada lari.",
+      "tone": "lelah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu bukan jawaban ya atau tidak.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jawaban yang benar tidak selalu ya atau tidak.",
+      "tone": "pulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Semua orang mengutip kalimat itu hari ini. Aku ingin kamar yang normal kembali.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Normal tidak datang pada hari yang sama dengan keseleo.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum lampu dimatikan, Raka menutup buku catatannya tanpa menulis satu huruf pun—kegagalan pertama setelah dua hari berturut-turut. Di rak, botol yang ia isi kemarin masih penuh dan tidak tersentuh. Raka memandangnya sebentar, lalu memalingkan wajah; malam itu ia tidak mengambilnya, dan Arga tidak meminta."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di ranjang dekat jendela, Arga berdiri untuk pertama kalinya sejak surat ayahnya datang—memandang lapangan gelap tempat jalur kabut tadi pagi, bahu tegak, rahang mengeras. Kamar ini terlalu jujur untuk menyembunyikan siapa pun yang menolak menyesal, dan terlalu sepi untuk memulai percakapan yang sama-sama mereka tunda."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Pergelangan kanan terkilir, dibalut kain penahan; bisa berjalan tapi menahan bobot",
+        "emotional": "Marah merasa dibebani; menyalahkan diri sendiri atas nilai Arga dan ancaman catatan kamar",
+        "knowledge": [
+          "Arga melanggar instruksi pengasuh (berhenti, bukan melapor) untuk menolongnya",
+          "Nilai lari Arga tidak dihitung; Kamar 7 terancam catatan pertama",
+          "Jurnal hari ketiga gagal ditulis"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; pergelangan Raka diurus, ia sendiri tidak cedera; sepatu belum dilepas sejak pagi",
+        "emotional": "Marah pada diri sendiri tapi menolak menyesal; teguh pada keputusannya",
+        "knowledge": [
+          "Nilai lari miliknya gugur karena keputusannya sendiri",
+          "Raka menolak diperlakukan sebagai beban",
+          "Surat ayahnya masih di saku dalam, belum dibagikan"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; menyelesaikan tiga kilometer",
+        "emotional": "Panik pagi hari, lalu berusaha meringankan kamar dengan cara sendiri",
+        "knowledge": [
+          "Arga berhenti di luar formasi dan nilai lari Arga tidak dihitung",
+          "Pergelangan Raka hanya terkilir"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat; menyelesaikan lari dan melapor ke pos sebelum melewatinya",
+        "emotional": "Tenang; membedakan akibat dan kesalahan tanpa menghakimi Arga",
+        "knowledge": [
+          "Arga memilih berhenti meski tahu instruksinya",
+          "Raka tidak menulis jurnal untuk pertama kalinya setelah dua hari"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Penilaian lari tiga kilometer berlangsung Sabtu 23 Jan pukul 06.00 dalam kabut",
+      "Instruksi pengasuh: yang lewat melapor ke pos, bukan berhenti menolong",
+      "Pergelangan kaki Raka terkilir di tikungan kedua (jalur basah dekat pos air)",
+      "Arga melanggar instruksi, menuntun Raka keluar jalur, nilai lari Arga tidak dihitung",
+      "Pengasuh mengingatkan Kamar 7 tercatat tanpa catatan dan harus menjaganya",
+      "Raka gagal menulis jurnal untuk pertama kalinya (halaman ketiga kosong)"
+    ],
+    "unresolved_threads": [
+      "Apakah insiden ini menjadi catatan pertama Kamar 7?",
+      "Apakah Raka dan Arga memperbaiki hubungan mereka setelah saling menyalahkan?",
+      "Bagaimana Raka melanjutkan jurnalnya setelah kegagalan hari ketiga?",
+      "Apa isi surat ayah Arga yang masih tersimpan di saku Arga?"
+    ],
+    "changes": [
+      "Konflik terbuka antara Raka dan Arga untuk pertama kalinya",
+      "Nilai lari Arga gugur dan Kamar 7 terancam catatan pertama",
+      "Raka mengalami kegagalan pertama dalam kebiasaan menulis jurnal",
+      "Arga kembali berdiri di jendela—menolak menyesal atas keputusannya"
+    ]
+  },
+  "end_note": null,
+  "word_count": 924,
+  "created_at": "2026-12-15T12:10:00+07:00",
+  "updated_at": "2026-12-15T12:10:00+07:00"
+}

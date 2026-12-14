@@ -1,0 +1,468 @@
+{
+  "id": "chapter-014",
+  "number": 14,
+  "title": "Satu Kalimat Lagi",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-01-25",
+    "day_label": "Senin",
+    "time_start": "05:30",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, papan pengumuman, dan Kamar 7",
+    "elapsed_since_previous": "Kemarin"
+  },
+  "pov": "Raka",
+  "summary": "Papan pengumuman Senin memasang catatan pertama Kamar 7 atas nama pelanggaran formasi Arga. Malamnya Arga akhirnya membuka surat ayahnya dan menyampaikan isinya kepada Raka; Raka membalas dengan membuka buku catatannya yang kosong. Tidak ada pengakuan perasaan—hanya dua orang yang memutuskan untuk berhenti menanggung sendirian.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Senin pagi, Bima sampai di papan pengumuman sebelum pengasuh sempat memasang paku terakhir. Raka, Arga, dan Damar menyusul tiga puluh detik kemudian, dan mereka tiba di saat Bima membaca dengan suara yang semakin pelan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Hasil lari... Arga... tidak dihitung...",
+      "tone": "membaca pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamar 7... satu catatan. Pelanggaran formasi, 23 Januari.",
+      "tone": "menurun"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Baca yang lain.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Yang lain tidak ada. Semua kamar lain tanpa catatan. Kita yang pertama.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku yang jatuh.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku yang berhenti.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalian berdua berebut satu baris di papan. Itu belum pernah terjadi sebelumnya.",
+      "tone": "mengeluh kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Yang penting bukan siapa yang masuk baris. Yang penting baris berikutnya kosong.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Sudah membaca? Bagus. Catatan tidak menutup apa pun. Catatan berikutnya yang menutup.",
+      "tone": "lewat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kami mengerti, Pak.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Kamar 7 tidak perlu mengerti. Kamar 7 perlu menjaga.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di mess, meja Kamar 7 dikelilingi oleh tatapan yang pura-pura tidak menatap. Dua taruna dari kamar sebelah sempat berbisik cukup keras sampai suara itu sampai ke telinga Bima."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Taruna lain",
+      "text": "Itu kamar 7 yang dulu selalu bersih dari catatan, ya?",
+      "tone": "berbisik keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamar 7 yang sekarang masih makan bersama.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan masih lebih rapi dari mejamu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Taruna lain",
+      "text": "Aku cuma bertanya.",
+      "tone": "mundur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dan aku cuma menjawab. Bedanya, jawabanku benar.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Makan. Piringmu sudah dua kali diisi dan belum masuk mulutmu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ini pelampiasan.",
+      "tone": "menunjuk nasi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pelampiasan yang teratur. Setidaknya mejanya bersih.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga makan tanpa mengangkat kepala sepanjang makan siang, dan Raka membiarkannya—percakapan malam tidak perlu diumumkan lewat tatapan di meja makan. Antara dua orang itu kini ada satu kalimat yang disampaikan, dan kalimat itu cukup untuk menahan seluruh ruangan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sepanjang hari kamar itu berjalan dengan baris baru di papan sebagai latar. Bima menyalin catatan itu ke bukunya dengan tinta yang lebih rapi dari catatan hasil pemeriksaan—menurutnya, hal buruk harus dicatat rapi supaya cepat selesai. Damar membaca surat untuk ibunya yang belum selesai. Arga berbaring memandang plafon sejak lampu bebas, dan Raka berbaring memandang Arga memandang plafon, dua orang yang sama-sama tahu percakapan tertunda tidak akan tidur sendirian."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Besok papan diganti. Catatan tetap di buku pengasuh.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu sudah tahu itu sejak tadi pagi.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku mengulangnya supaya tidak ada yang terbangun menangis tengah malam.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Siapa yang menangis?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Belum ada. Tapi arsitekturnya sudah kusiapkan.",
+      "tone": "serius"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketika suara Bima dan Damar akhirnya padam, Raka bangun dan duduk di tepi jendela—tempat Arga biasa berdiri, tempat yang sejak kemarin kosong. Ia tidak duduk lama. Langkah kaki di lantai kayu mendekat, dan Arga berhenti di sebelahnya, lebih dekat dari jarak yang mereka pegang sepanjang dua hari terakhir."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu tempatku.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu. Maka aku duduk di sini. Kalau kau tidak datang, tempat itu tidak akan kutinggalkan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kau selalu begitu.",
+      "tone": "duduk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Begitu apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Berdiri di tempat orang lain sampai orang itu kembali.",
+      "tone": "berat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengeluarkan amplop dari saku dalam seragamnya—sudah dua hari di sana, dua hari tanpa dibuka. Malam itu ia melipatnya kembali di bekas lipatan yang sama, lalu membuka perlahan seolah kertas itu bisa mendengar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kau akan membacanya?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan membacanya. Menyampaikannya. Bedanya jauh.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga membaca ulang bagian yang pertama: ayahnya minta maaf karena suratnya pendek—dua kali ia menulis ulang, dan yang pertama ia buang. Ayahnya menanyakan kapan penilaian pertama, menanyakan apakah ia makan teratur, dan menanyakan apakah Raka—teman sekamarnya—sudah diberitahu soal kebiasaan keluarga yang membaca surat dua kali."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dia tahu soalku?",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kau yang menulis surat pertama. Aku menceritakanmu. Ayah menulis balasan—maka dia menulis namamu.",
+      "tone": "sederhana"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dan kalimat terakhirnya, kata Arga, tidak berisi perintah apa pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "“Kami tidak menuntutmu jadi yang pertama. Kami menuntutmu tidak berhenti di tengah jalan. Kabar baik tidak harus prestasi—kabar bahwa kamu baik-baik saja sudah cukup untuk rumah ini.”",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu... bukan tekanan.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan. Dan justru itu yang membuatnya berat. Kalau dia marah, aku bisa marah balik. Ini tidak bisa dibantah.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kenapa kamu membacanya sekali kemarin?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Karena isinya sudah kuhafal sejak paragraf pertama. Membaca ulang tidak menambah apa-apa. Dan... begitu kuceritakan kepada siapa pun, ini jadi nyata untuk orang lain juga.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka malam ini kau memilihnya nyata untukku.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Malam ini aku lelah menahan sendirian, dan kau duduk di tempatku. Itu bukan kebetulan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menjawabnya dengan membuka buku catatannya. Halaman ketiga masih kosong—kegagalan setelah dua hari berturut-turut. Ia memperlihatkannya kepada Arga seperti orang yang memperlihatkan ruang kosong di rumahnya sendiri."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Hari ketiga.",
+      "tone": "mengenali"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Hari ketiga gagal. Aku tidak bisa menulis pada hari semua yang salah terjadi, dan tidak bisa menulis pada hari yang sunyi setelahnya.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sekarang bukan hari yang sunyi.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak. Sekarang kamar kita dapat catatan, surat ayahmu sudah kau sampaikan, dan kau duduk di sini. Terlalu banyak untuk satu halaman.",
+      "tone": "hampir tertawa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tulis satu kalimat. Cukup satu.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menulis. Bukan kalimat yang indah, bukan kalimat yang akan dibaca ulang siapa pun—hanya satu baris yang membuat halaman itu berhenti menjadi kosong. Ia menutup buku itu sebelum Arga sempat membacanya, dan Arga tidak protes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Buku itu kembali ke bantal Raka, dan malam itu untuk pertama kalinya ia tidak menyelipkannya terlalu dalam—cukup dekat untuk terasa, cukup terbuka untuk dibuka lagi besok pagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Besok...",
+      "tone": "mulai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Besok papan berganti. Yang di papan tidak lagi kita ubah.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan itu yang akan kukatakan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka katakan.",
+      "tone": "menunggu"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Mulai sekarang, suratnya tidak lagi hanya milikku. Dan kau tidak lagi menulis halaman kosong sendirian.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu dua kalimat.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka itulah satu kalimat lagi yang kumaksud.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku sudah tidur. Tapi kalau ada yang perlu disimpan, aku punya laci.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu tidak punya laci.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka itu rencana. Rencana terbaik selalu dimulai dari tidak ada.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengambil botol dari rak—botol yang Raka isi Jumat lalu dan tidak tersentuh sejak insiden—lalu meneguknya setengah dan menyerahkan sisanya kepada Raka tanpa berkata apa-apa. Raka menerimanya. Kebiasaan itu kembali ke bentuknya yang lama, hanya giliran yang berubah, dan tidak ada yang perlu menjelaskannya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum kembali ke ranjangnya, bahu Arga menyentuh bahu Raka selama satu langkah—tidak sengaja menurut siapa pun yang menilai, dan sangat sengaja menurut mereka yang merasakannya. Kamar ini terlalu jujur untuk menyembunyikan siapa pun, dan malam itu kejujurannya tidak lagi terasa sebagai hukuman."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Pergelangan hampir pulih; tidak lagi dibalut saat di kamar",
+        "emotional": "Lega karena Arga bicara; menulis satu kalimat setelah dua hari gagal; sadar posisinya di jendela disengaja",
+        "knowledge": [
+          "Isi surat ayah Arga: minta maaf surat pendek, menanyakan penilaian, dan menuntut tidak berhenti di tengah jalan",
+          "Ayah Arga mengetahui nama Raka dan menanyakannya di surat",
+          "Kamar 7 resmi mendapat catatan pertama (pelanggaran formasi 23 Jan)"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Lelah menahan sendirian; memilih menyampaikan surat kepada Raka; tidak menyesal atas keputusannya",
+        "knowledge": [
+          "Raka menulis satu kalimat di halaman ketiga meski tidak memperlihatkannya",
+          "Raka sengaja menduduki tempatnya sampai ia kembali"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat",
+        "emotional": "Kecewa dengan catatan tapi menerima dengan catatan rapi di bukunya",
+        "knowledge": [
+          "Kamar 7 adalah kamar pertama dengan catatan pekan ini",
+          "Raka dan Arga berbicara panjang di jendela malam itu"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; fokus pada baris berikutnya yang harus kosong",
+        "knowledge": [
+          "Catatan kamar tercatat di buku pengasuh, bukan hanya di papan",
+          "Raka kembali menulis jurnal"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Papan pengumuman Senin 25 Jan: nilai lari Arga tidak dihitung; Kamar 7 dapat catatan pertama (pelanggaran formasi 23 Jan)",
+      "Pengasuh: catatan tidak menutup apa pun, catatan berikutnya yang menutup",
+      "Arga membuka dan menyampaikan isi surat ayahnya kepada Raka untuk pertama kalinya",
+      "Ayah Arga mengetahui nama Raka dan menanyakannya di surat",
+      "Raka menulis satu kalimat di halaman ketiga jurnalnya (isi tidak diperlihatkan)",
+      "Arga mengambil botol yang diisi Raka dan membaginya kembali—kebiasaan lama pulih"
+    ],
+    "unresolved_threads": [
+      "Apa kalimat yang Raka tulis di halaman ketiga?",
+      "Apakah romansa mulai tumbuh ke arah yang disadari keduanya?",
+      "Bagaimana mereka menghadapi lompatan tingkat berikutnya?",
+      "Apa rencana Arga terhadap surat ayahnya—akan dibalas atau tidak?"
+    ],
+    "changes": [
+      "Thread surat ayah Arga ditutup: isi disampaikan ke Raka",
+      "Thread jurnal dilanjutkan: halaman ketiga terisi satu kalimat",
+      "Konflik Raka–Arga selesai dengan keputusan kecil: berhenti menanggung sendirian",
+      "Kamar 7 resmi kehilangan status tanpa catatan",
+      "Pembuka fase romansa: proximitas disengaja, tanpa pengakuan perasaan"
+    ]
+  },
+  "end_note": null,
+  "word_count": 925,
+  "created_at": "2026-12-15T13:10:00+07:00",
+  "updated_at": "2026-12-15T13:10:00+07:00"
+}
