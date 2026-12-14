@@ -1,0 +1,11 @@
+{
+  "title": "Garis Kehormatan",
+  "chapters": [
+    {"id":"prologue","number":0,"title":"Sebelum Berangkat","file":"prologue.json","status":"draft"},
+    {"id":"chapter-001","number":1,"title":"Tempat Tidur Dekat Jendela","file":"chapter-001.json","status":"draft"},
+    {"id":"chapter-002","number":2,"title":"Waktu Istirahat dan Kafein","file":"chapter-002.json","status":"draft"},
+    {"id":"chapter-003","number":3,"title":"Gerakan dan Kebiasaan","file":"chapter-003.json","status":"draft"},
+    {"id":"chapter-004","number":4,"title":"Hujan di Lapangan","file":"chapter-004.json","status":"draft"},
+    {"id":"chapter-005","number":5,"title":"Surat yang Belum Selesai","file":"chapter-005.json","status":"draft"}
+  ]
+}

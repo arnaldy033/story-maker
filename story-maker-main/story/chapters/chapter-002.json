@@ -1,0 +1,552 @@
+{
+  "id": "chapter-002",
+  "number": 2,
+  "title": "Waktu Istirahat dan Kafein",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-13",
+    "day_label": "Rabu",
+    "time_start": "05:30",
+    "time_end": "17:00",
+    "location": "Asrama Ardamerta, Kamar 7 dan Ruang Makan",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Hari kedua di asrama dimulai dengan rutinitas pagi dan pelajaran teori. Raka dan Arga saling mengenal lebih jauh selama jam istirahat, berbagi kopi dan percakapan singkat. Bima dan Damar terlibat dalam percakapan hangat di sela-sela kegiatan. Raka merasa mulai terbiasa dengan keberadaan Arga di ruang yang sama.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pukul 05.30, peluit pagi menghentak asrama. Raka terbangun dari tidur yang belum nyenyat, tubuhnya masih merasakan kelelahan hari pertama.\n\n\"Bangun, Yogya,\" suara Bima terdengar dari ranjang sebelah, diikuti suara keras saat ia menekan pintu lemari yang sudah terbuka sejak tadi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Sudah jam segini aja kamu masih terbaring?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku baru tiga jam tidur.",
+      "tone": "keluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku juga. Kaki masih ngilu.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga sudah berada di dekat jendela, merapikan selimutnya dengan gerakan yang tenang. Ia memakai kaus olahraga berwarna abu-abu dan celana pendek. Wajahnya tampak lebih segar daripada perasaan Raka pagi itu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Jangan lama-lama. Apel pukul 06.15.",
+      "tone": "ingatkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menghela napas dan duduk. Kasur berderit pelan. Ia menggosok mata, membiarkan diri menatap ruangan yang mulai dikenalnya: empat ranjang, empat lemari besi, jendela lebar, dan satu kursi kayu di tengah."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pelajaran teori hari ini berlangsung di aula utama. Raka duduk di barisan tengah, mencatat kata kunci di buku catatan yang baru dibukanya. Topiknya adalah sejarah organisasi militer Indonesia, sesuatu yang cukup membosankan tapi perlu dipahami."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kenapa kita harus hafal tahun berdirinya divisi?",
+      "tone": "gumam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Siapa tahu nanti kamu jadi komandan dan ditanya anak buah.",
+      "tone": "sarkastis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku cuma mau jadi staf administrasi.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau begitu, tolong jangan hilangkan berkas kenaikan pangkatku.",
+      "tone": "logis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Baru hari kedua sudah minta naik pangkat?",
+      "tone": "bantah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku hanya sedang mempersiapkan masa depan.",
+      "tone": "mengajak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tersenyum mendengar mereka. Arga di sebelahnya menutup mulut dengan tangan, seolah sedang menahan senyum."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jam istirahat siang terasa seperti oase. Raka duduk di bangku kayu dekat mess, menatap halaman yang terbentang luas. Ada suara peluit dari kejauhan, tawa kelompok taruna yang lewat, dan dengung kipas besar di dalam mess."
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga muncul dari arah lorong. Ia membawa dua gelas kopi dalam wadah plastik kecil."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu sempat tidur lagi setelah peluit?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak. Bima keburu membangunkan satu kamar.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku juga mendengarnya.",
+      "tone": "netral"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Suaranya mungkin sampai Solo.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengangkat alis, lalu tertawa kecil. Ia menyerahkan satu gelas kopi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Minum. Nanti pingsan pas latihan sore.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu beli dua dari awal?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya. Tadi kamu kelihatan belum benar-benar bangun.",
+      "tone": "logis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka meminum kopi itu. Panas, manis, dan cukup kuat. Ia menghela napas lega."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lebih enak dari kopi kampus.",
+      "tone": "setuju"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kopi mess lebih murah dan lebih keras.",
+      "tone": "fakta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka duduk diam sebentar. Raka memperhatikan Arga menatap halaman luas tempat beberapa taruna berlatih baris berbaris."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu senang di sini?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Belum tahu. Baru dua hari, kan?",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku juga. Masih mencoba mengingat jadwal.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu yang penting.",
+      "tone": "netral"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mengangguk. Ia merasa nyaman dengan jeda diam yang tidak canggung ini. Arga bukan orang yang banyak bicara, tapi setiap kata yang keluar terdengar masuk akal."
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar mendekat, membawa kardus kecil. Ia duduk di sisi Raka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bima menemukan sisa roti di kardusmu. Dia minta izin membaginya.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Boleh. Masih ada yang cokelat?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ada satu. Bima tadi hampir mengambilnya, tapi kusuruh tunggu.",
+      "tone": "menjelaskan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kenapa tidak langsung diambil?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Katanya mau memastikan pemiliknya sudah makan dulu.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau begitu, suruh dia ambil. Aku sudah sarapan.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kalau aku ambil yang lain, boleh?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku juga boleh ambil yang keju?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ada. Tapi kita tunggu Raka mengizinkan dulu.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mengangguk. “Ambil saja, untuk kalian berdua juga.” Damar menutup kardus itu sebelum roti sisanya pindah tangan. Mereka tertawa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore harinya, latihan lapangan berlangsung di halaman belakang. Raka merasakan otot-ototnya yang masih lelah, tapi tubuhnya sudah mulai terbiasa dengan gerakan-gerakan yang berulang."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah peluit berbunyi menandakan selesai, Raka duduk di bangku kayu, menarik napas dalam. Arga duduk di sampingnya, membuka botol air minum."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu cukup cepat menyesuaikan.",
+      "tone": "perhatian"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak mau ketinggalan.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pelan saja. Tidak perlu langsung menguasai semuanya.",
+      "tone": "bijak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menoleh. Arga tersenyum tipis, dan kali ini senyum itu mencapai matanya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar dan Bima datang berdua, basah oleh keringat dan debu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu berdua duduk di sini sementara kami berjuang di medan tempur?",
+      "tone": "keluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Lapangan belakang itu medan tempur?",
+      "tone": "tanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ada keringat, debu, dan matahari. Kurang apa lagi?",
+      "tone": "parodi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Damar juga tampak selamat dari pertempuran.",
+      "tone": "sindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Selamat, tapi kakiku minta istirahat.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka duduk berempat, masing-masing menghabiskan air minum. Raka merasakan kehangatan yang tidak hanya berasal dari matahari yang baru turun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di Kamar 7, Bima mengeluarkan sebagian pakaiannya agar pintu lemari bisa tertutup. Damar membuka buku kecilnya dan menulis sesuatu. Arga duduk di ranjang dekat jendela, membaca lembaran kertas dari mapnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu menulis apa, Damar?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jurnal. Biar tidak lupa.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jurnal apa?",
+      "tone": "curiga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jurnal harian. Biasa.",
+      "tone": "normal"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku pernah coba. Tiga hari berhenti.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu tidak sabar.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu terlalu detail.",
+      "tone": "balas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Berarti jurnal bukan caramu.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Untung kamu yang mencatat, kalau begitu.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tolong catat juga bahwa aku lapar.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka tertawa bersama. Raka merasakan sesuatu yang berbeda: kepercayaan yang perlahan tumbuh, bukan dari satu adegan dramatis, tetapi dari rutinitas pagi, kopi bersama, dan tawa di akhir hari."
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga berdiri, mengambil botol air minum yang sudah kosong."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku ambil air.",
+      "tone": "informasi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku bantu.",
+      "tone": "tawar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak perlu.",
+      "tone": "netral"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tapi ketika Raka berdiri, Arga tidak membantah lebih jauh."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di lorong, mereka berjalan berdampingan. Arga membawa dua botol, Raka satu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu biasanya minum kopi juga kalau kurang tidur?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sekarang jarang. Dulu sempat sering.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dulu kapan?",
+      "tone": "penasaran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Waktu belajar untuk ujian masuk. Akhirnya aku sadar kurang tidur malah bikin susah berkonsentrasi.",
+      "tone": "berbagi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mengangguk. Ia tidak perlu mengerti semua detail, tapi merasakan kejujuran Arga cukup untuk membuat jarak di antara mereka semakin menipis."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keran pengisi air berada di seberang halaman kecil tanpa atap. Hujan turun pelan, jadi mereka berhenti di bawah atap lorong sambil menunggu reda."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu percaya hujan membawa keberuntungan?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak. Tapi hujan membuat orang berpikir lebih jernih.",
+      "tone": "reflektif"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalau itu, aku percaya.",
+      "tone": "setuju"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka diam sebentar, mendengarkan tetesan air dari atap. Setelah hujan mereda, mereka menyeberang, mengisi botol, lalu kembali ke kamar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ketika Raka menoleh, Arga juga menoleh. Pandangan mereka bertemu, dan kali ini tidak ada yang langsung memalingkan wajah."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hanya sesaat. Tapi cukup untuk membuat Raka merasa seperti ia telah melewati sesuatu yang kecil tapi berarti."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Mulai terbiasa dengan rutinitas pagi, merasa tubuh lebih kuat",
+        "emotional": "Lebih nyaman di kamar 7, tertarik pada Arga",
+        "knowledge": [
+          "Tahu Arga dari Solo",
+          "Bima dan Damar adalah teman sekamar"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Kembali dari latihan lapangan, basah keringat",
+        "emotional": "Masih bercanda, tapi mulai peduli pada teman",
+        "knowledge": [
+          "Mengetahui Raka membawa roti dari rumah",
+          "Memperhatikan interaksi antar teman"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Mengikuti latihan lapangan dan beristirahat di kamar",
+        "emotional": "Mulai merasa nyaman, menikmati kehadiran teman",
+        "knowledge": [
+          "Mengetahui Raka dari Yogyakarta"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Kaki masih pegal setelah latihan",
+        "emotional": "Lebih tenang, mulai berbagi cerita",
+        "knowledge": [
+          "Berasal dari Semarang",
+          "Menulis jurnal harian",
+          "Mengetahui Raka bersedia berbagi sisa roti"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Arga suka kopi mess dan minum kopi saat istirahat",
+      "Damar menulis jurnal harian untuk mencatat pengalaman",
+      "Sisa roti dari rumah Raka dibagikan kepada teman sekamar",
+      "Raka dan Arga mulai terbuka satu sama lain tanpa paksaan"
+    ],
+    "unresolved_threads": [
+      "Bagaimana Arga akan menyesuaikan diri dengan jadwal baru?",
+      "Bagaimana Damar akan menyesuaikan diri jauh dari Semarang?",
+      "Apakah Raka akan mencoba menulis jurnal lagi?"
+    ],
+    "changes": [
+      "Rasa nyaman di kamar 7 meningkat",
+      "Arga mulai terbuka dan berbagi cerita pribadi",
+      "Kedekatan emosional antara Raka dan Arga berkembang"
+    ]
+  },
+  "end_note": null,
+  "word_count": 905,
+  "created_at": "2026-12-14T21:00:00+07:00",
+  "updated_at": "2026-12-14T22:30:00+07:00"
+}

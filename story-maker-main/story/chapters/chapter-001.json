@@ -1,0 +1,652 @@
+{
+  "id": "chapter-001",
+  "number": 1,
+  "title": "Tempat Tidur Dekat Jendela",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-12",
+    "day_label": "Selasa",
+    "time_start": "08:00",
+    "time_end": "18:30",
+    "location": "Asrama Ardamerta, Kamar 7",
+    "elapsed_since_previous": "Hari pertama pendidikan"
+  },
+  "pov": "Raka",
+  "summary": "Raka tiba di asrama Ardamerta dan bertemu tiga calon sekamar: Bima yang bertengkar dengan koper, Arga yang tenang dan Dingin, serta Damar yang gugup. Mereka berempat mulai beradaptasi dengan kebersamaan, berbagi roti, dan menghadapi kejadian sehari-hari seperti map yang tertinggal serta hujan sore hari.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Orang pertama yang ditemui Raka di asrama sedang bertengkar dengan koper.\n\n“Kalau kamu rusak sekarang, aku pulang,” kata laki-laki itu sambil menarik gagangnya.\n\nSalah satu roda koper tersangkut pada bibir pintu. Raka berdiri di belakangnya dengan tas ransel di punggung dan kardus kecil di kedua tangan, menunggu sampai pertengkaran itu selesai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Laki-laki (Bima)",
+      "text": "Maaf. Sebentar.",
+      "tone": "meminta maaf"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku bantu angkat?",
+      "tone": "ramah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Laki-laki (Bima)",
+      "text": "Boleh. Tapi jangan pegang gagangnya. Dia sedang tidak bisa dipercaya.",
+      "tone": "serius tapi santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menaruh kardus, lalu mengangkat sisi depan koper. Laki-laki itu mengangkat sisi belakangnya. Koper tersebut berhasil melewati pintu tanpa perlawanan lebih lanjut.\n\n“Nah,” katanya, menepuk koper itu. “Dari tadi juga begitu.”\n\nIa bertubuh agak lebih pendek daripada Raka, dengan rambut yang sudah dipotong sangat rapi. Label nama di dadanya bertuliskan BIMA PRATAMA."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bima.",
+      "tone": "menunjuk tangan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Raka.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu juga sekamar di sini?",
+      "tone": "menyelidik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka melihat nomor pada kertas penempatan di tangannya. “Kamar tujuh.”\n\n“Berarti iya. Aku tadi sudah masuk, terus turun lagi ambil koper. Tasmu cuma itu?”\n\nRaka melirik kardusnya. “Sama ini.”\n\n“Apa isinya?”\n\n“Roti.”\n\nBima memandangnya dengan hormat yang dibuat-buat. “Kita akan akur.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di dalam kamar terdapat empat tempat tidur tunggal, dua di setiap sisi. Lemari besi berdiri di antara ranjang, sementara sebuah jendela lebar menghadap halaman belakang. Udara Ardamerta yang sejuk masuk bersama suara orang memanggil-manggil nama dari luar.\n\nDua tempat tidur sudah terisi tas. Di ranjang dekat jendela, seorang laki-laki sedang melipat pakaian menjadi tumpukan yang sama lebarnya.\n\nIa berhenti ketika mereka masuk."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Masih ada yang kosong?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dua itu.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Yang dekat pintu punyaku. Biar gampang kalau ada yang cari.",
+      "tone": "mengklaim"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Siapa yang akan cari kamu?",
+      "tone": "sarkastis"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Belum tahu. Makanya aku berjaga.",
+      "tone": "main-main"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka meletakkan tas di ranjang yang tersisa. “Raka.”\n\n“Arga.”\n\nMereka bersalaman singkat. Tangan Arga dingin, mungkin karena sejak tadi jendela terbuka. Usianya tampak tidak jauh dari Raka yang baru dua puluh tahun."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Aku Bima,” kata Bima. “Kamu tadi pergi waktu aku naik pertama.”\n\n“Ambil air minum.” Arga menunjuk botol di atas lemari. “Disediakan di ujung lorong.”\n\nBima mengangguk, lalu duduk di ranjangnya. Kasurnya berbunyi pelan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kabar baik. Tidak roboh.",
+      "tone": "berita"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kabar buruknya?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku belum tahu lemari ini muat berapa banyak.",
+      "tone": "serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu bawa apa saja?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Barang penting.",
+      "tone": "singkat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima membuka koper. Di bagian atas ada tiga bungkus keripik, sebuah handuk, dan bantal leher berbentuk ikan.\n\nArga memandang bantal itu beberapa detik. “Itu yang penting?”\n\n“Ibuku bilang perjalanan jauh harus nyaman.”\n\n“Perjalananmu berapa lama?” tanya Raka.\n\n“Dari rumah? Sekitar dua jam.”\n\nRaka tertawa sebelum sempat menahannya. Bima menunjuk ke arahnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Nah, kamu juga. Padahal tadi aku sudah bantu koperku sendiri.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita berdua yang angkat.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Makanya. Sudah ada kerja sama, masih ditertawakan.",
+      "tone": "keluhan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pintu kembali terbuka. Seorang laki-laki masuk dengan tas besar dan map plastik bening. Ia berhenti ketika melihat ketiganya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Laki-laki (Damar)",
+      "text": "Maaf. Kamar tujuh?",
+      "tone": "maaf"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Laki-laki (Damar)",
+      "text": "Aku Damar.",
+      "tone": "perkenalan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar tampak paling tenang di antara mereka, meskipun ia langsung menjatuhkan tasnya ke ranjang seolah beban itu sudah terlalu lama dipikul. Ia berumur dua puluh satu tahun, begitu katanya ketika Bima bertanya, lalu berasal dari Semarang dan belum sarapan karena terlalu gugup."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kebetulan sekali. Teman kita bawa roti.",
+      "tone": "menghubungkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka membuka kardusnya. Ibunya membungkus roti-roti itu dalam plastik kecil, masing-masing dengan lipatan rapi yang terlalu banyak untuk sekadar menjaga isinya tetap tertutup.\n\n“Ambil saja,” katanya.\n\nDamar memilih satu. “Terima kasih.”\n\nArga menggeleng ketika kardus itu disodorkan kepadanya. “Nanti saja.”\n\n“Takut habis?” tanya Bima.\n\n“Takut belum cuci tangan.”\n\nBima melihat tangannya sendiri, lalu meletakkan kembali roti yang baru diambilnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu keputusan yang bijaksana.",
+      "tone": "mengapresiasi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku mulai merasa tidak diterima di kamar ini.",
+      "tone": "keluhan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Baru lima menit.",
+      "tone": "menenangkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu yang membuatnya mengkhawatirkan.",
+      "tone": "sarkastis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menjelang siang, suara peluit dari halaman menghentikan kegiatan mereka. Dari lorong terdengar instruksi agar para peserta berkumpul untuk pengarahan awal.\n\nRaka menutup lemarinya dan memeriksa kertas penempatan sekali lagi, walaupun ia sudah hafal nomor kamar dan kelompoknya. Di rumah, ayahnya biasa memeriksa kompor dua kali sebelum pergi. Raka baru sadar ia memiliki kebiasaan serupa ketika Damar memperhatikannya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ketinggalan sesuatu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sepertinya tidak.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kalau begitu ayo. Aku belum tahu halaman kumpulnya yang mana.",
+      "tone": "mengajak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka keluar berempat. Lorong penuh orang dengan tas, botol minum, dan wajah yang sama-sama berusaha terlihat siap.\n\nDi tangga, Bima mendekat kepada Raka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau nanti aku salah baris, tarik aku.",
+      "tone": "mohon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau aku juga salah?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kita salah bersama. Lebih mudah dijelaskan.",
+      "tone": "logis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengarahan berlangsung di halaman yang cukup luas, dikelilingi bangunan pendidikan berwarna terang. Seorang pengasuh memperkenalkan diri dan menjelaskan jadwal hari itu: pemeriksaan administrasi, pembagian perlengkapan, lalu kembali ke asrama sebelum makan malam. Belum banyak yang perlu mereka lakukan selain mendengarkan dan memastikan tidak kehilangan dokumen.\n\nRaka lega mendengar bagian terakhir. Ia masih bisa melakukan itu.\n\nSetelah pengarahan, barisan bergerak menuju ruang administrasi. Di tengah antrean, Bima menepuk-nepuk saku celananya."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Mapku.”\n\nDamar menoleh. “Kenapa?”\n\n“Mapku di kamar.”\n\n“Kamu yakin?” tanya Arga.\n\nBima memeriksa saku satunya, lalu melihat kedua tangannya yang kosong. “Makin yakin.”\n\nSeorang petugas mengizinkannya kembali mengambil map dan menyuruhnya segera menyusul. Bima berlari kecil ke arah asrama, meninggalkan ketiganya dalam antrean."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku sudah bilang dari tadi.",
+      "tone": "gumam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bilang apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Belum sempat. Dia keburu turun.",
+      "tone": "menjelaskan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menunduk, menyembunyikan senyum. Raka memperhatikannya sebentar. Wajah Arga yang sejak tadi tampak serius berubah jauh lebih mudah dibaca ketika ia tertawa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak apa-apa.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bima memang aneh.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Baru lima menit kenal, sudah menyimpulkan?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sekarang lebih dari lima menit.",
+      "tone": "logis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tersenyum. Antrean maju, dan mereka kembali diam.\n\nBeberapa saat kemudian Bima datang dengan napas tersengal dan map terjepit di bawah lengan. Ia masuk ke belakang Damar setelah meminta izin kepada orang di sekitarnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ketemu.",
+      "tone": "lega"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Syukurlah.",
+      "tone": "relief"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku taruh di tempat aman.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Di mana?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Di bawah bantal.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tak seorang pun menjawab.\n\nBima menatap mereka satu per satu. “Baik. Mulai besok aku tidak menerima kritik tanpa saran.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore hari hujan turun ketika mereka kembali ke kamar. Tidak deras, tetapi cukup untuk membuat halaman belakang berbau tanah basah.\n\nDamar duduk di ranjang sambil menulis sesuatu di buku kecil. Bima sedang berusaha menyusun pakaian ke dalam lemari dengan hasil yang membuat pintunya sulit ditutup.\n\nRaka menemukan ponselnya di dasar tas dan melihat ada dua pesan dari ibu. Yang pertama menanyakan apakah ia sudah sampai. Yang kedua, dikirim hampir satu jam kemudian, hanya berisi tanda tanya.\n\nIa menelepon."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah sampai dari tadi, Bu.",
+      "tone": "mengabarkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Dari tadi itu jam berapa?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Pagi.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Sekarang sore.",
+      "tone": "fakta"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Iya. Maaf. Tadi ada pengarahan.",
+      "tone": "meminta maaf"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ibunya menghela napas. Dari belakang terdengar suara televisi dan seseorang menggeser kursi. Suara rumah, pikir Raka, ternyata bisa terdengar sangat jauh hanya dalam beberapa jam."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Sudah makan?",
+      "tone": "khawatir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah.",
+      "tone": "yakin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Rotinya?",
+      "tone": "khawatir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Masih ada. Tapi tadi sudah dibagi.",
+      "tone": "menghibur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Bagus. Jangan dimakan sendiri.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Memangnya Ibu kirim sebanyak itu buat aku sendiri?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Siapa tahu kamu belum dapat teman.",
+      "tone": "jelas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka melirik Bima, yang kini menekan pintu lemari dengan bahunya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah dapat, kayaknya.",
+      "tone": "yakin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah menelepon, Raka berdiri sebentar di dekat jendela. Arga ada di sana, sedang mengangkat jemuran handuk kecil dari gantungan dekat kusen agar tidak terkena percikan hujan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jendelanya boleh ditutup?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Boleh.",
+      "tone": "setuju"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka menarik masing-masing satu daun jendela. Keduanya bertemu di tengah dengan bunyi pelan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu dari mana?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Yogyakarta. Kamu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Solo.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dekat.",
+      "tone": "setuju"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Lumayan.",
+      "tone": "netral"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga meletakkan handuk di sandaran kursi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tadi ibumu yang telepon?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku yang telepon. Terlambat lapor sampai.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku juga belum.",
+      "tone": "pengakuan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Masih sempat.",
+      "tone": "menghibur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengangguk, tetapi tidak langsung mengambil ponselnya. Ia memandang hujan di balik kaca."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ayahku yang mengantar sampai gerbang. Tadi dia bilang tidak usah menelepon kalau belum ada yang perlu disampaikan.",
+      "tone": "berbagi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau kamu ingin telepon?",
+      "tone": "memberi ruang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ya, bisa saja.",
+      "tone": "netral"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Berarti ada yang perlu disampaikan.",
+      "tone": "logis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga diam sebentar, lalu tertawa kecil. “Masuk akal juga.”\n\nDari sisi lain kamar terdengar bunyi keras. Pintu lemari Bima memantul terbuka, dan bantal ikan jatuh ke lantai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku menyerah.",
+      "tone": "kalah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Geser. Aku bantu.",
+      "tone": "mengajak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mengambil bantal itu sebelum terinjak. “Yang ini mau ditaruh di mana?”\n\nBima menunjuk ranjangnya. “Di tempat terhormat.”\n\nRaka meletakkannya di atas bantal biasa. Ketika ia kembali menoleh, Arga sudah duduk di tepi ranjang dekat jendela, ponsel di tangan. Ia mengangkat telunjuk sebentar, meminta mereka sedikit mengecilkan suara."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Halo, Yah.",
+      "tone": "salam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima berhenti mengeluh. Damar menahan pintu lemari tanpa membantingnya. Raka duduk di ranjangnya sendiri dan membantu melipat satu kaus yang tadi terjatuh.\n\nDi luar, hujan masih turun. Di dalam kamar, empat orang yang pagi tadi belum saling mengenal mulai belajar berbagi ruang."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Tiba di asrama, siap mengikuti pengarahan",
+        "emotional": "Cukup tenang, sedikit gugup, mulai merasa nyaman",
+        "knowledge": [
+          "Baru tiba di Ardamerta",
+          "Bertemu Bima, Arga, Damar"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sudah mengatur koper, mencoba mengisi lemari",
+        "emotional": "Ramah, bercanda, sedikit klaim ruang",
+        "knowledge": [
+          "Perjalanan sekitar dua jam",
+          "Bantal ikan dibawa atas saran ibunya"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sudah menata pakaian, mengeringkan handuk",
+        "emotional": "Tenang, kalem, mulai terbuka",
+        "knowledge": [
+          "Dari Solo",
+          "Ayah mengantar sampai gerbang"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Membawa tas besar dan map, mulai menulis di buku",
+        "emotional": "Gugup, mencoba tenang, mulai nyaman",
+        "knowledge": [
+          "21 tahun",
+          "Dari Semarang",
+          "Belum sarapan"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Kamar 7 berisi empat orang: Raka (20), Bima, Arga, Damar (21)",
+      "Raka dan Arga berasal dari kota dekat Yogyakarta-Solo",
+      "Bima membawa bantal leher berbentuk ikan dari ibunya",
+      "Bima sempat meninggalkan map di kamar dan kembali mengambilnya",
+      "Damar sedang menulis di buku kecil",
+      "Kontak telepon dengan keluarga dimulai sore hari"
+    ],
+    "unresolved_threads": [
+      "Hubungan antar empat karakter akan berkembang lambat",
+      "Bagaimana Bima akan mengatur dokumennya setelah kejadian map tertinggal?",
+      "Roti dari ibu Raka sebagai simbol kerinduan rumah"
+    ],
+    "changes": [
+      "Keadaan kamar berubah kosong menjadi terisi empat orang",
+      "Damar membantu Bima merapikan lemari; bantal ikan diletakkan di ranjang"
+    ]
+  },
+  "end_note": null,
+  "word_count": 1300,
+  "created_at": "2026-12-14T20:00:00+07:00",
+  "updated_at": "2026-12-14T20:00:00+07:00"
+}

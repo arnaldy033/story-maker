@@ -1,0 +1,283 @@
+{
+  "id": "prologue",
+  "number": 0,
+  "title": "Sebelum Berangkat",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": null,
+    "day_label": "Malam sebelum hari pertama pendidikan",
+    "time_start": null,
+    "time_end": null,
+    "location": "Rumah Raka, Yogyakarta",
+    "elapsed_since_previous": null
+  },
+  "pov": "Raka",
+  "summary": "Pada malam sebelum berangkat ke Ardamerta, Raka menyiapkan barang bersama kedua orang tuanya dan menghadapi kegugupannya dengan cara yang sederhana.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Raka sudah menutup tasnya ketika ibunya masuk membawa kardus."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ini jangan lupa.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia melihat kardus itu, lalu tas di lantai. “Tidak muat, Bu.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Memang bukan buat dimasukkan tas.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ibunya meletakkan kardus di meja belajar. Tutupnya belum direkatkan; dari celahnya terlihat beberapa bungkus plastik berisi roti."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Banyak sekali.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ada yang isi cokelat, ada yang keju. Jangan terbalik kalau mencarinya.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Aku pergi pendidikan, bukan buka warung.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Bagus. Berarti tidak usah Ibu siapkan kembalian.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka membuka salah satu lipatan plastik. Ibunya langsung menepuk tangannya."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Itu untuk besok.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Katanya jangan terbalik kalau mencari. Aku sedang belajar.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Belajarnya besok.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia membiarkan plastik itu tetap tertutup. Ibunya merapikan kembali bungkus-bungkus di dalam kardus, meskipun semuanya sudah tersusun rapi sejak dibawa masuk."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di luar kamar, televisi menyala cukup pelan. Ayahnya sedang duduk di ruang tengah, mungkin masih menonton berita. Sesekali terdengar bunyi kursi bergeser di lantai. Bunyi-bunyi yang biasanya tidak diperhatikan Raka malam itu seperti sengaja datang satu per satu."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Dokumennya?” tanya ibu."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Di map.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Mapnya?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Di tas.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sudah diperiksa?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sudah.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ibunya mengangguk. Raka menunggu pertanyaan berikutnya, tetapi perempuan itu justru menutup kardus dan mencari ujung selotip."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Mau kuperiksa lagi?” tanya Raka."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Kalau kamu mau.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka membuka tasnya kembali. Map itu ada di bagian yang sama seperti lima menit lalu, ketika ia terakhir kali memastikannya. Ia mengangkatnya sedikit agar ibunya bisa melihat."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Nah,” kata ibu. “Sekarang Ibu juga tahu.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah ibunya keluar, Raka duduk di tepi tempat tidur. Kamar itu tidak banyak berubah sejak pagi: kaus yang belum dilipat masih di sandaran kursi, kalender di dinding sedikit miring, dan kipas mengeluarkan bunyi kecil setiap kali berputar ke kiri."
+    },
+    {
+      "type": "paragraph",
+      "text": "Besok ia akan berada di tempat baru, bersama orang-orang yang belum dikenalnya. Ia sudah membayangkan keberangkatan itu cukup lama, tetapi bayangannya jarang sampai pada hal-hal kecil: di mana ia akan menaruh handuk, siapa yang tidur di sebelahnya, atau apakah ia akan ingat mengabari rumah setelah tiba."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia mengambil ponsel dan memasang pengingat untuk menelepon ibu. Kemudian ia menatap layar sebentar sebelum menyimpan ponsel di saku tas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ayahnya muncul di ambang pintu."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Belum tidur?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sebentar lagi.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ayahnya masuk, mengambil kaus di kursi, lalu menyerahkannya kepada Raka. “Ini ikut?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Tidak. Itu belum dicuci.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Pantas dari tadi ditinggal di situ.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menaruhnya di keranjang. Ayahnya duduk di kursi yang baru dikosongkan, menghadap tas yang terbuka."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Masih ada yang kurang?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sepertinya tidak.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Kalau besok ternyata ada?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ya, cari cara.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ayahnya mengangguk, seolah jawaban itu cukup. Lalu ia menunjuk kardus di meja. “Itu semua roti?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Katanya ada cokelat dan keju.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ayah tadi cuma dapat satu.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Aku belum dapat sama sekali.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Berarti kamu kurang cepat.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tertawa. Ayahnya ikut tersenyum, lalu memandang map yang masih berada di atas tas."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Gugup?” tanyanya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka ingin menjawab tidak, tetapi ayahnya sudah telanjur melihat tas yang ia buka untuk kesekian kalinya."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sedikit.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Wajar.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tidak ada nasihat panjang setelahnya. Ayahnya hanya berdiri dan membantu memasukkan map itu lagi, kali ini ke saku yang lebih mudah dijangkau."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Biar tidak perlu bongkar semuanya kalau diminta,” katanya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menarik ritsleting sampai tertutup. Ia menepuk saku tempat map tadi disimpan, sekali saja."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dari dapur, ibunya memanggil mereka untuk memastikan pintu belakang sudah dikunci. Ayahnya menjawab sudah, lalu tetap berjalan ke sana untuk memeriksanya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mematikan lampu kamar beberapa saat kemudian. Dalam gelap, kardus roti itu tampak seperti bayangan kecil di atas meja. Ia memikirkan orang-orang yang mungkin akan ditemuinya besok, lalu memikirkan lagi apakah pengingat di ponselnya sudah menyala."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia hampir bangun untuk memeriksa, tetapi dari luar terdengar langkah ayahnya kembali melewati kamar."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sudah dikunci?” tanya ibu."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sudah. Dua kali diperiksa.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tersenyum sendiri. Besok, pikirnya, satu kali pemeriksaan terakhir tidak akan merugikan siapa pun."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Tas dan dokumen sudah disiapkan untuk keberangkatan.",
+        "emotional": "Gugup menghadapi lingkungan baru, tetapi mendapat dukungan keluarga.",
+        "knowledge": [
+          "Akan mengikuti pendidikan di Ardamerta.",
+          "Ibunya menyiapkan roti untuk dibawa."
+        ]
+      }
+    ],
+    "new_facts": [
+      "Pada malam sebelum keberangkatan, Raka menyiapkan barang bersama kedua orang tuanya.",
+      "Raka memasang pengingat untuk menelepon ibunya setelah tiba."
+    ],
+    "unresolved_threads": [
+      "Raka belum mengenal orang-orang yang akan ditemuinya di tempat pendidikan."
+    ],
+    "changes": [
+      "Raka siap berangkat dari rumah."
+    ]
+  },
+  "end_note": null,
+  "word_count": 591,
+  "created_at": null,
+  "updated_at": null
+}

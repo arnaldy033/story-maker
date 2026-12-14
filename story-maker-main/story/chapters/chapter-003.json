@@ -1,0 +1,358 @@
+{
+  "id": "chapter-003",
+  "number": 3,
+  "title": "Gerakan dan Kebiasaan",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-14",
+    "day_label": "Kamis",
+    "time_start": "05:00",
+    "time_end": "16:30",
+    "location": "Lapangan Utama dan Ruang Kelas Ardamerta",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Hari keempat di asrama diisi latihan dan percakapan ringan. Raka dan teman sekamar berusaha menyesuaikan diri dengan jadwal dan kelelahan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pukul 05.00, peluit pagi menghentak kamar. Raka terbangun dengan rasa berat di otot-ototnya—tubuh mulai mengingat apa yang dilakukan kemarin."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bangun, Yogya. Hari ini bukan hari libur.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku sudah mandi. Kran air yang dekat kamar mandi tidak berhenti mengalir.",
+      "tone": "keluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka duduk, mengucek mata. Arga sudah tidak ada di sisi jendela. Ia mengintip keluar, melihat sosok itu berdiri di halaman belakang, menghadap timur, menunggu sinar pertama matahari."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di lapangan utama, seratus taruna sudah berbaris dalam formasi sempurna. Raka mencari tempatnya, terlambat lima langkah dari barisan yang sudah rapat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Perwira Pengawas",
+      "text": "Taruna Raka. Berapa detik keterlambatanmu hari ini?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lima detik, Komandan.",
+      "tone": "lantang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Perwira Pengawas",
+      "text": "Lari keliling lapangan dua putaran. Mulai.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka berlari, napasnya tersengal. Ia tidak marah. Lima detik memang cukup bagi tubuh yang belum sepenuhnya terbiasa dengan ritme ini. Tapi saat ia kembali ke barisan, Arga di depannya menoleh sepintas. Bukan senyum, bukan tatapan iba—hanya sekadar pengakuan bahwa ia tahu apa yang terjadi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Latihan baris-berbaris berlangsung di bawah sinar matahari yang mulai kuat. Kaki Raka terasa kaku, tapi ia memaksakan diri mengikuti irama perintah yang terdengar dari mulut pengawas."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Kanan kiri rapat! Satu langkah maju! Diam di tempat!",
+      "tone": "teriak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima di sebelah Raka terlihat kesulitan mengingat urutan gerakan. Ketika perintah maju datang, ia malah mengangkat kaki kiri dulu, bukan kanan seperti yang diinstruksikan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Taruna Bima. Kaki kiri atau kanan?",
+      "tone": "tanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Keduanya, Sersan.",
+      "tone": "malu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kekhawatiran Raka terbayarkan. Bima bukan tipe orang yang bisa dengan mudah mengikuti gerakan berulang. Tapi ketika sersan menyuruh semua orang duduk di tanah, Bima tersenyum kecil—seperti merasa ada sesuatu yang bisa ia lakukan dengan lebih baik."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hari itu juga ada latihan formasi berpasangan. Raka terpasang bersama Arga."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Pasangan kiri-kanan, saling mengawasi jarak. Jangan sampai terlalu dekat atau terlalu jauh.",
+      "tone": "instruksi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka dan Arga berdiri berdampingan. Saat perintah rapat datang, Raka mengambil posisi di sebelah kiri Arga. Ia bisa mengendus aroma sabun mandi yang netral, campuran jeruk nipis dan sedikit tembakau."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Sersan Latihan",
+      "text": "Taruna Arga. Jarakmu terlalu jauh. Rapatkan.",
+      "tone": "tegur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menyesuaikan posisinya. Raka ikut memperhatikan jarak mereka dan mencoba mengikuti perintah berikutnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maaf.",
+      "tone": "netral"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku juga.",
+      "tone": "malu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sersan melanjutkan latihan setelah posisi mereka diperbaiki."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jam istirahat siang tiba. Raka duduk di bangku kayu yang sama dengan hari kemarin, menatap para taruna yang bergegas menuju mess."
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar mendekat, membawa bungkus makanan. Ia duduk di sisi Raka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bima minta tolong bantu rapatkan lemari.",
+      "tone": "jelas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lagi?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Lagi. Katanya pintu baru mulai menutup sempurna setelah dipukul tiga kali.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Pintu lemari itu belum rusak?",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Belum. Tapi jangan dipukul lagi, kataku.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tertawa. Damar memang bisa membaca dirinya lebih cepat daripada yang ia kira."
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga muncul dari arah mess, membawa dua gelas air. Ia berhenti ketika melihat mereka berdua."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu terlihat lebih segar hari ini.",
+      "tone": "perhatian"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tubuh sudah mulai mengingat gerakan. Otak belum.",
+      "tone": "jujur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar berpamitan untuk mengembalikan bungkus makanannya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kenapa kamu memilih jalan ini?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku belum tahu pasti. Tapi aku ingin tahu dunia di luar Yogyakarta. Dan aku ingin membuktikan sesuatu.",
+      "tone": "reflektif"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku ingin tahu apakah aku bisa menahan diri dari kebiasaan memeriksa segalanya dua kali.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalau tidak bisa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau tidak bisa, aku akan belajar memercayai orang lain.",
+      "tone": "jujur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga diam sebentar. Ia menyerahkan satu gelas air kepada Raka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu mengatakan itu seperti orang yang sudah pernah mencoba memercayai.",
+      "tone": "pengamatan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku mengatakan itu seperti orang yang ingin mencoba.",
+      "tone": "jujur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di bawah terik siang, Arga menatap lapangan tempat latihan pagi berlangsung. Raka menunggu pertanyaan berikutnya, tapi Arga tidak mengucapkannya. Ia hanya mengangkat gelas airnya, menyesap, lalu memandang Raka dengan ekspresi yang tidak bisa dibaca."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore harinya, Raka duduk di ranjangnya, merapikan seragam yang masih berat oleh keringat. Arga masuk dari lorong, membawa sebuah map kecil."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu bisa bantu cek ini?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Apa itu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Denah fasilitas pendidikan yang tadi dibagikan.",
+      "tone": "jelas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka membuka map itu. Garis-garis jalan, nama-nama gedung, simbol-simbol yang ia belum paham sepenuhnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku ingin tahu letak ruang belajar.",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku juga belum hafal. Tapi kalau kamu beri aku waktu, aku bisa bantu mencari.",
+      "tone": "tawar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengangguk dan meletakkan lembaran itu di kursi agar mereka sama-sama bisa melihatnya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka bergantian menunjuk nama-nama pada lembaran itu, tetapi tidak menemukan jawaban yang pasti."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di luar kamar, suara tertawa Bima dan Damar terdengar dari arah mess. Raka tersenyum kecil. Arga melihatnya, lalu ikut tersenyum—lalu ikut tersenyum."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Mulai terbiasa dengan rutinitas latihan, badan masih lelah tapi semangat tinggi",
+        "emotional": "Lebih terbuka, mulai merasa nyaman berbagi pikiran dengan Arga",
+        "knowledge": [
+          "Memeriksa denah fasilitas bersama Arga"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Keringat banyak, kaki pegal",
+        "emotional": "Mulai menerima kekurangan diri, bercanda untuk menutupi rasa malu",
+        "knowledge": [
+          "Menyadari tidak cocok dengan latihan baris-berbaris",
+          "Memercayai Raka dan Damar"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Mengikuti latihan dengan disiplin penuh",
+        "emotional": "Mulai terbuka, menikmati kehadiran teman",
+        "knowledge": [
+          "Mendengar Raka berbicara tentang kebiasaan memeriksa ulang"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Laparan, tapi tetap tenang",
+        "emotional": "Lebih nyaman, mulai menjadi penghubung antar teman",
+        "knowledge": [
+          "Menyadari Bima sedang berubah",
+          "Mengetahui hubungan Raka dan Arga berkembang"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Raka dan Arga mengikuti latihan bersama",
+      "Mereka memeriksa denah fasilitas pendidikan"
+    ],
+    "unresolved_threads": [
+      "Apa yang ingin dibuktikan Raka pada dirinya sendiri?",
+      "Bagaimana hubungan Raka dan Arga akan berkembang di latihan berikutnya?",
+      "Apakah Bima akan menemukan kekuatannya di bidang lain?"
+    ],
+    "changes": [
+      "Raka dan Arga berbincang saat istirahat"
+    ]
+  },
+  "end_note": null,
+  "word_count": 665,
+  "created_at": "2026-12-14T23:00:00+07:00",
+  "updated_at": "2026-12-14T23:30:00+07:00"
+}

@@ -1,0 +1,306 @@
+{
+  "id": "chapter-005",
+  "number": 5,
+  "title": "Surat yang Belum Selesai",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-16",
+    "day_label": "Sabtu",
+    "time_start": "06:00",
+    "time_end": "20:00",
+    "location": "Asrama Ardamerta dan Ruang Belajar",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Waktu belajar mandiri memberi Raka kesempatan menulis kabar untuk rumah. Arga menghadapi surat dari ayahnya, sementara Damar menyadari bahwa kerinduan tidak selalu mudah diungkapkan. Empat penghuni kamar belajar memberi ruang tanpa harus mengetahui segalanya.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Sabtu pagi, Raka menemukan selembar kertas kosong di antara buku catatannya. Ia tidak ingat kapan memasukkannya ke sana. Di bagian atas, ia menulis: Bu, aku baik-baik saja."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah itu ia berhenti. Kalimat tersebut terasa terlalu pendek untuk menjelaskan hari-hari yang baru saja lewat, tetapi terlalu besar untuk dibatalkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Menulis surat?",
+      "tone": "penasaran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Mencoba.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau untuk ibumu, jangan bilang rotinya habis. Nanti aku disalahkan.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku justru akan bilang kamu menyelamatkannya dari kedaluwarsa.",
+      "tone": "membalas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima mengangguk puas, lalu kembali menata map berlabelnya. Ia kini menyimpannya di rak lemari, bukan di bawah bantal. Raka melihat perubahan itu dan memilih tidak berkomentar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di ruang belajar, mereka diminta membaca bahan untuk diskusi kelompok. Damar mencatat rapi, sementara Bima membuat tanda tanya besar di pinggir halaman. Arga membaca tanpa banyak bergerak."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Bagian ini maksudnya pembagian tanggung jawab, bukan pembagian pekerjaan saja.",
+      "tone": "menjelaskan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Bedanya?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kalau hasilnya salah, kita tidak bisa bilang itu urusan orang lain.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Termasuk kalau orang yang mengawasi kemarin tidak menyentuh kain pel?",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku memegang daftar. Itu tanggung jawab besar.",
+      "tone": "membela diri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Daftarnya selamat. Itu tidak bisa dibantah.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Damar menutup mulut untuk menyembunyikan senyum. Bima memandang mereka bertiga seolah sedang menghitung jumlah pengkhianat."
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah makan siang, Raka kembali ke kamar untuk mengambil buku. Arga duduk di ranjang dekat jendela, memegang sebuah amplop yang sudah terbuka. Ia melipat kertas di dalamnya ketika Raka masuk."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maaf. Aku hanya ambil buku.",
+      "tone": "hati-hati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak apa-apa. Dari ayahku.",
+      "tone": "singkat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menemukan bukunya di bawah selimut. Ia tidak langsung keluar, tetapi juga tidak bertanya isi surat itu. Arga menggeser amplop ke atas lemari."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia menulis lebih panjang daripada biasanya.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bagus?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku belum tahu. Sebagian isinya nasihat yang sudah pernah kudengar.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ibuku juga begitu. Bedanya, nasihatnya biasanya tentang makan.",
+      "tone": "ringan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Nasihat yang sulit dibantah.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka duduk di kursi kayu. Dari jendela, halaman tampak lebih terang setelah hujan kemarin. Ada pakaian yang dijemur, bergerak pelan tertiup angin."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu menulis untuk ibumu?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Baru satu kalimat. Aku tidak tahu harus mulai dari mana.",
+      "tone": "mengaku"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Mulai dari yang benar-benar terjadi.",
+      "tone": "menyarankan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Misalnya aku terlambat dan disuruh lari?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalau itu membuat ibumu khawatir, mungkin pilih kejadian lain.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka tertawa. Ia memikirkan kardus roti, lemari Bima, dan hujan di selasar. Hal-hal kecil yang semula terasa tidak penting ternyata cukup banyak untuk diceritakan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu akan membalas?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Nanti. Aku ingin membaca sekali lagi dulu.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jangan terlalu sering. Nanti jadi kebiasaan.",
+      "tone": "menggoda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menatapnya, lalu menggeleng. “Kamu tidak akan membiarkan itu lewat, ya?”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malamnya, Damar duduk dengan jurnal di pangkuan. Bima sedang menulis pesan singkat di ponsel, menghapusnya, lalu mengetik lagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kenapa dihapus terus?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibuku bertanya apakah aku betah. Kalau kujawab iya, dia sedih. Kalau kujawab tidak, dia datang menjemput.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jawab saja kamu masih menyesuaikan diri.",
+      "tone": "menyarankan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu cocok jadi staf administrasi.",
+      "tone": "mengagumi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku sudah bilang dari kemarin.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka menambahkan beberapa kalimat di bawah pembuka suratnya. Ia menulis tentang teman-teman sekamar dan roti yang dibagi. Ia belum menulis tentang rasa lelah yang datang setiap pagi; bukan karena ingin berbohong, melainkan karena malam itu ia ingin memberi ibunya sesuatu yang lebih ringan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di seberang kamar, Arga membuka kembali amplopnya. Raka menunduk pada kertas sendiri. Mereka tidak perlu menyelesaikan surat masing-masing malam itu."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Masih merasakan kelelahan pendidikan",
+        "emotional": "Mulai mampu merangkum pengalaman tanpa menuntut dirinya menjelaskan semuanya",
+        "knowledge": [
+          "Arga menerima surat dari ayahnya"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Mengikuti kegiatan belajar",
+        "emotional": "Memikirkan surat ayahnya dan belum siap membalas",
+        "knowledge": [
+          "Raka sedang menulis untuk ibunya"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Dalam kondisi baik",
+        "emotional": "Rindu rumah tetapi berusaha menjawab ibunya dengan jujur",
+        "knowledge": [
+          "Mendapat saran Damar untuk menjelaskan bahwa ia masih menyesuaikan diri"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Tidak ada keluhan baru",
+        "emotional": "Tetap tertarik pada pekerjaan administrasi",
+        "knowledge": [
+          "Bima kesulitan menjawab pertanyaan ibunya"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Arga menerima surat dari ayahnya",
+      "Raka mulai menulis kabar untuk ibunya",
+      "Bima menyimpan map di rak lemari"
+    ],
+    "unresolved_threads": [
+      "Kapan Arga akan membalas surat ayahnya?",
+      "Apakah Raka akan menyelesaikan surat untuk ibunya?",
+      "Bagaimana Bima menyesuaikan diri jauh dari rumah?"
+    ],
+    "changes": [
+      "Raka dan Arga belajar memberi ruang dalam percakapan pribadi",
+      "Bima mulai memakai cara penyimpanan dokumen yang lebih jelas"
+    ]
+  },
+  "end_note": null,
+  "word_count": 496,
+  "created_at": "2026-12-15T00:00:00+07:00",
+  "updated_at": "2026-12-15T00:00:00+07:00"
+}

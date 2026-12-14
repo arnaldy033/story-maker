@@ -1,0 +1,263 @@
+{
+  "id": "chapter-004",
+  "number": 4,
+  "title": "Hujan di Lapangan",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "draft",
+  "timeline": {
+    "story_date": "2027-01-15",
+    "day_label": "Jumat",
+    "time_start": "05:15",
+    "time_end": "18:00",
+    "location": "Lapangan Utama dan Asrama Ardamerta",
+    "elapsed_since_previous": "Semalam"
+  },
+  "pov": "Raka",
+  "summary": "Hujan mengubah jadwal latihan dan membuat empat penghuni Kamar 7 harus berbagi tugas sederhana di asrama. Raka mulai melihat sisi Arga yang lebih mudah bercanda, sementara Bima menemukan bahwa ketelitian dokumen adalah kemampuan yang bisa ia andalkan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Hujan sudah turun sejak sebelum peluit pagi. Atap asrama menahannya dengan bunyi rapat yang membuat suara langkah di lorong terdengar samar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau lapangan banjir, apakah kita latihan berenang?",
+      "tone": "bercanda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu baru bangun dan sudah mencari masalah.",
+      "tone": "menegur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka mengancingkan seragamnya sambil memeriksa tali sepatu. Ia hampir memeriksa ulang simpul yang sama ketika Arga lewat dan menepuk ringan sisi lemari."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sudah benar. Jangan dibuka lagi.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu mulai hafal kebiasaanku.",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamar ini kecil.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengarahan pagi memindahkan latihan ke aula. Mereka diminta mempelajari tata ruang, jadwal, dan pembagian kelompok. Tidak ada gerakan yang membuat kaki Damar semakin pegal, tetapi duduk lama ternyata juga bukan istirahat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku baru tahu dokumen bisa lebih melelahkan daripada lari.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Karena kamu membaca halaman yang sama tiga kali.",
+      "tone": "ringkas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku sedang memastikan.",
+      "tone": "membela diri"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat jeda, seorang pengasuh meminta tiap kamar menyusun daftar perlengkapan yang masih kurang. Bima langsung menarik kertas itu ke arahnya. Ia mencocokkan nama, jumlah, dan tanda tangan dengan teliti, jauh lebih cepat daripada ketika harus mengingat gerakan kaki."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tidak salah menulis?",
+      "tone": "menggoda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku hanya salah menyimpan map. Bukan berarti aku tidak bisa membaca.",
+      "tone": "tersinggung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu kemajuan yang penting.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima menunjukkan satu nama yang belum mendapat perlengkapan. Ia meminta Damar mengantar catatan itu ke meja pengasuh, sementara Raka dan Arga menunggu di bawah selasar. Hujan menutup halaman dengan kabut tipis."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu suka hujan?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Di rumah, iya. Di sini, hujan membuat semua jadwal berubah.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Berarti kamu suka hujan yang punya aturan.",
+      "tone": "menggoda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak serumit itu.",
+      "tone": "membantah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu memeriksa tali sepatu dua kali.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka hendak membalas, tetapi tawa Arga lebih dulu keluar. Tidak keras, hanya cukup untuk membuat wajahnya berubah. Raka ikut tertawa, terutama karena Arga tampak sadar telah mengatakan sesuatu yang biasanya tidak akan ia katakan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore hari, hujan mereda. Mereka mendapat tugas membersihkan selasar dan mengeringkan beberapa bangku yang dipindahkan dari aula. Bima membawa daftar pembagian kerja dengan ekspresi puas."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Raka, kamu bagian bangku. Arga, jendela. Damar, lantai. Aku mengawasi.",
+      "tone": "memerintah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu bagian apa?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Administrasi.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu namanya berdiri sambil memegang kertas.",
+      "tone": "menyindir"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Setiap orang punya medan masing-masing.",
+      "tone": "serius tapi lucu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka bekerja sampai selasar tidak lagi licin. Arga berdiri di atas bangku untuk mengelap bagian atas jendela. Ketika kainnya jatuh, Raka menangkapnya sebelum menyentuh lantai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Terima kasih.",
+      "tone": "tulus"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kali ini aku tidak perlu memeriksa dua kali.",
+      "tone": "bercanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam belum benar-benar turun ketika mereka kembali ke kamar. Damar menulis di buku kecilnya. Bima menyelipkan daftar perlengkapan ke dalam map dokumennya yang ia beri label besar-besar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Itu map yang sama?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Map yang sama. Sekarang kuberi label supaya tidak sembunyi lagi.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Raka duduk di ranjangnya. Untuk pertama kali sejak tiba, ia tidak merasa perlu menghitung hari sampai pulang. Ia hanya mendengarkan empat suara kecil di kamar itu: kertas dibalik, pena bergerak, lemari ditutup, dan hujan yang tersisa di talang."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Masih lelah, tetapi mulai mampu mengikuti rutinitas tanpa banyak tertinggal",
+        "emotional": "Lebih santai bersama Arga dan teman sekamar",
+        "knowledge": [
+          "Arga mulai memperhatikan kebiasaan Raka"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Mengikuti kegiatan aula dan tugas kebersihan",
+        "emotional": "Lebih mudah bercanda dalam suasana informal",
+        "knowledge": [
+          "Raka dapat menerima godaan ringan tanpa tersinggung"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Tidak mengikuti latihan lapangan berat",
+        "emotional": "Bangga menemukan kemampuan administrasi",
+        "knowledge": [
+          "Perlu menyimpan dokumen dengan sistem yang lebih baik"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Kaki masih pegal tetapi membaik",
+        "emotional": "Nyaman menjadi bagian dari kelompok",
+        "knowledge": [
+          "Bima dapat diandalkan untuk mencatat perlengkapan"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Hujan dapat mengubah jadwal pendidikan",
+      "Bima teliti dalam mencocokkan dokumen dan daftar perlengkapan",
+      "Arga mulai menggoda Raka secara ringan"
+    ],
+    "unresolved_threads": [
+      "Bagaimana kelompok menghadapi latihan lapangan berikutnya?",
+      "Apakah sistem penyimpanan baru Bima akan bertahan?"
+    ],
+    "changes": [
+      "Bima mendapat kepercayaan kecil dalam urusan administrasi",
+      "Raka dan Arga berbagi humor yang lebih personal"
+    ]
+  },
+  "end_note": null,
+  "word_count": 436,
+  "created_at": "2026-12-14T23:45:00+07:00",
+  "updated_at": "2026-12-14T23:45:00+07:00"
+}

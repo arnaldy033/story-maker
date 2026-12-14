@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Ruang Baca</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke isi</a>
+  <div class="progress-track" aria-hidden="true"><div id="reading-progress" class="progress-fill"></div></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Ruang Baca, kembali ke daftar bab"><span class="brand-mark" aria-hidden="true">✳</span><span>RUANG <strong>BACA</strong></span></a>
+      <div class="controls" aria-label="Pengaturan membaca">
+        <div class="font-controls" role="group" aria-label="Ukuran huruf">
+          <button id="font-decrease" type="button" aria-label="Perkecil ukuran huruf">A−</button>
+          <button id="font-increase" type="button" aria-label="Perbesar ukuran huruf">A+</button>
+        </div>
+        <button id="theme-toggle" class="theme-button" type="button" aria-label="Ganti tema terang atau gelap" aria-pressed="false"><span aria-hidden="true">◐</span><span class="theme-label"> Tema</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <div id="error-message" class="notice error" role="alert" hidden></div>
+    <section id="chapter-list-view" class="list-view" aria-labelledby="story-title">
+      <div class="hero">
+        <p class="eyebrow"><span class="eyebrow-line"></span> SEBUAH CERITA BERSAMBUNG</p>
+        <h1 id="story-title">Ruang untuk cerita.</h1>
+        <p class="hero-description">Ambil jeda sejenak. Pilih bab dan lanjutkan perjalananmu.</p>
+        <div class="hero-ornament" aria-hidden="true">✳</div>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">MULAI MEMBACA</p><h2>Daftar bab</h2></div><span class="heading-rule" aria-hidden="true"></span></div>
+      <p id="list-status" class="status-message" role="status">Memuat daftar bab…</p>
+      <ol id="chapter-list" class="chapter-list"></ol>
+    </section>
+    <article id="reading-view" class="reading-view" aria-labelledby="chapter-title" hidden>
+      <button id="back-to-list" class="back-button" type="button"><span aria-hidden="true">←</span> Daftar bab</button>
+      <header class="chapter-header">
+        <p id="chapter-number" class="eyebrow"></p>
+        <h1 id="chapter-title"></h1>
+        <p id="chapter-subtitle" class="chapter-subtitle" hidden></p>
+        <span class="chapter-divider" aria-hidden="true">✳</span>
+      </header>
+      <div id="chapter-content" class="chapter-content"></div>
+      <p id="chapter-end-note" class="end-note" hidden></p>
+      <nav class="chapter-navigation" aria-label="Navigasi bab">
+        <button id="previous-chapter" class="nav-button" type="button"><span aria-hidden="true">←</span> Bab sebelumnya</button>
+        <button id="next-chapter" class="nav-button nav-next" type="button">Bab berikutnya <span aria-hidden="true">→</span></button>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer"><span>RUANG BACA</span><span>Dibaca pelan-pelan, dinikmati sepenuhnya.</span></footer>
+  <noscript><div class="noscript-notice" role="alert">Aktifkan JavaScript untuk memuat daftar bab dan membaca cerita.</div></noscript>
+</body>
+</html>
