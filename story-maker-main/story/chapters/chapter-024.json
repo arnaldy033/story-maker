@@ -1,0 +1,364 @@
+{
+  "id": "chapter-024",
+  "number": 24,
+  "title": "Hari Setelah Lapangan",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-12",
+    "day_label": "Kamis",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, mess, pos kirim, dan Kamar 7",
+    "elapsed_since_previous": "Pagi setelah Bab 23"
+  },
+  "pov": "Raka",
+  "summary": "Kamis pertama setelah latihan lapangan adalah hari pemulihan: nilai akhir diumumkan, Regu Merah bukan juara tetapi tuduhan dibatalkan dan kejujuran dicatat, Bima berurusan dengan buku pemeriksaannya secara kocak, dan Raka akhirnya mengirimkan surat dua halaman untuk ibunya. Bab tenang yang menutup mini-arc latihan lapangan sambil menanam benih kunjungan ayah Arga.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Bangun Kamis pagi terasa seperti menemukan kembali kasur yang sudah dikenal—empat ranjang, satu meja, jendela yang tidak bisa dibuka setelah separuh sepuluh, dan kamar mandi dengan antrean yang sudah kembali hafal. Bima bangun pertama, bukan karena semangat, melainkan karena perutnya akhirnya sepenuhnya pulih dan menuntut kompensasi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku lapar dengan cara yang serius. Ini bukan lapar biasa—ini lapar yang menuntut ganti rugi tiga hari.",
+      "tone": "dari kasurnya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Mess buka satu jam lagi. Tuntutanmu bisa menunggu sejam tanpa mati.",
+      "tone": "dari seberang kamar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu tidak lapar karena kamu tidak pernah mengosongkan perutmu di balik batu besar.",
+      "tone": "bangun duduk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Betul. Karena aku tidak pernah menyimpan sepuluh perintah di kepala sampai perutku menulis surat protes. Tidur lagi, Bima.",
+      "tone": "menutup selimut"
+    },
+    {
+      "type": "paragraph",
+      "text": "Apel pagi membawa pengumuman yang tidak mereka duga: hasil latihan lapangan akan dibacakan setelah makan siang, bukan saat barisan basah kemarin sore—keputusan yang menurut Bima dibuat khusus agar mereka menikmati makan siang dengan tenang sebelum vonis, dan menurut Damar dibuat karena petugas memang selalu menulis laporan sehari setelah kejadian."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau Regu Kuning juara, aku sudah siap. Mereka rutenya pendek dan kompasnya utuh. Itu kombinasi curang.",
+      "tone": "berbaris"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan curang, itu definisi alat yang berfungsi.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu selalu punya definisi untuk segalanya. Pernahkah definisimu itu salah?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pernah. Definisiku tentang jumlah tidurmu yang cukup—terbukti salah sejak Januari.",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pembacaan hasil berlangsung di aula setelah makan siang. Regu Kuning memang juara rute—Bima mengangguk seperti orang yang menerima ramalan. Regu Merah disebut di urutan ketiga, dengan penjelasan resmi yang dibaca tanpa jeda: rute diselesaikan lengkap, waktu di tengah kelas, catatan kelalaian alat menempel pada regu mereka, dan—kalimat yang membuat Bima berhenti mengunyah—laporan kejadian sendiri dicatat sebagai mitigasi. Tuduhan pembuangan alat tidak terbukti dan dibatalkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tunggu. Kita dapat catatan, tapi juga dapat kalimat mitigasi? Dua-duanya?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu artinya mereka mencatat keduanya: kau salah, dan kau jujur. Dua hal yang jarang berdiri di lembar yang sama.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jadi aku bangga atau malu sekarang?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua-duanya. Duduk tegak—namamu baru saja disebut di aula penuh.",
+      "tone": "menepuk punggung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu urusan buku pemeriksaan menemukan akhirnya sendiri, tanpa sepengetahuan besar. Bima membawanya ke meja dekat jendela untuk mencatat hasil latihan—kebiasaan yang sudah lima bulan—ketika Damar berjalan lewat, mengambil buku itu dari atas meja, dan membacanya selama tiga puluh detik sebelum Bima sempat menutupnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu—itu bukan untuk dibaca orang lain! Itu aturan utamaku!",
+      "tone": "meraih"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aturan utamamu tidak menyebut siapa yang boleh membaca. Aturan kamarmu menyebut buku itu ditutup saat ada tamu. Aku bukan tamu.",
+      "tone": "membaca sambil berdiri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu lebih buruk dari tamu. Tamu datang lalu pergi; kamu tinggal.",
+      "tone": "gagal merebut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Halaman 62. Kau menulis: 'Raka menolak naik truk sampai botol Arga terisi penuh.' Apa maksudnya?",
+      "tone": "menutup buku"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maksudnya... kau membaca halaman 62.",
+      "tone": "tertahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku membaca dua kali. Kebiasaan yang menular, ternyata.",
+      "tone": "mengembalikan buku"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Halaman 62 itu tidak ada yang salah isinya. Biarkan.",
+      "tone": "dari kasur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ada yang salah! Isinya benar, tapi kenyataan ada orang yang membacanya—itulah yang salah!",
+      "tone": "membuka kembali untuk memeriksa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka catat: 'Damar membaca halaman 62 tanpa izin.' Sekarang bukumu lengkap lagi.",
+      "tone": "berbaring"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menjelang sore, Raka duduk di meja dengan dua lembar kertas dan pensil yang diasah ulang. Surat untuk ibunya sudah selesai tertulis sejak hari Minggu—dua halaman penuh, tiga draf, dua dicoret—yang tersisa hanya satu keputusan kecil yang ternyata paling lama: mengirimnya. Pos kirim akademi buka sampai pukul lima, dan kantong surat taruna berangkat setiap Kamis sore."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Sudah jam empat lewat sepuluh. Kalau tidak dikirim hari ini, kantongnya jalan tanpamu.",
+      "tone": "memeriksa jam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu waktunya.",
+      "tone": "melipat kertas kedua"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Yang tidak kau tahu biasanya bukan waktu. Biasanya yang lain.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dua halaman itu banyak untuk orang yang biasanya menerima dua baris. Kalau ibu membacanya dan berhenti di baris pertama karena kaget—",
+      "tone": "berhenti"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka ia akan membacanya dua kali. Itu janjinya sendiri di catatan terakhir: 'ibu baca dua kali.' Kau menulis surat untuk ibu yang sudah membuat janji itu, bukan untuk ibu yang asing.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kapan kamu jadi ahli surat ibuku?",
+      "tone": "mengambil kertas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Sejak kau menulis tiga draf dan tidak mengirim yang keempat. Pergi. Lima belas menit.",
+      "tone": "menunjuk pintu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pos kirim akademi adalah ruangan kecil di gerbang belakang dengan satu meja, satu lemari besi, dan petugas yang menghitung surat dengan pensil di telinga. Raka meletakkan amplopnya di timbangan—berat yang tidak penting, tapi ritual yang mengubah kertas menjadi perjalanan—lalu petugas menandainya dengan cap dan melemparkannya ke kantong kanvas bertuliskan ARDAMERTA–KOTA, yang menurut catatan di dinding, berangkat pukul lima sore."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pos",
+      "text": "Sudah lima bulan kamu kirim tiap bulan, ya? Yang roti.",
+      "tone": "mencatat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Yang roti dari ibu, Pak. Ini yang pertama dari saya.",
+      "tone": "berdiri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pos",
+      "text": "Pertama selalu yang paling tebal. Hati-hati, jangan ditulis ulang nanti—kantong sudah ditutup.",
+      "tone": "menutup kantong"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak akan. Yang sudah kubaca dua kali sebelum masuk kantong, tidak perlu ditulis ulang.",
+      "tone": "pergi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu Kamar 7 berkumpul dalam bentuk yang paling normal sejak tiga hari lalu: Bima melaporkan hasil surat kabarnya sendiri—singkat kali ini, katanya, karena ibu sudah terbiasa dengan suara yang sehat—Damar memastikan semua tali tenda yang dibawa kembali sudah kering sebelum disimpan, dan dua orang di seberang kamar duduk di jendela pada jamnya masing-masing, dua puluh menit yang kini resmi bergantian sesuai aturan kamar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jendelanya kini resmi bergantian. Aku giliran pertama besok. Kalian kalah cepat.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalah cepat, atau tidak ikut undian?",
+      "tone": "dari kasurnya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu detail teknis yang tidak mengubah hasil akhir.",
+      "tone": "menutup buku"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu namanya kalah, Bima. Catat di bukumu.",
+      "tone": "lampu hampir padam"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum 21.30, Raka menulis jurnalnya tentang pos kirim, kantong kanvas, dan kalimat petugas bahwa surat pertama selalu yang paling tebal. Ia menutup buku saat lampu padam—aturan yang kembali seperti tidak pernah pergi—dan di kegelapan yang sama seperti minggu lalu, kamar ini kembali menjadi tempat di mana semua orang tahu aturannya tanpa perlu menyebutnya. Yang berubah hanya satu hal: surat yang sudah masuk kantong kini berjalan sendiri, menuju rumah yang belum tahu isinya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Besok Jumat. Telepon.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu. Ibu akan membacanya akhir pekan—mungkin besok, mungkin Sabtu.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dan ayahku menelepon pekan ini juga. Dua rumah, satu antrean pos.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau dua-duanya bertanya hal yang sama, apa jawabanmu?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Jawaban yang benar. Waktunya yang menentukan bagaimana ia diucapkan—bukan jawabannya.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tidak ada jawaban lanjutan setelah itu, karena lampu sudah padam dan besok adalah hari di mana dua orang tua akan menelepon dari dua rumah yang berbeda, sementara di kamar empat orang itu, dua surat—satu yang berjalan, satu yang menunggu—sudah memilih bentuk kejujurannya masing-masing."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; pulih total dari tiga hari lapangan",
+        "emotional": "Lega mengirim surat; masih menunggu reaksi ibu",
+        "knowledge": [
+          "Hasil latihan: Regu Merah urutan ketiga, catatan kelalaian alat, mitigasi laporan sendiri, tuduhan dibatalkan",
+          "Surat dua halaman untuk ibu dikirim Kamis 12 Agustus sore, kantong ARDAMERTA–KOTA"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Tenang; menunggu telepon ayah pekan ini",
+        "knowledge": [
+          "Raka mengirim surat dua halamannya ke ibu",
+          "Ayahnya akan menelepon pekan ini"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Perut pulih; lapar berat pagi hari",
+        "emotional": "Bangga namanya disebut dengan mitigasi; bukunya dibaca Damar tanpa izin",
+        "knowledge": [
+          "Damar membaca halaman 62 bukunya (fakta botol terisi penuh)",
+          "Jendela bergantian resmi: Bima giliran pertama besok"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; menantang Raka mengirim surat tepat waktu",
+        "knowledge": [
+          "Isi sebagian buku pemeriksaan Bima",
+          "Surat Raka sudah masuk kantong pos"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Hasil latihan diumumkan Kamis 12 Agustus: Regu Kuning juara, Regu Merah urutan ketiga",
+      "Catatan kelalaian alat menempel; laporan sendiri dicatat sebagai mitigasi; tuduhan dibatalkan",
+      "Damar membaca buku pemeriksaan Bima tanpa izin (halaman 62)",
+      "Surat dua halaman Raka untuk ibu dikirim via pos kirim akademi, kantong Kamis sore",
+      "Pos kirim: surat Raka pertama kali, berat paling tebal"
+    ],
+    "unresolved_threads": [
+      "Reaksi ibu Raka atas surat dua halaman",
+      "Telepon ayah Arga pekan ini dan kemungkinan kunjungan",
+      "Kapan ayah Arga datang ke Ardamerta",
+      "Konsekuensi jangka panjang catatan alat Regu Merah"
+    ],
+    "changes": [
+      "Mini-arc latihan lapangan (Bab 21–23) ditutup dengan bab tenang",
+      "Thread surat dua halaman Raka bergerak: selesai ditulis dan terkirim",
+      "Buku Bima tetap hidup tapi terbongkar sebagian oleh Damar—komedi kontinuitas"
+    ]
+  },
+  "end_note": null,
+  "word_count": 963,
+  "created_at": "2026-12-15T18:00:00+07:00",
+  "updated_at": "2026-12-15T18:00:00+07:00"
+}

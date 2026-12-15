@@ -1,0 +1,396 @@
+{
+  "id": "chapter-019",
+  "number": 19,
+  "title": "Bukan Kebetulan",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-07",
+    "day_label": "Sabtu",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, mess, halaman, dan Kamar 7",
+    "elapsed_since_previous": "Sehari setelah Bab 18"
+  },
+  "pov": "Raka",
+  "summary": "Di akhir pekan pertama tingkat dua, gosip mulai beredar tentang kedekatan Raka dan Arga, dan pengasuh memberi peringatan tanpa catatan. Arga mengusulkan mengurangi kontak yang terlihat di luar kamar, Raka menolak berpura-pura tidak saling mengenal, dan Kamar 7 tidur dengan perbedaan pendapat yang belum terselesaikan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Sabtu pagi, jam bebas akhir pekan membuka halaman Ardamerta untuk pertama kalinya sejak tingkat dua dimulai. Izin tertulis sudah dipegang empat orang Kamar 7, meski yang benar-benar ingin keluar hanya satu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku ke koperasi. Aku butuh sabun, tinta, dan satu hal yang tidak bisa kusebutkan di depan petugas.",
+      "tone": "siap jalan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Yang tidak bisa kusebutkan itu apa?",
+      "tone": "mencurigai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Makanya tidak bisa kusebutkan.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Koperasi tidak menjual hal yang tidak bisa disebut.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka koperasi memang tidak tahu kebutuhanku yang sesungguhnya.",
+      "tone": "bangga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka berempat berjalan ke mess dengan urutan yang sudah tidak disusun siapa pun: Bima di depan dengan rencananya, Damar di sebelahnya dengan keraguan resminya, dan Raka bersama Arga di belakang—jarak setengah langkah yang enam bulan lalu tidak berarti apa-apa dan sekarang berarti segalanya bagi orang-orang yang sedang mencari."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di mess, akhir pekan terasa seperti hari di mana orang punya lebih banyak waktu untuk memperhatikan orang lain. Meja-meja penuh dengan suara yang tidak terburu-buru, dan dari sudut yang tidak jauh, dua taruna dari kamar sebelah saling menunjuk dengan dagu sambil menelan nasi mereka. Raka sudah terbiasa dengan tatapan sejak Januari; yang belum biasa adalah tatapan yang disertai tawa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Taruna Lain",
+      "text": "Eh, Kamar 7. Weekend juga selalu berempat?",
+      "tone": "berbisik keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Taruna Lain",
+      "text": "Katanya kemarin di gudang alat berduaan sampai pengasuh lihat sendiri.",
+      "tone": "berbisik lebih keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Taruna Lain",
+      "text": "Bukan apa-apa. Cuman... bukan kebetulan juga, ya?",
+      "tone": "tertawa kecil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima berhenti berjalan. Damar menarik lengannya satu tarikan—cukup kuat untuk membalikkan arah, cukup halus untuk tidak terlihat seperti penarikan. Raka berjalan tanpa mempercepat dan tanpa memperlambat, dan Arga tidak menoleh sama sekali."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku mau balik dan bertanya apa maksudnya.",
+      "tone": "tahan napas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidak usah. Orang yang berbisik keras memang ingin didengar, bukan dijawab.",
+      "tone": "menarik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu memuakkan. Ada orang yang menunjuk ke arah kita sambil tertawa dan kita hanya... berjalan.",
+      "tone": "geram"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kita berjalan dengan izin tertulis di saku. Itu yang terlihat petugas. Gosip tidak punya izin, dan gosip tidak punya umur panjang kalau tidak diberi makan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu berpikir terlalu tenang untuk orang yang baru saja mendengar temannya diledek.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Saya berpikir dengan jarak dua meter dari siapa pun yang sedang menulis. Kamu berpikir dengan jarak nol sentimeter dari emosimu.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Panggilan itu datang tanpa surat, tanpa pengumuman, dan tanpa alasan yang tertulis—hanya dua nama yang disebut petugas ketika lewat di depan kamar, dengan nada yang tidak mengizinkan pertanyaan. Ruang pengasuh berada di ujung koridor, dan koridor itu terasa lebih panjang dari biasanya karena keduanya berjalan tanpa bicara sejak langkah pertama."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu pengasuh memanggil dua orang dari Kamar 7—Arga dan Raka—ke depan ruangannya, tanpa Bima dan Damar, tanpa saksi, dan tanpa lembar jadwal tergulung di tangan. Ruangan itu kecil, dan kecilnya terasa disengaja."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Saya tidak menulis apa-apa tentang kalian berdua.",
+      "tone": "langsung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Terima kasih, Pak.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Jangan berterima kasih dulu. Saya tidak menulis karena tidak ada yang melanggar—bukan karena tidak ada yang dilihat.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kami paham, Pak.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Yang tidak kalian paham: orang lain sedang menulis. Bukan di buku saya—di mulut mereka. Dan mulut yang sudah berjalan lebih cepat dari kaki kalian.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kalau ada yang melanggar, Pak, itu keputusan kami, bukan keputusan kamar.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Di tingkat dua, keputusan pribadi tetap terbaca sebagai keputusan kamar. Kalian naik bersama, maka kalian jatuh bersama. Itu bukan ancaman—itu bentuk aturannya.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Pergi. Jangan beri saya alasan untuk membuka buku ini.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di halaman, cahaya sore sudah turun setengah. Arga berjalan di sebelah Raka dengan langkah yang sama seperti tadi pagi—setengah langkah, tidak kurang, tidak lebih—dan untuk pertama kalinya langkah itu terasa seperti keputusan yang sedang diperdebatkan di dalam kepalanya masing-masing."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Mulai besok, di luar kamar kita jaga jarak.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ini bukan permintaan. Ini perhitungan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ini ketakutan. Dan aku tidak akan berpura-pura tidak mengenalmu.",
+      "tone": "keras"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku tidak memintamu tidak mengenal. Aku meminta jangan memberi bahan.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bahan apa? Kita berjalan sejajar, kita makan di meja yang sama, kita satu kamar. Itu yang terlihat, dan itu memang yang terjadi.",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Yang dilihat orang bukan yang benar. Yang dilihat adalah yang mereka cari.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka biarkan mereka mencari dan tidak menemukan apa-apa—karena memang tidak ada yang disembunyikan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Belum ada. Tapi kalau kita panik, orang akan mulai mencari lebih dalam, dan yang tidak ada pun akan ditemukan oleh imajinasi mereka.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan kalau kita mundur, kita memberi tahu mereka bahwa mereka benar.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kita tidak mundur. Kita mengatur jarak supaya tidak ada yang jatuh—lagi.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jangan pakai kata itu. Kata itu milik Januari, dan Januari sudah selesai.",
+      "tone": "dingin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Angin sore membawa debu lapangan yang sudah kering sejak latihan pagi, dan dari arah mess terdengar sisa-sisa tawa orang-orang yang tidak tahu bahwa dua langkah dari mereka ada percakapan yang sedang menahan diri. Tidak ada yang menonton, tidak ada yang menulis—dan justru karena itu, keduanya sadar bahwa pilihan yang mereka ambil malam ini akan dipraktikkan besok di depan mata yang justru sedang mencari."
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga berhenti. Mereka berdiri di halaman dengan jarak satu langkah yang tidak disengaja siapa pun, dan percakapan itu berhenti bukan karena salah satu menyerah, melainkan karena keduanya sadar bahwa lampu bebas akan habis sebelum topik ini selesai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Malam ini kita tidak sepakat.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Malam ini tidak. Tapi kita masih di kamar yang sama, dan lampu padam tidak mengusir siapa pun.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka kita bicara lagi sebelum lampunya padam.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu Kamar 7 berkumpul dengan topik yang berbeda-beda: Bima melaporkan sabun, tinta, dan satu hal yang tetap tidak bisa disebutkan; Damar melaporkan bahwa gosip tidak mengikuti mereka ke kamar; dan dua orang di seberang ruangan duduk dengan jarak yang biasanya, bicara tentang hal yang biasanya, sementara satu perbedaan pendapat berdiri di antara mereka seperti kursi kosong yang tidak dipindahkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ada yang bilang kita berduaan di gudang. Aku sudah siap membantah, tapi Damar melarangku.",
+      "tone": "kecewa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu tidak siap membantah. Kamu siap berteriak. Itu bedanya jauh.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Berteriak itu juga bentuk pembelaan.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pembelaan yang bagus membuat orang berhenti bicara. Teriakanmu membuat orang bicara lebih keras.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Lalu apa yang harus kita lakukan? Duduk dan menunggu gosip selesai?",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kita menjaga kamar kita tanpa catatan, menulis surat tanpa bolong, dan menyelesaikan minggu tanpa satu pun pelanggaran. Gosip makan waktu; aturan makan bukti. Yang kubetulkan adalah yang kedua.",
+      "tone": "berbaring"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu kalimat paling panjang yang pernah kau ucapkan setelah lampu bebas.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka tidur sebelum aku menambah.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pukul 21.30 lampu padam. Di gelap, tidak ada percakapan antara dua ranjang itu—bukan karena dingin, melainkan karena keduanya sedang menahan diri dari mengatakan sesuatu yang akan membuat perbedaan itu bertahan sampai besok. Kamar ini terlalu jujur untuk menyembunyikan perselisihan, dan terlalu akrab untuk berpura-pura tidak ada yang perlu diperselisihkan."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat",
+        "emotional": "Marah pada usulan menjaga jarak; teguh bahwa tidak ada yang perlu disembunyikan",
+        "knowledge": [
+          "Gosip tentang kedekatannya dengan Arga beredar di kalangan taruna",
+          "Pengasuh tidak menulis catatan tapi memperingatkan bahwa orang lain sedang menulis"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Strategis dan waspada; mengusulkan pengaturan jarak demi melindungi kamar",
+        "knowledge": [
+          "Pengasuh memperingatkan bahwa keputusan pribadi terbaca sebagai keputusan kamar",
+          "Raka menolak usulannya; mereka belum sepakat"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat",
+        "emotional": "Ingin membantah gosip langsung; kecewa ditahan Damar",
+        "knowledge": [
+          "Gosip gudang alat beredar",
+          "Pengasuh memanggil Arga dan Raka tanpa saksi"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; memilih menjaga lewat bukti, bukan teriakan",
+        "knowledge": [
+          "Gosip tidak mengikuti mereka ke kamar",
+          "Raka dan Arga sedang tidak sepakat soal jarak"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Sabtu 7 Agustus: jam bebas pertama tingkat dua dengan izin tertulis",
+      "Gosip beredar: kedekatan Raka-Arga 'bukan kebetulan' dan insiden gudang alat",
+      "Pengasuh memanggil Arga dan Raka tanpa catatan, dengan peringatan: orang lain sedang menulis",
+      "Arga mengusulkan menjaga jarak di luar kamar; Raka menolak",
+      "Kamar 7 tidur dengan satu perbedaan pendapat yang belum selesai"
+    ],
+    "unresolved_threads": [
+      "Apakah Raka dan Arga menemukan bentuk jarak yang bisa mereka terima?",
+      "Sejauh mana gosip berkembang dan siapa yang 'menulis'?",
+      "Apakah ayah Arga benar-benar datang berkunjung?",
+      "Apa yang akan Raka tulis untuk ibunya?"
+    ],
+    "changes": [
+      "Tekanan eksternal (gosip + peringatan pengasuh) masuk ke arc romansa",
+      "Konflik Raka-Arga pertama sejak Bab 14: beda strategi menghadapi perhatian",
+      "Bima belajar menahan diri; Damar menjadi suara kehati-hatian"
+    ]
+  },
+  "end_note": null,
+  "word_count": 1016,
+  "created_at": "2026-12-15T16:00:00+07:00",
+  "updated_at": "2026-12-15T16:00:00+07:00"
+}

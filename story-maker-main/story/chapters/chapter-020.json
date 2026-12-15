@@ -1,0 +1,398 @@
+{
+  "id": "chapter-020",
+  "number": 20,
+  "title": "Aturan Main",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-08",
+    "day_label": "Minggu",
+    "time_start": "05:30",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, Kamar 7, dan lapangan apel malam",
+    "elapsed_since_previous": "Sehari setelah Bab 19"
+  },
+  "pov": "Raka",
+  "summary": "Minggu pagi, Kamar 7 mengadakan rapat kamar pertama untuk menyelesaikan perbedaan pendapat Raka dan Arga tentang jarak. Mereka menetapkan bentuk kejujuran yang bisa dipakai bersama, Raka mulai membalas catatan ibunya, dan apel malam mengumumkan latihan lapangan tiga hari di luar kawasan—tantangan baru yang menunggu mereka di pekan depan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Minggu pagi, kamar bangun tanpa peluit dan tanpa sisa-sisa pertengkaran yang bisa diperbaiki dengan tidur lebih lalu. Perbedaan pendapat kemarin masih ada di ruangan itu—bukan sebagai dendam, melainkan sebagai kursi kosong yang belum dipindahkan, persis seperti yang Raka bayangkan sebelum tidur."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tidak ada yang menyebut pertengkaran kemarin lebih dulu. Bima memulai dengan sabunnya, Damar memulai dengan suratnya yang belum selesai, dan dua orang di seberang kamar memulai dengan jarak yang sudah kembali seperti biasa—satu langkah yang sejak semalam tidak lagi menunggu keputusan siapa pun. Ruangan itu pulih dengan cara yang hanya dimiliki oleh kamar-kamar yang sudah terlalu lama berbagi pagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kita perlu rapat kamar.",
+      "tone": "bangun serius"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamar tidak punya rapat.",
+      "tone": "dari selimut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka mulai hari ini kamar punya. Aku sudah menyiapkan agenda.",
+      "tone": "angkat kertas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu menulis agenda untuk rapat yang baru kamu ciptakan lima detik lalu?",
+      "tone": "bangun"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Orang yang tidak punya rencana akan selalu kalah dengan orang yang sudah menulisnya. Itu pelajaran kedua minggu ini.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Siapa yang memimpin rapatmu itu?",
+      "tone": "duduk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku. Karena aku yang mengusulkan.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan kualifikasi.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu satu-satunya yang kita punya hari ini. Rapat dimulai.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agenda pertama dibacakan dengan suara yang terlalu formal untuk kamar empat orang: gosip yang beredar sejak kemarin, jarak yang belum disepakati, kunjungan ayah Arga yang mungkin datang bulan depan, dan catatan ibu Raka yang belum dijawab. Empat poin, dua orang yang harus bicara, dan satu pemimpin rapat yang tidak memiliki kewenangan apa pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Poin pertama. Gosip. Aku usulkan kita tanggapi.",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ditolak. Gosip tidak ditanggapi; dibiarkan mengering.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu tidak punya kewenangan menolak. Kamu bukan wakil ketua.",
+      "tone": "protes"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Di rapat yang ketuanya tidak punya kewenangan, semua orang setara. Itu aturan pertamamu sendiri.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak pernah membuat aturan itu.",
+      "tone": "bingung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka sekarang kau membuatnya, dan kau juga yang melanggar. Poin pertama selesai: tidak ditanggapi.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Poin kedua tidak dibacakan keras-keras. Bima hanya menatap dua orang di seberang kamar, lalu menutup agendanya dengan gerakan yang menurut Damar adalah satu-satunya momen diplomatik yang pernah dilakukan Bima sepanjang hidupnya. Ruangan menjadi sunyi dengan cara yang produktif."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Semalam aku tidak tidur memikirkan jarakmu.",
+      "tone": "pada Raka"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan sekarang?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sekarang aku sudah menemukan bentuknya. Kau benar soal satu hal: mundur memberi mereka kemenangan yang tidak mereka perjuangkan.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Satu hal. Kamu selalu bilang satu hal sebelum memberi sisanya.",
+      "tone": "mengingatkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dan kau juga benar bahwa kita perlu bentuk yang bisa kita pegang bersama, bukan kebiasaan yang kebetulan sama.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Bentuknya apa?",
+      "tone": "menunggu"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Di luar kamar, kita seperti yang memang kita ini: satu kamar, satu barisan, tidak kurang, tidak lebih. Di dalam kamar, tidak ada aturan yang mengatur kita.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu sama persis dengan yang kulakukan sekarang.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ya. Bedanya, sekarang kita sepakat—bukan kebetulan. Perbedaannya besar, Raka.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalimat itu milikku dari Januari.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka kutulis ulang dengan tulisan yang lebih rapi.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bima menyela dengan cara yang hanya bisa dilakukan Bima—menyela tanpa memahami isi percakapan, namun dengan timing yang membuat semua orang tertawa untuk pertama kalinya sejak kemarin."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aturan kamar satu: jendela dua puluh menit sebelum 21.30, dipakai bergantian. Aturan kamar dua: buku pemeriksaanku ditutup saat ada tamu.",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aturan dua itu melanggar hak milikmu sendiri.",
+      "tone": "mengangkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka itu namanya pengorbanan. Rapat menghasilkan pengorbanan; itu tanda rapat berhasil.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aturan tiga, dariku: yang tidak tahu, diam; yang tahu, menjawab singkat. Termasuk kita berempat.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu aturan yang bagus.",
+      "tone": "mengangguk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kenapa semua aturan terbaik datang darinya setelah rapat hampir selesai?",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Karena orang yang bicara sejak awal selalu kehabisan bahan sebelum poin penting.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sore itu Raka duduk di kasur dengan kertas surat dan pensil—bukan buku jurnalnya. Catatan ibunya masih terlipat di saku, dua baris yang menuntut lebih dari dua baris. Ia menulis tiga draf, mencoret dua, dan menemukan bahwa jawaban jujur tidak perlu panjang; ia hanya perlu berhenti berpura-pura bahwa tidak ada yang berubah."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "\"Bu, yang ibu minta sedang kutulis pelan-pelan. Suratnya tidak muat dua baris—mungkin dua halaman.\"",
+      "tone": "membaca ulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua halaman. Ayah Arga juga minta dua halaman. Minggu ini semua orang di keluarga kalian menaikkan kuota.",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua halaman itu banyak. Surat terpanjangku tiga baris, dan ibuku bilang itu puisi.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Puisi yang bagus?",
+      "tone": "menggoda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibu bilang: 'kok seperti kutipan orang lain?'",
+      "tone": "meniru"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan ibu benar?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibu selalu benar. Itu aturan yang tidak tertulis di kamar mana pun.",
+      "tone": "menyerah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Mungkin memang waktunya dua halaman.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Menjelang malam, halaman dipenuhi barisan yang berbaris tanpa diminta dua kali. Embun mulai turun di ujung lapangan, dan udara membawa bau rumput yang sudah dipotong siang tadi—bau yang menurut Bima tercium seperti pertanda tiga hari tidur di tanah, dan menurut Damar tercium seperti rumput biasa yang tidak bertanggung jawab atas ketakutan siapa pun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam Minggu, apel penutup pekan berdiri di lapangan yang sudah dingin oleh embun. Petugas pendidikan tingkat dua membuka lembar pengumuman, dan barisan yang biasanya diam mendengar satu kalimat yang mengubah bentuk pekan depan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Latihan lapangan gabungan tingkat dua. Pekan depan, tiga hari di luar kawasan. Bangkit pukul 04.00, tanpa kembali ke asrama sebelum selesai.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga hari di luar kawasan?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tiga hari tanpa gosip.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga hari tanpa kasur!",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Prioritas kita ternyata berbeda sejak awal.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Setelah apel, Kamar 7 berjalan pulang dengan langkah yang berbeda dari kemarin: perbedaan pendapat sudah dipindahkan, aturan main sudah ditulis di kertas yang tidak resmi, dan satu pengumuman besar menunggu di pekan depan. Di antara dua ranjang yang kini hanya dipisah ruang yang sudah mereka sepakati, Raka menatap jendela yang masih boleh terbuka selama dua puluh menit terakhir itu, dan Arga berdiri di sebelahnya—tidak setengah langkah, tidak lebih; persis seperti yang mereka putuskan bersama."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kamar ini terlalu jujur untuk menyembunyikan perselisihan, dan sejak malam ini juga terlalu jujur untuk menyembunyikan kesepakatan. Di luar sana, aturan masih mengamati mereka, keluarga masih mengirim pertanyaan dua baris, dan gosip masih berjalan—tapi untuk pertama kalinya mereka berjalan ke arah yang sama dengan peta yang ditulis sendiri."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat",
+        "emotional": "Lega kesepakatan tercapai; mulai membalas catatan ibunya dengan jujur",
+        "knowledge": [
+          "Bentuk kesepakatan: di luar kamar satu barisan, di dalam kamar tanpa aturan luar",
+          "Ayah Arga minta surat dua halaman darinya"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Tenang setelah menemukan bentuk yang bisa dipakai bersama",
+        "knowledge": [
+          "Raka membalas ibunya dengan rencana surat dua halaman",
+          "Latihan lapangan tiga hari di luar kawasan menanti"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat",
+        "emotional": "Bangga menjadi ketua rapat pertama kamar; panik ringan soal tiga hari di luar",
+        "knowledge": [
+          "Aturan kamar resmi: jendela bergantian, buku ditutup saat tamu",
+          "Gosip tidak akan ditanggapi"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Puas; aturannya diterima semua orang",
+        "knowledge": [
+          "Raka dan Arga sudah sepakat soal jarak",
+          "Raka mulai menulis surat balasan untuk ibunya"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Rapat kamar pertama Kamar 7 digelar Minggu 8 Agustus 2027",
+      "Kesepakatan Raka-Arga: di luar kamar satu barisan tanpa kurang tambah; di dalam kamar bebas dari aturan luar",
+      "Aturan kamar: jendela dua puluh menit bergantian; buku pemeriksaan Bima ditutup saat tamu; yang tidak tahu diam",
+      "Raka mulai membalas catatan ibunya, berniat menulis dua halaman",
+      "Latihan lapangan gabungan tiga hari di luar kawasan diumumkan untuk pekan depan"
+    ],
+    "unresolved_threads": [
+      "Bagaimana latihan lapangan tiga hari di luar kawasan berjalan?",
+      "Apakah ayah Arga datang berkunjung, dan apa yang dilihatnya?",
+      "Bagaimana gosip berkembang setelah latihan?",
+      "Apa isi surat dua halaman Raka untuk ibunya?"
+    ],
+    "changes": [
+      "Konflik Raka-Arga Bab 19 selesai dengan kesepakatan yang ditulis sendiri",
+      "Rapat kamar jadi tradisi baru Kamar 7",
+      "Mini-arc 'aturan baru' ditutup dengan hook: latihan lapangan tiga hari"
+    ]
+  },
+  "end_note": null,
+  "word_count": 905,
+  "created_at": "2026-12-15T16:30:00+07:00",
+  "updated_at": "2026-12-15T16:30:00+07:00"
+}

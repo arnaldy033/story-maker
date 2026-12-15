@@ -1,0 +1,353 @@
+{
+  "id": "chapter-023",
+  "number": 23,
+  "title": "Sebelum Semua Pulang",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-11",
+    "day_label": "Rabu",
+    "time_start": "04:30",
+    "time_end": "21:30",
+    "location": "Jalur latihan Kertamukti, pos akhir, dan bivak malam terakhir",
+    "elapsed_since_previous": "Sehari setelah Bab 22"
+  },
+  "pov": "Raka",
+  "summary": "Hari ketiga latihan dibuka hujan deras, dan rute terakhir tetap dijalankan. Regu Merah menyelesaikan rute tanpa kompas di tengah tuduhan yang belum terjawab, sementara Bima sakit perut karena menahan semua yang tidak bisa ia ucapkan. Di pos akhir, Raka memilih bicara sepenuhnya pada petugas—bahwa kompas jatuh karena kelalaian regunya, bukan kebetulan yang dirancang—meski artinya regu mereka menerima catatan. Pilihannya membuka jalan untuk tuduhan itu dijawab dengan fakta, bukan teriakan.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Hujan datang persis seperti yang Arga baca dari udara di atas kali: bukan gerimis yang bisa diabaikan, melainkan air yang turun sejak fajar tanpa rencana berhenti. Bivak bangun dalam suara terpal yang dipukul hujan, dan pembagian jas hujan terjadi tanpa drama—yang kurang hanya dilaporkan, yang lebih dipinjamkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jas hujanku bocor di bahu. Bocor di tempat yang tidak bisa ditambal dengan tangan.",
+      "tone": "memeriksa kain"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Balik bajunya. Kain dalam lebih tebal.",
+      "tone": "memasang ransel"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu bukan solusi, itu pemindahan masalah ke lapisan kedua.",
+      "tone": "melakukannya juga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yusuf",
+      "text": "Kalau rute terakhir dibatalkan, kita langsung pulang, kan?",
+      "tone": "berharap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita lihat di apel. Kalau tetap jalan, kita jalan—tanpa kompas, dengan peta plastik dan mata arah, seperti kemarin.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yusuf",
+      "text": "Seperti kemarin yang dituduh membuang alat, maksudmu?",
+      "tone": "sengau"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Seperti kemarin yang tetap menyelesaikan pos. Tuduhannya urusan bivak malam ini; rutenya urusan pagi ini. Jangan tertukar.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Apel pagi memutuskan: rute tetap berjalan. Petugas menyebut alasannya dengan satu kalimat yang terdengar seperti latihan juga—karena yang dilatih bukan cuaca, melainkan orang yang berjalan di dalamnya. Regu Merah berangkat di barisan tengah, dan untuk pertama kalinya sejak kemarin, tidak ada satu pun suara dari Regu Biru yang melewati mereka."
+    },
+    {
+      "type": "paragraph",
+      "text": "Rute terakhir adalah jalur pulang yang berkelok naik-turun melewati kebun pinus dan satu saluran irigasi kering. Hujan mengubah jalan setapak menjadi aliran kecil yang menarik sepatu ke bawah, dan Bima—yang sejak subuh hanya makan dua sendok nasi karena perutnya menolak bekerja sama—berjalan di posisi ketiga dengan napas yang tidak seirama langkahnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Perutku. Perutku sedang menulis surat protes internal.",
+      "tone": "pale"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Minum dulu. Jangan minum sambil jalan—berhenti di pohon itu, dua menit.",
+      "tone": "memandang belakang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua menit akan membuat kita tertinggal. Hendra pasti sudah di depan, lalu dia akan bilang kita lambat karena tidak punya alat.",
+      "tone": "mengambil botol"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Biarkan bilang. Yang tidak boleh dia bilang adalah kita berhenti—dan kita tidak berhenti.",
+      "tone": "menghitung napasnya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di pos istirahat kedua, Raka menemukan Bima memuntahkan air minumnya di balik batu besar, jauh dari jalur pandang siapa pun. Tangannya gemetar bukan karena dingin. Ketika ia berdiri dan membasuh mukanya dengan air hujan, matanya merah karena dua hal yang tidak ingin ia sebutkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak sakit, Raka. Aku hanya kehabisan tempat menyimpan sesuatu.",
+      "tone": "berdiri tegak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tahu.",
+      "tone": "menyerahkan lap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Sejak kemarin aku menulis di kepala—bukan di buku, di kepala—semua yang harus kukatakan. Tapi setiap kali mau keluar, yang keluar malah: laporkan kompas, jangan buka buku, jangan bicara ke Biru, jangan jatuh. Sepuluh perintah, nol yang selesai.",
+      "tone": "menahan suara"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka malam ini kita selesaikan bersama. Kamu bicara faktanya, aku bicara waktunya. Seperti kemarin di pos tiga.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau catatannya tetap masuk?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka catatannya masuk dengan nama kita, bukan dengan dugaan orang lain. Kau lebih suka yang mana?",
+      "tone": "menatapnya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Yang pertama. Tapi dengan suara pelan.",
+      "tone": "kecil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pos akhir—gerbang keluar kawasan latihan—dicapai menjelang sore, saat hujan mulai menurun menjadi gerimis yang tidak tahu akan berhenti atau tidak. Regu-regu berkumpul untuk pengesahan akhir: alat diperiksa satu per satu, jumlah orang dihitung dua kali, dan lembar kejadian dibacakan di depan semua regu yang berbaris basah. Di titik itu, tuduhan Hendra tidak lagi bisa ditahan di lorong bivak."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Regu Merah. Catatan pos tiga: alat navigasi hilang, dilaporkan terlambat dari waktu kejadian. Regu Biru menyampaikan dugaan kehilangan tidak wajar. Ada tanggapan regu Merah?",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Hendra",
+      "text": "Pak, Regu Biru hanya menyampaikan apa yang terlihat. Kompas hilang, rute tetap lancar—itu fakta, bukan dugaan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Pak. Regu Merah minta waktu menyampaikan satu rangkaian kejadian, lengkap, tanpa dipotong.",
+      "tone": "mengangkat tangan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Sampaikan.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kompas terlepas dari tangan anggota kami saat penyeberangan kemarin pagi, sekitar 07.20. Bukan dibuang, bukan sengaja—kelalaian kami, dan kejadiannya bisa kami sebut per menit karena posnya tercatat. Setelah itu kami menyelesaikan rute dengan peta dan mata arah. Hasil pos tiga dan pos empat ada di lembar yang sama dengan semua regu.",
+      "tone": "satu tarikan napas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Yang memegangnya saya, Pak. Jatuh karena tangan saya. Saya laporkan telat karena saya takut—itu bagian yang salah, dan bagian itu juga milik saya.",
+      "tone": "suara kecil tapi tegak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Jadi dugaan pembuangan alat tidak benar.",
+      "tone": "ke Biru"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Hendra",
+      "text": "Tapi kelalaiannya benar, Pak. Alat wajib hilang—regu lain tidak ada yang begitu.",
+      "tone": "tidak menyerah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Benar. Karena itu Regu Merah tidak meminta pembelaan—kami meminta catatannya ditulis sebagaimana terjadi: alat hilang karena kelalaian, dilaporkan oleh kami sendiri sebelum tuduhan jadi laporan. Bapak bebas menilai bagian itu.",
+      "tone": "tanpa menghindar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hujan berhenti persis setelah kalimat itu, dan untuk sesaat yang aneh yang terdengar adalah suara air yang turun dari daun pinus ke jas hujan mereka. Petugas menulis di lembar kejadian sambil tidak mengangkat kepala, lalu menutupnya dengan bunyi yang terlalu berat untuk satu keputusan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Catatan: alat hilang karena kelalaian, dilaporkan sendiri. Dugaan pembuangan alat tidak terbukti dan dibatalkan. Regu Merah tetap masuk daftar penilaian alat—dengan konsekuensinya. Regu Biru: dugaan disampaikan tanpa bukti; catat itu juga. Barisan rapat—besok mereka pulang, hari ini mereka belajar.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat barisan bubar, Hendra melewati Regu Merah tanpa berhenti—matanya bergerak ke Bima sekali, lalu ke jalan di depannya. Tidak ada kata maaf di sana, dan Raka tidak menuntutnya; yang ia lihat hanya seseorang yang pulang membawa catatan tentang dirinya sendiri, yang menurut pengalamannya sejak Januari, bekerja lebih lama daripada permintaan maaf."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kita kena catatan alat.",
+      "tone": "berjalan ke truk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita kena. Dan tuduhannya dibatalkan di depan semua regu.",
+      "tone": "naik bak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua hal itu seharusnya tidak boleh berdiri berdampingan.",
+      "tone": "duduk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Di luar sana, mungkin. Di sini, keduanya berdiri, dan keduanya atas namamu—bukan atas dugaan orang lain. Duduk. Kita pulang.",
+      "tone": "menepuk bak"
+    },
+    {
+      "type": "paragraph",
+      "text": "Truk bergerak meninggalkan Kertamukti saat langit kembali terang di barat. Bima tertidur dengan kepala bersandar ke ranselnya sebelum kota terakhir lewat, dan Raka duduk di tepi bak memandang jalan basah yang memantulkan cahaya lampu pertama. Di kantong dadanya, peta plastik masih terlipat rapi; di leher Bima, tali pengganti kompas menggantung kosong—pengingat bahwa yang paling sulit dibawa bukan alat, melainkan malam setelahnya, saat semua orang sudah pulang dan tinggal yang harus ditulis."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dari Biru tadi, aku melihatnya bicara ke petugas sebelum kau naik.",
+      "tone": "duduk di seberang bak"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dia melapor apa?",
+      "tone": "menoleh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bahwa anggotanya sendiri yang menyeberang paling lambat kemarin, dan kompas itu memang lepas—ia melihat airnya. Ia tidak sempat bilang sebelum dituduh ikut-ikutan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lalu kenapa ia tetap menekan kita di depan petugas?",
+      "tone": "bingung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Karena ia sudah berdiri di depan semua orang dengan tuduhan di mulutnya. Orang tidak mundur karena benar—ia mundur karena sudah terlanjur bicara. Bedanya tipis, dan kita pernah berdua di posisi itu.",
+      "tone": "menatap jalan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu mengingat Januari sampai ke detail orang lain sekarang.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku membaca dua kali. Kebiasaan keluarga—dan minggu ini ada banyak yang layak dibaca ulang.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu mereka tidur di kasur masing-masing untuk pertama kalinya setelah tiga hari, dan kamar 7 kembali menjadi empat ranjang yang berpura-pura tidak merindukan ruang yang sama. Sebelum lampu padam, Raka menulis satu paragraf penuh tentang air, kompas, dan satu orang yang menahan sepuluh perintah di kepalanya sampai memuntahkan air minumnya di balik batu. Ia menutup buku tepat pukul 21.30—aturan yang kini berlaku lagi seperti tidak pernah pergi—dan dari arah jendela, Arga berdiri di tempat biasanya, tidak setengah langkah lebih dekat, tidak lebih jauh."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; basah hujan lalu kering; tidak tidur sepanjang rute terakhir",
+        "emotional": "Tenang setelah menyelesaikan tuduhan di depan barisan; puas dengan pilihan jujur",
+        "knowledge": [
+          "Catatan resmi: alat hilang karena kelalaian, dilaporkan sendiri; dugaan pembuangan dibatalkan",
+          "Hendra melihat kejadian penyeberangan sebenarnya dan sempat melapor sebelum dituduh",
+          "Bima menahan diri sampai sakit perut selama satu hari penuh"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Tenang; memperhatikan Regu Biru dari jauh dan melaporkan yang ia lihat",
+        "knowledge": [
+          "Hendra melihat kompas lepas saat penyeberangan",
+          "Raka memilih konsekuensi catatan alat demi membuktikan tuduhan"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sakit perut tertahan sehari; muntah di pos istirahat; pulih menjelang sore",
+        "emotional": "Berani bicara di depan barisan walau suara kecil; lega tuduhan dibatalkan",
+        "knowledge": [
+          "Ia mengaku kelalaian di depan semua regu",
+          "Catatan alat tetap masuk—konsekuensi yang ia terima atas namanya sendiri"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat; regu Biru selesai rute",
+        "emotional": "Tenang",
+        "knowledge": [
+          "Hasil pembacaan catatan pos akhir",
+          "Kamar 7 kembali ke asrama malam itu"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Rute terakhir 11 Agustus tetap berjalan meski hujan deras sejak fajar",
+      "Bima sakit perut karena menahan kecemasan; muntah di pos istirahat kedua",
+      "Di pos akhir: dugaan pembuangan alat dibatalkan; catatan kelalaian alat masuk untuk Regu Merah; dugaan tanpa bukti dicatat untuk Regu Biru",
+      "Hendra ternyata melihat kompas lepas dan sempat melapor sebelum situasi memanas",
+      "Kamar 7 kembali ke asrama Rabu malam; aturan lampu padam 21.30 berlaku lagi"
+    ],
+    "unresolved_threads": [
+      "Konsekuensi catatan alat Regu Merah di penilaian akhir latihan",
+      "Reaksi Hendra setelah kembali ke asrama",
+      "Kunjungan ayah Arga dan surat dua halaman Raka",
+      "Bagaimana Bima menyimpan bukunya setelah insiden ini"
+    ],
+    "changes": [
+      "Tema 'jujur dan di sini' diuji di sistem institusi, bukan hanya di kamar: Raka memilih catatan nyata daripada tuduhan palsu",
+      "Bima melewati batas ketakutannya dengan bicara di depan barisan",
+      "Benang gosip Hendra berakhir dengan catatan dua arah, bukan kemenangan satu pihak"
+    ]
+  },
+  "end_note": null,
+  "word_count": 1076,
+  "created_at": "2026-12-15T17:40:00+07:00",
+  "updated_at": "2026-12-15T17:40:00+07:00"
+}

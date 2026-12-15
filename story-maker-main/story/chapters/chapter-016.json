@@ -1,0 +1,490 @@
+{
+  "id": "chapter-016",
+  "number": 16,
+  "title": "Aturan Baru",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-02",
+    "day_label": "Senin",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, lapangan apel, dan Kamar 7",
+    "elapsed_since_previous": "Sehari setelah Bab 15"
+  },
+  "pov": "Raka",
+  "summary": "Hari pertama tingkat dua dibuka dengan aturan baru: lampu padam lebih awal, jam bebas terbatas, dan larangan tampil lebih dekat dari taruna lain di luar kamar. Kamar 7 menyadari aturan itu memotong kebiasaan kecil yang selama ini menjadi ruang mereka, dan Raka-Arga memutuskan cara memakai sisa waktu yang ada.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Senin pagi, halaman Ardamerta menyambut tingkat dua dengan apel yang dimulai lima menit lebih awal dari biasanya—lima menit yang terasa seperti pengumuman."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Lima menit. Mereka mencuri lima menit dari tidur kita di hari pertama.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan pencurian. Itu perkenalan.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Perkenalan yang seperti apa yang dimulai dengan mengambil sesuatu?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Perkenalan dengan aturan. Duduk diam.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Petugas pendidikan tingkat dua berdiri di depan barisan dengan lembar yang tidak tergulung—sengaja terbuka, seperti orang yang tidak berencana menarik kembali apa pun yang tertulis di sana. Namanya berbeda dari pengasuh tingkat satu, dan suaranya tidak perlu keras agar barisan diam."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Tingkat dua. Aturan berikut berlaku mulai hari ini, tanpa masa pengenalan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Lampu padam pukul 21.30. Tidak ada lampu bawah, tidak ada ponsel di bawah selimut, tidak ada jendela terbuka setelah itu.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Jam bebas di luar kamar hanya Sabtu dan Minggu, dengan izin tertulis. Di luar jam itu, kamar adalah tempat kalian berada.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Dan satu hal lagi: di luar kamar, semua taruna satu barisan. Tidak ada yang lebih dekat dari yang lain.",
+      "tone": "menatap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu aturan atau pengawasan?",
+      "tone": "kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Aturan yang mengamati. Kalian naik tingkat, bukan lepas pengawasan.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pak, kalau di luar kamar semua sama, di dalam kamar juga?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Di dalam kamar, kalian milik sendiri. Di luar kamar, kalian milik aturan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jawaban itu terlalu rapi untuk pertanyaan sederhana.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Pertanyaan saya tidak sederhana.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Barisan menjawab dengan hormat, dan empat orang di Kamar 7 berdiri dengan perasaan yang sedikit berbeda satu sama lain. Bima menghitung kerugiannya, Damar menimbang implikasinya, Arga tidak bergerak—dan Raka, untuk pertama kalinya, menghitung waktu seperti orang yang kehabisan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jendela terlarang. Aku tinggal di kamar yang jendelanya dilarang terbuka malam hari.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jendelanya tidak dilarang. Yang dilarang adalah lampu setelah separuh sepuluh.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu sama saja dengan melarang orang berdiri di depannya.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Untuk siapa orang yang berdiri di depannya itu?",
+      "tone": "santai"
+    },
+    {
+      "type": "paragraph",
+      "text": "Latihan pertama tingkat dua berlangsung sepanjang pagi dan terasa lebih berat bukan karena materinya baru, melainkan karena tidak ada jeda yang diminta—latihan berhenti hanya ketika petugas menghentikannya, bukan ketika napas taruna meminta. Kamar 7 pulang ke asrama dengan baju basah dan bahasa tubuh yang sama sekali berubah dari enam bulan lalu."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di titik air, Raka menyerahkan botol milik Arga yang sudah terisi sejak pagi—kebiasaan yang tidak tercatat di aturan mana pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Setengahnya.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu sendiri yang mengisi. Kenapa sekarang bagi dua?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Karena aturan baru membagi waktu. Botol tidak ikut diatur.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Botol bukan taruna.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka botol aman.",
+      "tone": "menutup"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak mengeluh. Aku hanya menyampaikan bahwa tubuhku sudah dua kali mengajukan surat pengunduran diri.",
+      "tone": "terengah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Suratnya ditolak siapa?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tubuhku sendiri. Dan itu yang menyakitkan.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Minum dulu sebelum bicara. Penuh botolnya.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kedengarannya seperti perintah, tapi isinya perhatian.",
+      "tone": "mengambil botol"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di mess makan malam, meja-meja lain membahas aturan baru dengan nada uji coba—ada yang menyesal, ada yang lega, dan ada yang menanyakan hal yang sama berulang kali."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamar sebelah bertanya apakah lampu ponsel juga dilarang. Empat kali.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan jawabanmu?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku bilang, tanyakan langsung ke petugasnya. Jarang ada yang mau.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu nasihat terbaik yang pernah kau berikan.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Karena aku tidak ingin dia tahu kita juga bingung.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu kamar 7 menghadapi aturan baru untuk pertama kalinya. Pukul 21.15 Raka menutup buku catatannya—dua belas menit lebih awal dari biasanya—dan pukul 21.30 lampu padam total, untuk pertama kalinya sejak mereka mengenal kamar ini. Tidak ada lampu bawah yang menyala. Kamar menjadi gelap sungguhan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelumnya, Arga menyelipkan amplop ayahnya kembali ke saku dalam—kebiasaan yang kini harus selesai sebelum 21.30, karena aturan baru tidak membedakan surat dan ponsel: keduanya menunggu di kegelapan yang sama."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Suratnya tidak ikut diatur.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tapi jamnya mengatur kapan surat itu boleh dibaca.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka aku membacanya sebelum jamnya. Itu bukan melanggar, itu menghormati.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu memakai aturan untuk keuntunganmu sendiri.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Semua orang memakai aturan untuk keuntungan sendiri. Bedanya, aku jujur soal itu.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia memajukan penulisan jurnalnya karena satu alasan sederhana: lampu sekarang mengingatkan lebih cepat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu menulis lebih awal.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aturannya menulis ulang jadwalku.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aturan itu tidak menyebut jurnalmu.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tapi menyebut lampunya. Dan lampu mengingatkan siapa pun yang punya sesuatu yang belum selesai.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ini gelap. Ini gelap yang sesungguhnya.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Gelap memang begitu, Bima. Itu bukan kabar.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tahu. Tapi biasanya ada yang menerangi, sekarang tidak ada.",
+      "tone": "mencari kata"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Biasanya ada lampu bawah dua orang yang tidak bisa tidur. Sekarang tidak ada lampunya, bukan orangnya.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di balik kata-kata Damar yang dibuat-buat tenang itu, Raka mendengar sesuatu yang lebih jujur: kamar ini tahu kebiasaan mereka sebelum mereka sendiri sempat menyadarinya. Di gelap, ia mendengar langkah pelan Arga—bukan ke jendela, melainkan berhenti di antara dua ranjang, tempat yang selama ini tidak pernah dipakai siapa pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dua puluh menit.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dua puluh menit yang biasanya kita pakai berdiri di tempat yang sama tanpa bicara.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tanpa bicara itu bagian terbaiknya.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka sekarang kita punya dua puluh menit itu di kepala, bukan di jendela.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Atau kita memakainya sekarang, sebelum aturan ini jadi kebiasaan yang salah.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka berbicara dalam bisikan—bukan karena dilarang, melainkan karena gelap mengajarkan sesuatu yang tidak diajarkan lampu: bahwa kata-kata yang tepat tidak perlu dilihat untuk sampai. Topiknya kecil: latihan besok, jadwal telepon Jumat, catatan dua baris dari ibu Raka yang katanya tidak berubah padahal nadanya berubah. Tidak ada yang menyebut aturan yang tadi petugas ucapkan di depan barisan, karena keduanya sudah tahu aturan itu ditujukan kepada siapa."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalian masih bicara?",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak. Aturan baru melarang kami bicara.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aturannya melarang lampu. Bukan suara.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka kalian memanfaatkan celah. Di hari pertama. Selamat datang tingkat dua, memang.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tidur, Bima. Besok aturannya juga mengamati tidur kita.",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau besok aturannya berubah lagi?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka kita hitung ulang waktunya.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tidak keberatan menghitung?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku tidak pernah keberatan menghitung yang penting.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum percakapan terakhir padam, Raka menatap langit-langit yang kini tidak terlihat sama sekali. Aturan baru itu nyata, waktunya berkurang, dan pengawasannya lebih dekat dari sebelumnya—tapi di gelap yang sama, Arga masih berdiri di antara dua ranjang sampai kata-kata mereka selesai, dan tidak ada aturan yang mengatur berapa lama seseorang boleh menunggu percakapan selesai."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; pulih total dari terkilir; badan makin terlatih",
+        "emotional": "Waspadai aturan baru tapi tidak panik; menyesuaikan rutinitas jurnal dengan jam padam baru",
+        "knowledge": [
+          "Aturan tingkat dua: lampu padam 21.30, jam bebas hanya akhir pekan dengan izin, larangan tampil lebih dekat di luar kamar",
+          "Aturan itu terasa ditujukan kepada kedekatannya dengan Arga"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; bahu dan lengan makin terbentuk",
+        "emotional": "Tenang menghadapi aturan; memilih memakai sisa waktu daripada mengeluh",
+        "knowledge": [
+          "Aturan baru menyasar kedekatan mereka di luar kamar",
+          "Raka menyesuaikan kebiasaannya tanpa diminta"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; kelelahan latihan pertama tingkat dua",
+        "emotional": "Komplain paling keras tapi paling cepat menyesuaikan",
+        "knowledge": [
+          "Seluruh aturan baru tingkat dua",
+          "Raka dan Arga masih berbisik setelah lampu padam"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; menangkap implikasi aturan lebih cepat dari yang lain",
+        "knowledge": [
+          "Aturan satu barisan ditujukan pada kedekatan yang terlihat",
+          "Jendela dan lampu bawah adalah kebiasaan kamar yang kini dibatasi"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Tingkat dua dimulai Senin 2 Agustus 2027 dengan petugas pendidikan baru",
+      "Aturan baru: lampu padam 21.30 tanpa lampu bawah; jam bebas luar kamar hanya Sabtu-Minggu dengan izin tertulis",
+      "Aturan: di luar kamar semua taruna satu barisan, tidak ada yang lebih dekat dari yang lain",
+      "Latihan tingkat dua lebih berat tanpa jeda yang diminta",
+      "Kamar 7 untuk pertama kalinya mengalami kamar benar-benar gelap total"
+    ],
+    "unresolved_threads": [
+      "Bagaimana Kamar 7 menjaga kebiasaan mereka di bawah jam padam baru?",
+      "Seberapa jauh pengawasan pada kedekatan Raka-Arga?",
+      "Apa isi catatan ibu Raka yang nadanya berubah?",
+      "Kapan ayah Arga menelepon di pekan ini?"
+    ],
+    "changes": [
+      "Status quo tingkat dua ditetapkan: aturan lebih ketat dan pengawasan lebih dekat",
+      "Raka dan Arga memindahkan ruang pribadi mereka dari jendela ke bisikan malam",
+      "Thread 'jujur dan di sini' langsung diuji aturan pertama"
+    ]
+  },
+  "end_note": null,
+  "word_count": 945,
+  "created_at": "2026-12-15T14:35:00+07:00",
+  "updated_at": "2026-12-15T14:35:00+07:00"
+}

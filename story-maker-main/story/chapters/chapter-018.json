@@ -1,0 +1,431 @@
+{
+  "id": "chapter-018",
+  "number": 18,
+  "title": "Dua Baris yang Berubah",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-06",
+    "day_label": "Jumat",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, pos telepon halaman, dan Kamar 7",
+    "elapsed_since_previous": "Dua hari setelah Bab 17"
+  },
+  "pov": "Raka",
+  "summary": "Jumat telepon membawa kabar dari dua rumah yang berubah nadanya: ayah Arga menyapa Raka dan menyebut kemungkinan datang berkunjung, sementara catatan dua baris ibu Raka untuk pertama kalinya meminta kejujuran. Keduanya menyadari keluarga mulai memperhatikan, dan malamnya mereka membicarakan apa yang akan terjadi jika keluarga benar-benar datang.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Jumat sore, pos telepon di halaman Ardamerta mengantri seperti kebiasaan yang sudah berumur: satu antrean laki-laki yang berpura-pura santai, satu telepon gantung yang tidak pernah cukup panjang, dan seorang petugas yang menghitung menit dengan tatapan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibu pasti sudah menunggu sejak Senin. Dia bilang setiap Jumat aku pasti menelepon, dan aku bilang setiap Jumat aku selalu menelepon. Kami berdua benar, maka percakapannya pasti panjang.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan logika. Itu janji yang diulang dua kali.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Janji yang diulang dua kali lebih kuat dari logika. Itu pelajaran minggu ini.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu menciptakan pelajaran itu sendiri lima detik lalu.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengambil giliran kedua. Raka menemaninya ke halaman—bukan untuk mendengar, karena jarak telepon gantung memang tidak mengizinkan siapa pun mendengar sisi lain; hanya untuk berdiri di tempat yang biasanya menjadi milik mereka berdua. Arga mengangkat gagang, dan Raka menghitung waktu dengan cara yang sudah hafal: empat menit basa-basi, dua menit kabar, lalu jeda."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Baik, Pak.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Latihannya berat. Tapi kami naik bersama—empat orang, satu kamar.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya. Makan teratur. Berat badan naik, katanya petugas.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "...",
+      "tone": "diam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pak, itu bukan—",
+      "tone": "tertahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya... akan kusampaikan. Salam juga untuk Ibu.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Halaman sore itu ramai dengan suara yang sama seperti setiap Jumat: sepatu yang menunggu, derit pagar yang dibuka petugas untuk antrean berikutnya, dan langkah-langkah yang berjalan pulang membawa kabar yang sudah disimpan rapi sebelum sampai di kamar. Arga meletakkan gagangnya perlahan—lebih lambat dari orang yang sedang terburu-buru, dan lebih hati-hati dari orang yang sedang marah. Di antara dua sikap itu ada satu ruang yang hanya dikenali oleh orang yang sudah lama berdiri di sebelahnya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Gagang kembali ke tempatnya empat menit kemudian. Arga berdiri memandang halaman sebentar, rahangnya tidak menegang—bukan pertanda baik, menurut pengalaman Raka; rahang yang justru santailah yang menyimpan kalimat yang sulit."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ada apa?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ayahku. Seperti biasa.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Seperti biasa yang mana? Yang biasanya singkat, atau yang biasanya membuatmu berdiri di halaman seperti ini?",
+      "tone": "mengamati"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamu membaca orang terlalu cepat untuk orang yang katanya tidak bertanya.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak bertanya isinya. Aku bertanya kenapa nadanya berubah.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Malam. Aku ceritakan malam.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Giliran Raka datang setelah Bima selesai—Bima turun dari antrean dengan mata berkaca-kaca yang ia klaim disebabkan angin halaman, dan Damar menepuk bahunya tanpa mengatakan apa pun, yang menurut Raka jauh lebih persuasif daripada kata-kata. Di telepon, ibunya menyapa seperti biasa: dua pertanyaan tentang makan, satu tentang tidur, dan satu tentang jahitan baju yang katanya sudah beres."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah, Bu. Tidak ada yang kurang.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Iya... jurnalnya masih jalan. Tidak bolong.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "...",
+      "tone": "diam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Baik, Bu. Nanti kubaca pelan-pelan.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kertasnya sama seperti biasa: satu lembar tipis, dilipat dua, sudutnya tidak meruncing karena ibunya selalu menekan lipatan dengan kuku sebelum mengirimnya. Yang berbeda hanya urutannya—biasanya pertanyaan dulu, lalu kabar; kali ini kabar dulu, lalu satu permintaan yang tidak pernah muncul di catatan mana pun sejak Januari."
+    },
+    {
+      "type": "paragraph",
+      "text": "Catatannya datang bersama roti bulan ini, seperti biasa dua baris, dan seperti biasa ditulis dengan tangan yang sama. Bedanya, kalimatnya kali ini tidak menanyakan hal yang sudah pasti."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "\"Anak ibu kelihatan menulis banyak. Tulis yang jujur—ibu baca dua kali.\"",
+      "tone": "membaca"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dua baris. Ibu kamu selalu dua baris. Itu prestasi konsistensi yang jarang.",
+      "tone": "mengintip"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak ada yang berubah dari jumlahnya. Yang berubah isinya.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maksudnya?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Biasanya dia menanyakan hal yang aku sudah kerjakan. Kali ini dia minta hal yang belum tentu bisa kutulis.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Orang tua punya radar yang tidak perlu mereka jelaskan. Mereka hanya mengirim dua baris dan membiarkan kita bingung sendiri.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ibu ku tidak pernah bingungkan aku. Dia bilang langsung: kurus, makan, telepon Minggu depan.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka kau beruntung. Ibu kamu tidak menulis; dia memerintah.",
+      "tone": "tenang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam Jumat kamar terasa lebih ramai dari biasanya karena semua orang baru selesai berbicara dengan rumahnya masing-masing—ada yang membawa energi, ada yang membawa diam, dan ada yang membawa catatan dua baris yang tidak bisa dijawab lewat telepon gantung."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu, setelah lampu bebas dan sebelum lampu padam, Arga duduk di tepi jendela—aturan baru memang melarang lampu setelah 21.30, bukan duduk sebelumnya—dan Raka duduk di kasur sebelahnya untuk pertama kalinya tanpa diminta."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Ayahku bertanya soalmu.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Soalku yang mana?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Soal kebiasaanmu menulis surat dua kali. Dia bilang, surat berikutnya boleh dua halaman—dari kamu, bukan dariku.",
+      "tone": "mengingat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu sapaan yang panjang untuk surat yang belum pernah kutulis.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan yang membuatmu berdiri di halaman tadi?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia bilang bulan depan ada urusan di kota. Kemungkinan dia mampir ke Ardamerta.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Mampir... untuk apa?",
+      "tone": "tertahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Melihat tempat anaknya tinggal. Seperti yang biasa dilakukan orang tua yang anaknya tidak pernah pulang.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan dia bertanya hal lain. Aku melihat wajahmu sebelum kamu menjawab 'baik, Pak' yang ketiga.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menatap jendela yang kini tidak boleh dibuka setelah separuh sepuluh. Jawabannya datang perlahan, seperti orang yang memilih kata agar tidak terlalu berat dan tidak terlalu ringan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia bertanya apakah di sini aku sudah punya yang menjaga aku.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan jawabanmu?",
+      "tone": "diam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku bilang: ada. Satu kamar, tiga orang, dan semuanya menjaga bergantian. Itu jawaban yang benar.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Benar, tapi bukan lengkap.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Lengkapnya baru akan kusampaikan kalau aku sudah tahu bentuknya. Menyampaikan setengah kebenaran ke orang yang membesarkanku lebih baik dari menyampaikan kebohongan—tapi lebih baik dari keduanya adalah tidak berbohong sama sekali.",
+      "tone": "berat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau dia datang dan melihat kita?",
+      "tone": "bertanya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka dia melihat dua taruna yang berteman seperti biasa. Dan kalau matanya lebih tajam dari itu... kita tidak melakukan apa pun yang membuatnya harus berhenti melihat.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu yakin?",
+      "tone": "mencari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak. Tapi aku yakin kalau kita panik sekarang, kita akan panik di depannya. Dan aku tidak akan membiarkan kepanikan kita menjadi hal pertama yang ia lihat.",
+      "tone": "keras"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dari arah pintu, suara Bima memotong percakapan dengan waktu yang sangat buruk atau sangat tepat, tergantung dari sisi mana orang menilai."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Ayahnya mau datang? Berarti ada kunjungan keluarga. Berarti kita harus membereskan kamar. Berarti aku harus menyembunyikan buku pemeriksaanku.",
+      "tone": "panik teratur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kenapa bukumu?",
+      "tone": "dari gelap"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Karena ayahnya akan melihat ada orang yang menyalin catatan pengasuh dengan tinta terbaik di kamar ini. Itu pertanyaan yang tidak bisa kujawab tanpa terdengar gila.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Kamu sudah gila sejak Januari. Buku itu hanya bukti visual.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tawa yang datang kemudian meredakan ruangan, tapi tidak menjawab pertanyaan yang baru saja berdiri di antara dua ranjang: dua rumah sekarang mengirim sinyal yang sama, dan sinyal itu tidak bisa dijawab dengan 'baik, Pak' selamanya. Pukul 21.30 lampu padam, dan untuk pertama kalinya sejak tingkat dua dimulai, Raka tidur dengan satu kalimat ibunya yang belum selesai dipikirkan di kepalanya."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; telapak tangan mulai membentuk kapalan baru",
+        "emotional": "Terganggu catatan ibu yang meminta kejujuran; khawatir kalau keluarga Arga datang",
+        "knowledge": [
+          "Ayah Arga kemungkinan mampir ke Ardamerta bulan depan",
+          "Ayah Arga menyapa Raka dan meminta surat dua halaman darinya",
+          "Catatan ibu Raka kini minta ditulis yang jujur"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Tegang tapi tidak panik; memilih kejujuran bertahap kepada ayahnya",
+        "knowledge": [
+          "Ayahnya bertanya apakah ada yang menjaga dirinya di sini",
+          "Raka mulai duduk di sebelahnya tanpa diminta"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat",
+        "emotional": "Panik teratur soal kunjungan keluarga; segera beralih ke kebersihan kamar",
+        "knowledge": [
+          "Ayah Arga kemungkinan datang berkunjung",
+          "Catatan ibu Raka berubah isinya"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; mengenali radar orang tua",
+        "knowledge": [
+          "Kedua keluarga pasangan utama mulai mengirim sinyal",
+          "Raka dan Arga mulai duduk bersebelahan di jendela"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Jumat 6 Agustus 2027: giliran telepon di pos halaman",
+      "Ayah Arga menyampaikan salam khusus untuk Raka dan meminta surat dua halaman darinya",
+      "Ayah Arga kemungkinan mampir ke Ardamerta bulan depan (urusan di kota)",
+      "Ayah Arga bertanya apakah ada yang menjaga Arga di akademi; Arga menjawab setengah kebenaran",
+      "Catatan ibu Raka kali ini berbunyi: 'Tulis yang jujur—ibu baca dua kali.'"
+    ],
+    "unresolved_threads": [
+      "Apakah ayah Arga benar-benar datang berkunjung?",
+      "Apa yang akan Raka tulis (atau tidak tulis) untuk ibunya?",
+      "Bagaimana reaksi keluarga saat melihat kedekatan mereka?",
+      "Apa isi 'kebenaran lengkap' yang belum bisa Arga sampaikan?"
+    ],
+    "changes": [
+      "Tekanan keluarga resmi masuk: dua rumah mulai memperhatikan",
+      "Thread kunjungan keluarga dibuka",
+      "Raka dan Arga mulai duduk bersebelahan—proximitas fisik yang tenang dan disengaja"
+    ]
+  },
+  "end_note": null,
+  "word_count": 1005,
+  "created_at": "2026-12-15T15:30:00+07:00",
+  "updated_at": "2026-12-15T15:30:00+07:00"
+}

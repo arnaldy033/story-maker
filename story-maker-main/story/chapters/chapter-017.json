@@ -1,0 +1,413 @@
+{
+  "id": "chapter-017",
+  "number": 17,
+  "title": "Satu Set Lagi",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-04",
+    "day_label": "Rabu",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, lapangan halang rintang, gudang alat, dan Kamar 7",
+    "elapsed_since_previous": "Dua hari setelah Bab 16"
+  },
+  "pov": "Raka",
+  "summary": "Latihan halang rintang tingkat dua menguras tenaga Kamar 7 dan memperlihatkan perkembangan fisik yang mulai nyata. Telapak tangan Raka lecet karena tali, dan Arga membantu membalutnya di gudang alat—sebuah perhatian yang hampir tertangkap petugas. Malamnya keduanya membicarakan insiden itu tanpa sepakat, lalu menemukan bentuk kejujuran yang bisa mereka pegang bersama.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Rabu pagi, lapangan halang rintang berubah menjadi tempat paling ramai di Ardamerta. Tali panjang, dinding kayu, parit kering, dan empat pos pemeriksaan berdiri seperti daftar pertanyaan yang tidak bisa dijawab dengan kata."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Dinding itu tingginya dua setengah meter. Aku tinggi satu tujuh puluh. Selisihnya tidak manusiawi.",
+      "tone": "mengukur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Selisihnya satu setengah meter. Dindingnya tidak naik; kau yang harus.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalimat itu terdengar seperti motivasi sampai kutanyakan siapa yang mengucapkannya.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Fokus. Satu set lagi sebelum giliran.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Semua orang di kamar ini selalu berkata satu set lagi. Set itu tidak pernah selesai.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat giliran dinding, Arga berdiri di sisi bawah sebagai tumpuan—kaki kanan ditekuk, telapak tangan terbuka seperti pijakan yang tidak bisa mengeluh. Bima menolak pada awalnya, lalu menerima, lalu menyesal karena tangan Arga tidak bergeming sedikit pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kakiku tidak sampai.",
+      "tone": "terengah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka jangan menunggu kaki. Dorong.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu bicara seperti dindingnya yang salah.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dinding tidak punya pilihan. Kamu punya.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua menit lagi kita jadi penonton resmi.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tali panjat adalah pos kedua. Raka naik dengan dua tarikan pertama yang bersih, lalu tali bergeser di tangannya—tangan yang belum sepenuhnya terbiasa dengan simpul kasar setelah lima bulan latihan yang lebih ramah. Kulit di telapak robek sedikit, dan ia turun tanpa memberi tahu siapa pun."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tanganmu.",
+      "tone": "singkat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tidak apa-apa. Lanjut giliranmu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku tidak bertanya apa-apa. Aku melihat.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga menyelesaikan gilirannya dengan dinding yang dilompati tanpa jeda, turun, dan berjalan lurus ke arah Raka tanpa melihat pos berikutnya. Bima mengomentari hal itu dengan suara yang hanya didengar oleh Damar, dan Damar menjawabnya dengan satu kalimat yang membuat Bima diam selama tiga puluh detik—durasi terpanjang minggu itu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga puluh detik kau membuatku diam. Apa yang barusan kau katakan?",
+      "tone": "tidak percaya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku bilang: biarkan. Orang yang mengurus tangan orang lain biasanya tahu alasannya lebih baik dari yang punya tangan.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu lagi-lagi terdengar seperti diagnosis.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Maka catat, jangan tanya.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Selesai latihan, gudang alat menjadi tempat paling sepi di kawasan—tempat tali digulung, karung dipasang ulang, dan perban lapangan disimpan di dalam kotak besi berdebu. Arga membuka kotak itu tanpa meminta izin, mengambil kain, dan menarik tangan Raka ke atas meja kayu dengan satu gerakan yang tidak menyisakan ruang untuk membantah."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku bisa membalut sendiri.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tangan kanan. Kau tangan kanan. Balut sendiri dengan tangan yang sama yang terluka itu, coba.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu selalu punya jawaban untuk semuanya.",
+      "tone": "mengeluh kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Hanya untuk hal yang tidak perlu diperdebatkan.",
+      "tone": "fokus pada kain"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pergelangan itu dibalut rapi—bukan balutan yang terburu-buru, melainkan yang menunggu jeda di antara lilitan. Ruang gudang sunyi kecuali bunyi kain yang ditarik, dan untuk beberapa detik aturan satu barisan di luar kamar terasa seperti milik gedung lain."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau petugas lewat sekarang...",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka ia melihat dua taruna merawat luka. Itu yang terjadi.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu bukan yang akan ia tulis.",
+      "tone": "dingin"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka kita tidak memberinya alasan untuk menulis apa pun selain itu.",
+      "tone": "tegas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pintu gudang terbuka. Pengasuh tingkat satu—masih memakai kemeja yang sama seperti Januari—berdiri di ambang dengan tangan di pinggang. Tidak ada teriakan, tidak ada teguran panjang. Ia hanya memandang dua taruna di meja kayu, kain di tangan Arga, dan tangan Raka yang terangkat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Perban ada di kamar mandi. Kalau perlu.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kamar mandi tidak punya kain bersih, Pak. Gudang yang punya.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Pengasuh",
+      "text": "Maka selesaikan di sini. Singkat.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ia pergi tanpa menutup pintu—terbuka lebar, cahaya sore masuk memotong lantai gudang menjadi dua bagian. Arga tidak mempercepat tangannya, dan Raka tidak menarik tangannya. Pengasuh tidak melihat yang bukan terjadi, dan mereka tidak memberi yang bukan untuk dilihat."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dia melihat kita.",
+      "tone": "setelah pintu menjauh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia melihat tangan yang dibalut.",
+      "tone": "melipat kain"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Orang seperti dia tidak berhenti di permukaan.",
+      "tone": "tajam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka biarkan dia berpikir sepuasnya. Kita yang tahu isi pikirannya tidak benar.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan kalau isinya benar—bukan soal tangan, soal yang lain?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga berhenti melipat. Untuk pertama kalinya sejak pintu terbuka, matanya bergerak dari kain ke wajah Raka, dan jawabannya datang tanpa jeda yang bisa dipakai untuk menarik kembali pertanyaan itu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka isinya benar. Dan kita tetap di sini, di bawah aturan yang sama, tanpa bersembunyi dari hal yang tidak kita lakukan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kita tidak melakukan apa-apa di ruang ini.",
+      "tone": "menegaskan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tepat. Maka tidak ada yang perlu ditutupi—hanya yang perlu dijaga.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu, setelah latihan panjang dan aturan yang kembali menuntut waktunya, Kamar 7 berkumpul dalam gelap yang sama seperti dua malam sebelumnya. Bima melaporkan hasil pengamatan resminya bahwa dinding halang rintang tidak bertambah tinggi sejak Senin, dan Damar menyampaikan bahwa pengamatan itu satu-satunya pengamatan Bima yang tidak berguna minggu ini."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Hari ini aku naik tali sampai tiga meter. Tiga!",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tingginya lima meter.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka tiga dari lima itu keenam puluh persen. Aku lulus dengan nilai baik.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Itu bukan cara kerja penilaian.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Di kamar ini, penilaian ditentukan oleh siapa yang paling cepat berhenti mengeluh. Dan hari ini aku yang paling lambat. Artinya aku menang.",
+      "tone": "bangga"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Logika itu akan kubantah besok pagi, ketika aku tidak mengantuk.",
+      "tone": "mengantuk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum lampu padam, Raka menulis satu baris tentang tangan yang dibalut dan pintu yang tidak ditutup. Ia menutup buku tepat pukul 21.30—aturan itu kini sudah menjadi jam di kepalanya—dan di seberang kamar, Arga menyelipkan amplop ayahnya kembali ke saku dengan urutan yang sama seperti biasa: dilipat, disimpan, tidak ditahan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pukul 21.30 lampu padam, dan kamar kembali menjadi ruang tanpa cahaya yang menunggu siapa pun selesai bicara—aturan yang kini sudah dipatuhi tanpa satu pun yang perlu diingatkan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Di gelap, percakapan terakhir malam itu hanya empat baris—dan keempatnya tidak perlu diulang besok pagi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Besok tangannya apa-apa?",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tanganmu, maksudmu.",
+      "tone": "membetulkan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Itu yang kutulis tadi. Tapi tidak kubacakan.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka besok bacakan.",
+      "tone": "datar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tidak ada percakapan panjang malam itu, dan tidak ada yang perlu. Tangan Raka sudah terbalut, pintu gudang sudah terbuka lebar tanpa satu pun yang terlihat jatuh, dan aturan yang mengamati mereka tidak punya satu pun baris yang cocok dengan apa yang benar-benar terjadi—dua orang yang saling menjaga, di tempat yang tidak mengizinkan mereka menjaga."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Telapak tangan kanan lecet karena tali panjat, dibalut Arga di gudang alat",
+        "emotional": "Tegang dengan pengawasan pengasuh tapi tidak mundur; mulai menimbang apa yang perlu dijaga",
+        "knowledge": [
+          "Pengasuh melihatnya dan Arga di gudang alat tanpa menutup pintu",
+          "Arga tidak menganggap perhatiannya sebagai sesuatu yang perlu ditutupi"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat; melewati halang rintang tanpa jeda; tangan membalut dengan tenang",
+        "emotional": "Teguh dan terbuka; menjawab langsung pertanyaan tersirat Raka",
+        "knowledge": [
+          "Pengasuh mengamati mereka berdua",
+          "Raka khawatir isi pikiran pengasuh 'benar'"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; mencapai tiga meter dari lima meter tali panjat",
+        "emotional": "Bangga pada kemajuan kecil; tetap menjadi penyangga kamar",
+        "knowledge": [
+          "Arga langsung mengurus tangan Raka setelah latihan",
+          "Pengasuh menemui mereka berdua di gudang alat"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; meminta Bima tidak menanyakan hal yang jelas",
+        "knowledge": [
+          "Kedekatan Raka-Arga mulai terlihat oleh petugas",
+          "Raka menulis jurnal tetap tepat waktu lampu padam"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Latihan halang rintang tingkat dua termasuk dinding dua setengah meter dan tali panjat lima meter",
+      "Telapak tangan Raka lecet karena tali; Arga membalutnya di gudang alat",
+      "Pengasuh menemui mereka berdua di gudang alat dan tidak menutup pintu",
+      "Arga menjawab langsung: yang perlu dijaga, bukan ditutupi"
+    ],
+    "unresolved_threads": [
+      "Apa yang akan ditulis atau dilaporkan pengasuh setelah melihat mereka di gudang?",
+      "Apakah pengawasan pada kedekatan mereka meningkat?",
+      "Kapan ayah Arga menelepon di pekan ini?",
+      "Bagaimana reaksi keluarga saat mengetahui kedekatan mereka?"
+    ],
+    "changes": [
+      "Kedekatan Raka-Arga untuk pertama kalinya tertangkap pengamatan petugas",
+      "Percakapan tersirat tentang 'apa yang benar-benar terjadi' mulai diucapkan terang-terangan",
+      "Perkembangan fisik tokoh ditampilkan lewat latihan (masih tahap awal sesuai bagian 6.2)"
+    ]
+  },
+  "end_note": null,
+  "word_count": 919,
+  "created_at": "2026-12-15T15:05:00+07:00",
+  "updated_at": "2026-12-15T15:05:00+07:00"
+}

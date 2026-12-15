@@ -1,0 +1,392 @@
+{
+  "id": "chapter-021",
+  "number": 21,
+  "title": "Dua Regu",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-09",
+    "day_label": "Senin",
+    "time_start": "04:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta dan jalur latihan Kertamukti",
+    "elapsed_since_previous": "Sehari setelah Bab 20"
+  },
+  "pov": "Raka",
+  "summary": "Hari pertama latihan lapangan tiga hari dimulai dengan pembagian regu yang sengaja memisahkan Kamar 7: Raka dan Bima di Regu Merah, Arga dan Damar di Regu Biru. Regu Merah mendapat rute paling panjang di Kertamukti, dan Raka harus memimpin navigasi tanpa suara Damar dan tanpa Arga di sebelahnya.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pukul 04.00, Kamar 7 dibangunkan oleh peluit yang tidak peduli bahwa kamar ini dua jam sebelumnya baru saja mematuhi lampu padam. Gelap masih penuh di luar jendela, dan belum ada satu pun yang sempat mengeluh sebelum Bima melakukannya untuk semua orang."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jam empat. Mereka mematikan lampu kita jam sembilan tiga puluh, lalu membangunkan kita jam empat. Orang yang merancang jadwal ini jelas tidak pernah tidur di kamar kita.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Orang yang merancang jadwal itu sudah bangun sejak jam tiga. Kita yang kalah cepat.",
+      "tone": "dari kasur sebelah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalah cepat, atau tidak disuruh?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dua-duanya bisa benar. Yang tidak bisa adalah tetap di kasur.",
+      "tone": "sudah duduk"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ransel diperiksa satu per satu di bawah cahaya senter: tidak ada ponsel, tidak ada makanan di luar jatah, tidak ada yang tidak tercatat. Buku pemeriksaan Bima masuk ransel terakhir, diselipkan di antara dua kaus. Aturan kamar menyebut buku itu hanya perlu ditutup saat ada tamu; di lapangan, menurut Bima, tidak ada tamu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aturan kamar bilang buku ditutup saat ada tamu.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aturan kamar juga bilang yang tidak tahu diam. Buku itu tahu terlalu banyak, Bima.",
+      "tone": "menutup ransel"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka itu gunanya dibawa—supaya yang tahu ikut hadir.",
+      "tone": "meyakinkan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Apel pembagian regu berlangsung pukul 04.30 di lapangan yang masih gelap, dengan daftar dibacakan tanpa jeda dan tanpa ruang untuk pertanyaan. Regu Merah: Raka, Bima, Yusuf, Tegar, dan dua taruna dari kamar empat. Regu Biru: Arga, Damar, Hendra, dan empat taruna lain. Kamar 7 terbelah dua oleh satu kalimat yang diucapkan seperti cuaca."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamar kita dipisah?",
+      "tone": "kecil"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Kamar tidak ikut latihan. Regu yang ikut.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Petugas Pendidikan",
+      "text": "Di kamar, kalian sudah teruji bersama. Di lapangan, kalian harus teruji tanpa kamar.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Satu barisannya ditunda tiga hari.",
+      "tone": "pada Raka"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ditunda. Tidak dibatalkan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Jangan mengeluh sebelum ranselnya selesai diperiksa, Bima.",
+      "tone": "lewat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Aku tidak mengeluh. Aku mencatat.",
+      "tone": "cepat"
+    },
+    {
+      "type": "paragraph",
+      "text": "Truk bak terbuka membawa enam regu keluar gerbang sebelum fajar, dan Bima duduk membelakangi angin di sebelah Raka. Tanpa Damar di ruang yang sama, ia berbicara dua kali lebih cepat dari biasanya—sebuah matematika yang sejak Januari hanya dipahami oleh satu orang di kamar itu."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Damar di regu Biru. Aku kehilangan pendengar resmiku.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku masih mendengar.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu justru masalahnya. Kamu mendengar tapi jarang menjawab—jadi aku tidak pernah tahu mana yang pantas dijawab dan mana yang cukup didengar sampai lewat.",
+      "tone": "jujur"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau ragu, jangan. Itu aturan Damar.",
+      "tone": "menatap jalan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu mulai terdengar seperti dia. Ini minggu yang aneh.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "paragraph",
+      "text": "Jalur masuk kawasan latihan di Kertamukti berupa jalan setapak kebun yang menanjak pelan di antara tanaman pinus muda. Pos pertama adalah navigasi buta: peta, mata arah, dan kompas yang menggantung di leher Raka sejak apel. Ia membaca peta dengan jeda yang terukur—garis kontur, dua setapak bercabang, satu titik air—lalu menunjuk arah tanpa meminta pendapat. Sejak Januari orang-orang sudah belajar bahwa keraguan Raka selalu datang sebelum keputusan, bukan sesudahnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yusuf",
+      "text": "Yakin arahnya ini?",
+      "tone": "ragu"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Setengah yakin. Setengahnya lagi kita buktikan di pos dua.",
+      "tone": "menyodorkan peta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tengah pagi, di persimpangan pohon pinus tua, Regu Biru berjalan di jalur berlawanan. Aturan lapangan menutup komunikasi antar-regu—semuanya lewat petugas. Jadi yang terjadi hanya ini: Raka berhenti dua langkah, Arga menoleh pada saat yang sama, dan satu tarikan napas berjalan di antara dua barisan sebelum keduanya bergerak lagi tanpa suara."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Jangan melambai. Melihat tidak dilarang, tapi melambai itu setengah pelanggaran.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku tidak melambai.",
+      "tone": "jalan terus"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Matamu melambai. Dan bagian itu paling susah dibuktikan.",
+      "tone": "yakin"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pos dua adalah titik air tempat regu-regu beristirahat bergantian. Hendra—suaranya yang paling keras sejak apel, dan salah satu dari dua taruna kamar sebelah yang menunjuk Kamar 7 dengan dagu di mess minggu lalu—lewat membawa botol kosong, lalu berhenti lebih lama dari yang dibutuhkan seseorang yang sedang mencari air."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Hendra",
+      "text": "Rute Merah sampai ke kali. Rute Biru cuma bukit. Petugasnya sedang apa, ya, sampai membagi seperti itu.",
+      "tone": "berdiri di atas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kalau mau tukar rute, sampaikan lewat petugas. Itu aturannya.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Hendra",
+      "text": "Bukan mau tukar. Cuma mau tahu—regu yang rutenya paling panjang kok kelihatannya santai saja.",
+      "tone": "santai"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Karena kami baru sampai pos dua. Nilainya baru bisa dinilai sore—kalau kau sempat lewat lagi.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Hendra",
+      "text": "Sore nanti.",
+      "tone": "pergi"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Orang itu suaranya keras sejak apel. Bahkan Damar tidak separah itu.",
+      "tone": "mengamati punggung Hendra"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Orang itu sedang mengingat kita. Itu bukan hal baru sejak Januari.",
+      "tone": "menutup botol"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bivak malam pertama didirikan di tepi Kali Kertamukti menjelang sore. Tenda-tenda berjajar menurut nomor regu, dan Merah serta Biru hanya dipisah satu lorong tali—cukup dekat untuk mendengar, cukup jauh untuk berpura-pura tidak mendengar."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tidur bersebelahan dengan orang yang tadi siang menyindir kita. Inilah yang dinamakan keduanya dekat dan tidak sedang berteman.",
+      "tone": "memukul patok tenda"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Justru bagus. Sindiran yang dekat lebih susah dipalsukan daripada yang jauh.",
+      "tone": "memasang terpal"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu bukan kenyamanan, itu hukuman dengan jarak tempuh pendek.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Tali belakangnya belum dikunci, Bima.",
+      "tone": "lewat di lorong"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu memeriksa tenda kami dari regu lain?",
+      "tone": "terkejut"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Aku memeriksa tali. Kebetulan tenda kalian yang saya lewati.",
+      "tone": "jalan terus"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kebetulan yang sangat selektif.",
+      "tone": "kepada Raka"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum jam tidur lapangan, Raka menulis jurnal di bawah senter kecil. Aturan lampu padam 21.30 tidak berlaku di bivak—petugas yang menentukan jam tidurnya sendiri—tapi kebiasaannya sudah berdiri tanpa perlu diatur lagi: satu halaman, ditulis sebelum kepala menyentuh bantal. Dari balik dinding tenda yang hanya dipisah selapis kain, suara Arga terdengar lebih dekat daripada siang tadi."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ini jendela kita yang baru.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Jendelanya tidak bisa dibuka.",
+      "tone": "dari tenda sebelah"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Tapi dua puluh menitnya masih ada.",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka pakai. Besok penyeberangan—tidak ada dua puluh menit setelah air.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu tahu besok ada penyeberangan dari siapa?",
+      "tone": "berbisik"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dari peta sama yang kamu baca. Aku baca dua kali—kebiasaan keluarga.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelumnya, ketua regu memberi pengarahan singkat: pos keempat besok adalah titik penyeberangan, dan semua alat wajib dibawa utuh sampai titik pengesahan akhir. Tidak ada yang menyebut kehilangan sebagai kemungkinan—di lapangan, kata itu dianggap membawa kabar buruk masuk ke dalam tenda."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam pertama di luar kawasan ditutup dengan suara kali yang jauh dan derit tenda yang tidak berhenti. Kompas menggantung di leher Raka sebelum ia menyelipkannya ke dalam kantong dada. Dari tenda sebelah terdengar Bima menghitung berapa kali kata penyeberangan disebut petugas siang tadi—dan angka terakhir yang ia catat sebelum tidur, tanpa perlu dibuka bukunya, adalah tujuh belas."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat; telapak membentuk kapalan; memimpin navigasi dengan kompas di leher",
+        "emotional": "Tenang memimpin regu; menerima pemisahan dengan komitmen 'ditunda, tidak dibatalkan'",
+        "knowledge": [
+          "Kamar 7 terbelah: Raka-Bima di Regu Merah, Arga-Damar di Regu Biru",
+          "Komunikasi antar-regu hanya lewat petugas",
+          "Rute Merah paling panjang: setapak Kertamukti hingga penyeberangan Kali Kertamukti",
+          "Hendra dari kamar sebelah (penggosip Bab 19) berada di Regu Biru"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Tenang; membaca rute dua kali sebelum tidur",
+        "knowledge": [
+          "Rute Regu Merah termasuk penyeberangan besok",
+          "Satu barisan dengan Raka ditunda tiga hari oleh pembagian regu"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; kelelahan perjalanan hari pertama",
+        "emotional": "Cemas kehilangan Damar sebagai pendengar; tetap komedik",
+        "knowledge": [
+          "Membawa buku pemeriksaan ke lapangan",
+          "Hendra adalah taruna kamar sebelah yang menunjuk Kamar 7 di mess"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; masih memeriksa tali Kamar 7 dari regu lain",
+        "knowledge": [
+          "Rencana rute Merah",
+          "Bima belum mengunci tali belakang tenda"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Latihan lapangan tiga hari dimulai Senin 9 Agustus 2027, bangkit 04.00",
+      "Pembagian regu sengaja memisahkan Kamar 7: Merah (Raka, Bima) dan Biru (Arga, Damar)",
+      "Aturan lapangan: komunikasi antar-regu hanya lewat petugas",
+      "Bivak malam pertama di tepi Kali Kertamukti; tenda Merah dan Biru bersebelahan",
+      "Hendra memimpin de facto Regu Biru dan mulai menekan Regu Merah"
+    ],
+    "unresolved_threads": [
+      "Penyeberangan Kali Kertamukti besok dan kondisi kompas Regu Merah",
+      "Sindiran Hendra dan kemungkinan tuduhan lebih besar",
+      "Kunjungan ayah Arga bulan ini",
+      "Surat dua halaman Raka untuk ibunya"
+    ],
+    "changes": [
+      "Kesepakatan 'satu barisan di luar kamar' (Bab 20) ditunda aturan lapangan",
+      "Bima tanpa Damar: Raka jadi pendengar sekaligus lawan bicara",
+      "Benang gosip Bab 19 berlanjut lewat Hendra di arena baru antar-regu"
+    ]
+  },
+  "end_note": null,
+  "word_count": 937,
+  "created_at": "2026-12-15T17:00:00+07:00",
+  "updated_at": "2026-12-15T17:00:00+07:00"
+}

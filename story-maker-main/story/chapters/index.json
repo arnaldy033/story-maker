@@ -118,7 +118,70 @@
       "number": 16,
       "title": "Aturan Baru",
       "file": "chapter-016.json",
-      "status": "draft"
+      "status": "published"
+    },
+    {
+      "id": "chapter-017",
+      "number": 17,
+      "title": "Satu Set Lagi",
+      "file": "chapter-017.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-018",
+      "number": 18,
+      "title": "Dua Baris yang Berubah",
+      "file": "chapter-018.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-019",
+      "number": 19,
+      "title": "Bukan Kebetulan",
+      "file": "chapter-019.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-020",
+      "number": 20,
+      "title": "Aturan Main",
+      "file": "chapter-020.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-021",
+      "number": 21,
+      "title": "Dua Regu",
+      "file": "chapter-021.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-022",
+      "number": 22,
+      "title": "Yang Tenggelam",
+      "file": "chapter-022.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-023",
+      "number": 23,
+      "title": "Sebelum Semua Pulang",
+      "file": "chapter-023.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-024",
+      "number": 24,
+      "title": "Hari Setelah Lapangan",
+      "file": "chapter-024.json",
+      "status": "published"
+    },
+    {
+      "id": "chapter-025",
+      "number": 25,
+      "title": "Dua Telepon dan Satu Jawaban",
+      "file": "chapter-025.json",
+      "status": "published"
     }
   ]
 }

@@ -1,0 +1,427 @@
+{
+  "id": "chapter-025",
+  "number": 25,
+  "title": "Dua Telepon dan Satu Jawaban",
+  "subtitle": null,
+  "arc_id": "arc-01",
+  "status": "published",
+  "timeline": {
+    "story_date": "2027-08-13",
+    "day_label": "Jumat",
+    "time_start": "05:00",
+    "time_end": "21:45",
+    "location": "Asrama Ardamerta, pos telepon halaman, dan Kamar 7",
+    "elapsed_since_previous": "Sehari setelah Bab 24"
+  },
+  "pov": "Raka",
+  "summary": "Jumat telepon membawa dua kabar besar: ibu Raka menerima surat dua halamannya di hari yang sama dan menanggapi isinya dengan satu pertanyaan yang tidak bisa dijawab lewat telepon gantung, sementara ayah Arga mengonfirmasi tanggal kedatangannya minggu depan—dan meminta bertemu Raka secara khusus. Kamar 7 menutup pekan dengan satu pertanyaan yang belum terjawab: bagaimana menyampaikan yang lengkap kepada orang yang hanya punya lima menit.",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pos telepon Jumat pagi lebih sepi dari biasanya—antrean yang biasanya mulai pukul tujuh kini sudah habis sebelum delapan, dan petugas yang menghitung menit dengan tatapan seperti biasa hanya perlu menghitung tiga orang. Bima mengambil giliran pertama, Damar kedua, dan dua orang terakhir berdiri di halaman dengan urutan yang tidak perlu disusun: Arga lebih dulu, Raka menemaninya, seperti biasanya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Tiga menit hari ini. Ibu bilang aku bicara terlalu cepat—katanya suaraku seperti orang mengejar truk.",
+      "tone": "turun dari telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Dan kamu mengejar apa sampai suaramu begitu?",
+      "tone": "mengambil giliran"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Makan siang. Mess sudah tutup waktu aku sampai tadi. Itu pengejaran yang sah.",
+      "tone": "membela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Ibu kamu benar. Pergi makan sebelum kau benar-benar mengejar truk sungguhan.",
+      "tone": "menutup pintu telepon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Arga mengangkat gagang untuk telepon keduanya, dan Raka berdiri di tempat biasanya—satu langkah di belakang, di luar jangkauan suara telepon gantung yang memang tidak pernah cukup panjang untuk didengar orang lain. Empat menit basa-basi, dua menit kabar, lalu jeda yang sudah hafal Raka dihitung dari arah rahangnya."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Baik, Pak. Latihan lapangan selesai kemarin—tiga hari, tanpa kembali ke asrama.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Bukan. Tidak ada yang terluka. Alat saja yang hilang—sudah dilaporkan dan selesai.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "...",
+      "tone": "mendengar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sabtu depan? Sabtu dua puluh, Pak? Tapi katanya urusan di kota baru minggu depan.",
+      "tone": "menegakkan badan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Iya... akan kusampaikan ke kamar. Dan ke dia juga.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Pak—soal itu. Dia ada di sini sekarang, di belakangku. Mau kusambungkan? Tidak... tidak bisa, ya. Maka kusampaikan sendiri.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gagang kembali ke tempatnya dengan bunyi yang lebih pelan dari biasanya. Arga berdiri sebentar menghadap halaman—bukan berdiri mematung seperti kemarin-minggu lalu, melainkan berdiri dengan napas yang sedang menyusun kalimat. Ketika ia berbalik, matanya langsung ke Raka, tanpa basa-basi pembuka."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Sabtu dua puluh. Ayahku datang ke Ardamerta—urusannya dimajukan, jadi dia bisa mampir Sabtu depan, sebelum tengah hari.",
+      "tone": "langsung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sabtu depan. Sepuluh hari lagi.",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Delapan. Dan dia minta satu hal tambahan yang tidak kuduga.",
+      "tone": "ragu"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Apa?",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia minta bertemu kamu. Sendirian—bukan di depan kamar, di tempat yang boleh ia datangi sebagai orang tua. Ruang tamu pengasuh, katanya, kalau mengizinkan.",
+      "tone": "menatapnya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "...",
+      "tone": "diam"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Dia bilang: 'Saya sudah baca surat yang dia tulis untuk ibunya—dari cerita Arga, saya tahu isinya sebagian. Saya ingin bertemu orangnya.'",
+      "tone": "mengulang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu ceritakan surat ibuku ke ayahmu?",
+      "tone": "naik satu nada"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku ceritakan bahwa kamu sedang belajar menulis jujur untuk keluargamu sendiri. Itu saja. Sisanya dia simpulkan—dan kesimpulannya sudah terlanjur dia bawa ke Sabtu depan.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Jadi sekarang aku harus berdiri di depan ayahmu dan menjelaskan diriku yang baru dikirim dua halaman ke ibuku.",
+      "tone": "menahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Tidak menjelaskan. Hanya bertemu. Ada bedanya besar, dan aku sudah memintanya—pertemuan pertama tidak perlu menjadi ujian.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kamu meminta itu ke ayahmu sendiri? Di telepon tadi?",
+      "tone": "mencari"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Aku bilang: kalau Bapak datang, saya akan ada di sini bersama kamar saya. Bapak boleh melihat saya seperti biasa. Dan saya minta Bapak melakukan hal yang sama untuk Raka—melihat, bukan menguji. Dia setuju. Itu bagian yang tidak kuduga.",
+      "tone": "pelan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Di belakang mereka, halaman kembali sepi seperti ketika mereka tiba—pagi Jumat yang biasa, dengan sepatu yang menunggu dan derit pagar yang sudah berhenti berbunyi. Tidak ada yang menunjuk ke arah mereka, tidak ada bisikan yang mengikuti; sejak latihan lapangan, perhatian orang lain terhadap Kamar 7 seolah ikut ikut berkurang bersama kabar bahwa mereka pulang membawa catatan, bukan prestasi. Perhatian yang berkurang itu, entah bagaimana, membuat percakapan di halaman terasa lebih mudah diselesaikan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mereka berdiri di halaman dengan antrean yang sudah habis dan telepon yang sudah selesai, dan Raka menyadari sesuatu yang lebih aneh dari pertemuan yang menanti: selama percakapan itu, tidak satu pun dari mereka menurunkan suara, tidak ada yang menoleh memastikan siapa yang mendengar, dan tidak ada kalimat yang perlu ditelan setengah. Aturan satu barisan di luar kamar berdiri utuh di antara mereka, dan untuk pertama kalinya aturan itu terasa seperti pakaian yang memang sudah pas sejak awal."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan ibuku? Teleponnya belum masuk—dia baru menerima suratku kemarin sore.",
+      "tone": "berjalan kembali"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Kantong Kamis sore. Sampai rumahmu kapan?",
+      "tone": "menghitung"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Kalau ibuku yang ambil sendiri ke kantor pos—sore kemarin juga bisa. Dia memang tidak pernah menunggu kantong diantar.",
+      "tone": "hampir senyum"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Maka dia sudah membacanya. Dan kamu masih berdiri di sini menunggu telepon.",
+      "tone": "datar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Aku berdiri di sini menemanimu. Teleponnya urusan antrean.",
+      "tone": "tegas"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Antrean yang sudah habis sejak setengah jam lalu.",
+      "tone": "menunjuk pos yang kosong"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Maka berdirinya sudah selesai. Kita kembali.",
+      "tone": "berbalik duluan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Telepon ibunya datang bukan lewat antrean, melainkan lewat petugas yang memanggil namanya di mess siang itu: ibu Raka menelepon dari rumah, menunggu giliran balik setelah surat sampai kemarin sore. Lima menit, katanya petugas—dan lima menit itu, untuk pertama kalinya, terasa sangat pendek."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Sudah ibu terima. Kemarin sore—ibu ambil sendiri, seperti biasa.",
+      "tone": "ke telepon"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sudah ibu baca, Bu?",
+      "tone": "menggenggam gagang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Dua kali. Yang pertama ibu baca cepat, supaya tahu kamu sehat. Yang kedua ibu baca pelan—supaya tahu kamu sedang apa.",
+      "tone": "tenang"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Lalu...?",
+      "tone": "menunggu"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Lalu ibu hanya mau bertanya satu. Tapi pertanyaan ini tidak pantas lewat telepon yang didengar petugas di sebelahmu.",
+      "tone": "pelan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Apa pertanyaannya, Bu? Aku akan tulis jawabannya.",
+      "tone": "cepat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Jangan ditulis dulu. Sabtu depan ibu kirim roti—pertanyaannya ikut di bawahnya. Kamu jawab di sana, pakai tanganmu sendiri, dua halaman kalau perlu. Telepon ini hanya untuk memastikan suratmu sampai—dan ternyata sampai dengan selamat.",
+      "tone": "hangat"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Sabtu depan... Bu, Sabtu depan rumah sibuk, aku juga—",
+      "tone": "tertahan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Ibu Raka",
+      "text": "Sibuk di mana pun, roti tetap sampai. Ibu kirim ke pos, seperti biasa. Sambut baik-baik tamunya, Nak—siapa pun yang datang hari itu.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ruang telepon di sekelilingnya berjalan normal tanpa memperhatikannya: Bima sudah pergi ke mess, petugas menyiapkan antrean siang, dan satu taruna lain menunggu giliran sambil menatap langit yang mulai cerah. Bagi orang-orang itu, panggilan lima menit hanyalah rutinitas Jumat; bagi Raka, panggilan itu mengubah bentuk Sabtu depan dari tanggal kosong menjadi satu hari dengan nama di dalamnya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Gagang kembali ke tempatnya, dan Raka berdiri beberapa detik lebih lama di ruangan yang sama sekali tidak punya hubungan dengan pertanyaan ibunya. Sabtu depan. Ibu berkata sambut baik-baik tamunya, siapa pun yang datang—dan satu-satunya tamu yang diketahui datang hari itu adalah ayah Arga. Ibu Raka tidak tahu itu, atau tahu lebih banyak dari yang ia ucapkan; kedua kemungkinan berdiri di antara gagang telepon dan halaman yang berangin."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kamu berdiri di telepon kosong selama tiga puluh detik. Apa katanya?",
+      "tone": "menghampiri"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Ibu menerima suratku. Dua kali baca, seperti janjinya. Lalu dia menutup telepon dengan pertanyaan yang tidak disebutkan.",
+      "tone": "berjalan"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Itu ibumu atau petugas intel? Pertanyaan yang tidak disebutkan itu wujud penyiksaan paling rapi yang pernah kudengar.",
+      "tone": "mengeluh"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Raka",
+      "text": "Dan ayahnya datang Sabtu depan. Meminta bertemu aku sendirian.",
+      "tone": "masuk kamar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "...Sabtu depan. Dua pertanyaan yang tidak disebutkan, satu pertemuan yang diumumkan—dan kamar ini tidak punya agenda sama sekali. Rapat kamar. Sekarang.",
+      "tone": "berbalik ke Damar"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Malam. Lampu bebas jam lima—kita rapat setelah makan malam, dengan agenda yang tidak ditulis di kertas mana pun.",
+      "tone": "dari kasurnya"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Kenapa tidak boleh ditulis?",
+      "tone": "kecewa"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Karena ada orang tua yang datang, bukan petugas yang memeriksa. Kamar ini menyambut, bukan mempertahankan.",
+      "tone": "menutup"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kamar terasa lebih ramai dari biasanya karena semua orang membawa kabar dari teleponnya masing-masing, dan untuk pertama kalinya kabar itu bertemu di satu ruangan tanpa perlu dijemput: dua orang tua yang menunggu, dua pertanyaan yang belum lahir, dan satu kamar yang sudah terbiasa menyelesaikan hal-hal yang tidak tertulis di aturan mana pun."
+    },
+    {
+      "type": "paragraph",
+      "text": "Malam itu rapat kamar kedua berlangsung tanpa agenda tertulis, dengan satu topik yang mengalir sendiri: Sabtu dua puluh, ruang tamu pengasuh, dan dua pertanyaan yang menunggu dari dua arah yang berbeda. Raka duduk di kasurnya mendengarkan Bima mengusulkan pembagian tugas menyambut—dengan urutan kebersihan, urutan baju, dan urutan siapa yang berbicara lebih dulu—sementara di seberang kamar Arga duduk di jendela pada gilirannya, dua puluh menit yang kini terasa terlalu pendek untuk semua yang harus disiapkan."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Arga",
+      "text": "Satu hal yang tidak perlu disiapkan: kebohongan. Yang lain—kebersihan, baju, urutan bicara—silakan.",
+      "tone": "dari jendela"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Bima",
+      "text": "Maka agenda pertama selesai: tidak ada yang bohong. Agenda kedua—siapa yang menyembunyikan buku pemeriksaanku saat dia datang?",
+      "tone": "mengangkat buku"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Damar",
+      "text": "Di kasurku. Seperti biasa, kamu yang menyembunyikan, saya yang menyimpan—pembagian kerja yang terbukti sejak Januari.",
+      "tone": "menutup lampu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sebelum 21.30, Raka menulis di jurnalnya satu kalimat tentang dua telepon dan satu pertanyaan yang tidak disebutkan. Ia menutup buku tepat saat lampu padam, dan di gelap yang sama seperti setiap malam sejak tingkat dua, satu hal menjadi jelas tanpa perlu dibicarakan: Sabtu depan akan ada dua orang tua di gerbang akademi ini, dan keduanya datang membawa pertanyaan yang sudah mereka baca dua kali."
+    }
+  ],
+  "continuity": {
+    "character_states": [
+      {
+        "character_id": "character-raka",
+        "physical": "Sehat",
+        "emotional": "Tegang tapi tidak panik dengan rencana pertemuan; terkejut ibu menutup telepon dengan pertanyaan tak disebutkan",
+        "knowledge": [
+          "Ibu menerima surat dua halaman 12 Agustus sore, membacanya dua kali",
+          "Ibu akan kirim roti Sabtu 20 Agustus dengan pertanyaan menyusul—jawaban lewat tulisan tangan",
+          "Ayah Arga datang Sabtu 20 Agustus dan minta bertemu Raka sendirian di ruang tamu pengasuh"
+        ]
+      },
+      {
+        "character_id": "character-arga",
+        "physical": "Sehat",
+        "emotional": "Teguh; sudah meminta ayahnya agar pertemuan bukan ujian",
+        "knowledge": [
+          "Ayahnya tahu sebagian isi surat Raka untuk ibunya dari cerita Arga",
+          "Ibu Raka kirim roti Sabtu depan dengan pertanyaan"
+        ]
+      },
+      {
+        "character_id": "character-bima",
+        "physical": "Sehat; perut pulih",
+        "emotional": "Panik teratur kembali; langsung mengorganisasi rapat kamar",
+        "knowledge": [
+          "Sabtu 20: ayah Arga datang, pertemuan Raka-ayah Arga",
+          "Pertanyaan ibu Raka yang tidak disebutkan"
+        ]
+      },
+      {
+        "character_id": "character-damar",
+        "physical": "Sehat",
+        "emotional": "Tenang; menetapkan rapat tanpa agenda tertulis",
+        "knowledge": [
+          "Rencana kedatangan Sabtu depan",
+          "Buku Bima kembali di kasurnya"
+        ]
+      }
+    ],
+    "new_facts": [
+      "Jumat 13 Agustus 2027: telepon rutin—Bima 3 menit, Arga dan Raka antre berdua",
+      "Ayah Arga datang Sabtu 20 Agustus 2027, sebelum tengah hari, urusannya dimajukan",
+      "Ayah Arga minta bertemu Raka sendirian di ruang tamu pengasuh; sudah tahu sebagian isi surat Raka",
+      "Ibu Raka menerima surat 12 Agustus sore, baca dua kali, menutup telepon dengan pertanyaan yang akan menyusul lewat roti Sabtu 20",
+      "Rapat kamar kedua tanpa agenda tertulis; aturan: tidak ada kebohongan saat penyambutan"
+    ],
+    "unresolved_threads": [
+      "Pertanyaan ibu Raka yang akan datang bersama roti Sabtu 20",
+      "Pertemuan Raka dengan ayah Arga Sabtu 20 Agustus",
+      "Bagaimana keluarga merespons kedekatan mereka saat bertemu langsung",
+      "Konsekuensi catatan alat Regu Merah"
+    ],
+    "changes": [
+      "Thread kunjungan keluarga resmi punya tanggal: 20 Agustus 2027",
+      "Dua tekanan keluarga bergerak bersamaan: pertanyaan ibu (lewat surat) dan pertemuan ayah Arga (langsung)",
+      "Kamar 7 menetapkan aturan penyambutan: menyambut, bukan mempertahankan"
+    ]
+  },
+  "end_note": null,
+  "word_count": 1295,
+  "created_at": "2026-12-15T18:20:00+07:00",
+  "updated_at": "2026-12-15T18:20:00+07:00"
+}
